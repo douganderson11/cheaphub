@@ -524,13 +524,6 @@
     "merchant": "Amazon",
     "title": "Ring Battery Doorbell 2K, Speckled Gray"
   },
-  "national-tree-dunhill-fir-prelit-amazon": {
-    "destination": "https://www.amazon.com/dp/B00FADLVAK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00FADLVAK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "National Tree Company Dunhill Fir Pre-Lit Christmas Tree"
-  },
   "kingstone-65pc-silverware-set-amazon": {
     "destination": "https://www.amazon.com/dp/B0GY76T5ZK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0GY76T5ZK",
@@ -671,13 +664,6 @@
     "merchant": "Amazon",
     "title": "Wrangler 22-Inch Hardside Spinner Carry-On, Lilac"
   },
-  "cuisinart-toa-55-air-fryer-toaster-oven-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GVVJZDQV?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GVVJZDQV",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Cuisinart Air Fryer Toaster Oven, 7-in-1, 1800W, TOA-55"
-  },
   "cuisinart-dcc-1200-brew-central-coffeemaker-amazon": {
     "destination": "https://www.amazon.com/dp/B00005IBX9?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00005IBX9",
@@ -811,13 +797,6 @@
     "merchant": "Amazon",
     "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container"
   },
-  "royal-dansk-butter-cookies-24oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B00XM5KSV6?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00XM5KSV6",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Royal Dansk Danish Butter Cookies, 24 oz Tin"
-  },
   "bagsmart-37l-expandable-travel-backpack-amazon": {
     "destination": "https://www.amazon.com/dp/B0BHYSWWTG?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0BHYSWWTG",
@@ -845,13 +824,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Amazon Essentials 8-Piece Packing Cubes, Black"
-  },
-  "rubbermaid-brilliance-44pc-amazon": {
-    "destination": "https://www.amazon.com/dp/B07X64Z8RM?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07X64Z8RM",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Rubbermaid Brilliance 44-Piece Food Storage Set"
   },
   "black-decker-slip-joint-pliers-2pk-amazon": {
     "destination": "https://www.amazon.com/dp/B08TRGGL8Y?tag=cheaphubus-20",
@@ -1125,5 +1097,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "SwissGear Sion Softside Expandable Spinner, Checked-Large, Dark Grey"
+  },
+  "vicks-filter-free-ultrasonic-humidifier-1-2gal-amazon": {
+    "destination": "https://www.amazon.com/dp/B00F8MJXMG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00F8MJXMG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Vicks Filter-Free Ultrasonic Cool Mist Humidifier, 1.2 Gallon"
+  },
+  "hefty-ultra-strong-13gal-kitchen-bags-110ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0F5QTZGLV?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0F5QTZGLV",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hefty Ultra Strong 13 Gallon Purple Kitchen Trash Bags, 110 Count"
+  },
+  "all-free-clear-mighty-pacs-66ct-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B08CNGPC5B?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08CNGPC5B",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "all free clear MIGHTY PACS Laundry Detergent, 66 Count, 2-Pack"
+  },
+  "persil-intense-fresh-ultra-pacs-100ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DXQHH38W?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DXQHH38W",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Persil Intense Fresh Ultra Pacs Laundry Detergent, 100 Count"
+  },
+  "samsonite-freeform-2pc-set-carry-on-large-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B01N2R4JIU?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01N2R4JIU",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Freeform 2-Piece Hardside Set (Carry-On/Large), Black"
+  },
+  "philips-sonicare-diamondclean-9500-gray-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CM438KZS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CM438KZS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Philips Sonicare DiamondClean 9500 Electric Toothbrush, 3 Brush Heads, Gray"
+  },
+  "samsonite-andante-2-wheeled-duffel-22in-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B07HPLJRFX?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07HPLJRFX",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Andante 2 Wheeled Duffel Bag, 22-Inch, All Black"
+  },
+  "swissgear-signature-hardside-3pc-set-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B07R72VCLT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07R72VCLT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "SWISSGEAR Signature Hardside 3-Piece Luggage Set (Carry-On/Medium/Large), Black"
   }
 }

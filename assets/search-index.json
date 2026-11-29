@@ -644,13 +644,6 @@
     "topic": "Home"
   },
   {
-    "title": "National Tree Company Dunhill Fir Pre-Lit Christmas Tree",
-    "summary": "National Tree Company's pre-lit Dunhill Fir, with 700 white lights and a metal base. The product details list it at 83.86 inches tall with a 55-inch base. Sold at Amazon.",
-    "url": "/deals/#national-tree-dunhill-fir-prelit-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "KINGSTONE 65-Piece Silverware Set for 12",
     "summary": "A 65-piece KINGSTONE flatware set in 18/10 stainless steel with a mirror finish, sized for 12 place settings plus serving pieces. Sold at Amazon.",
     "url": "/deals/#kingstone-65pc-silverware-set-amazon",
@@ -791,13 +784,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Cuisinart Air Fryer Toaster Oven, 7-in-1, 1800W, TOA-55",
-    "summary": "Cuisinart's TOA-55 combines an air fryer and a toaster oven in one countertop unit, rated 1800 watts, with seven cooking functions. Sold at Amazon.",
-    "url": "/deals/#cuisinart-toa-55-air-fryer-toaster-oven-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Cuisinart Brew Central 12-Cup Coffeemaker, DCC-1200NAS",
     "summary": "Cuisinart's Brew Central DCC-1200NAS is a 12-cup programmable coffeemaker in brushed chrome, with a dripless spout and a knuckle guard on the handle. Sold at Amazon.",
     "url": "/deals/#cuisinart-dcc-1200-brew-central-coffeemaker-amazon",
@@ -931,13 +917,6 @@
     "topic": "Home"
   },
   {
-    "title": "Royal Dansk Danish Butter Cookies, 24 oz Tin",
-    "summary": "Royal Dansk's 24-ounce tin holds an assortment of Danish butter cookies. Sold at Amazon.",
-    "url": "/deals/#royal-dansk-butter-cookies-24oz-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "BAGSMART 37L Expandable Travel Backpack",
     "summary": "BAGSMART's expandable backpack is listed at 37 liters and sold as a carry-on daypack. Sold at Amazon.",
     "url": "/deals/#bagsmart-37l-expandable-travel-backpack-amazon",
@@ -964,13 +943,6 @@
     "url": "/deals/#amazon-essentials-8pc-packing-cubes-black-amazon",
     "type": "Product",
     "topic": "Travel"
-  },
-  {
-    "title": "Rubbermaid Brilliance 44-Piece Food Storage Set",
-    "summary": "A big Rubbermaid Brilliance set in clear Tritan plastic, with latching lids that have steam vents for reheating in the microwave. Sold at Amazon.",
-    "url": "/deals/#rubbermaid-brilliance-44pc-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "BLACK+DECKER Slip Joint Pliers, 2-Pack (BDHT84001)",
@@ -1242,6 +1214,62 @@
     "title": "SwissGear Sion Softside Expandable Spinner, Checked-Large, Dark Grey",
     "summary": "SwissGear's Sion in the large checked size, a soft-sided bag with expansion and front pockets. Sold at Amazon.",
     "url": "/deals/#swissgear-sion-checked-large-dark-grey-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Vicks Filter-Free Ultrasonic Cool Mist Humidifier, 1.2 Gallon",
+    "summary": "Vicks' filter-free cool mist humidifier with a 1.2-gallon tank, close to half its usual Amazon price. Sold at Amazon.",
+    "url": "/deals/#vicks-filter-free-ultrasonic-humidifier-1-2gal-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Hefty Ultra Strong 13 Gallon Purple Kitchen Trash Bags, 110 Count",
+    "summary": "A 110-count box of Hefty's strongest tall kitchen bags, about 12 cents a bag. Sold at Amazon.",
+    "url": "/deals/#hefty-ultra-strong-13gal-kitchen-bags-110ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "all free clear MIGHTY PACS Laundry Detergent, 66 Count, 2-Pack",
+    "summary": "Two tubs of unscented all free clear pacs, 132 loads, at about 17 cents a pac. Sold at Amazon.",
+    "url": "/deals/#all-free-clear-mighty-pacs-66ct-2pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Persil Intense Fresh Ultra Pacs Laundry Detergent, 100 Count",
+    "summary": "A 100-count tub of Persil Intense Fresh pacs, matching the lowest Amazon price camelcamelcamel has on record. Sold at Amazon.",
+    "url": "/deals/#persil-intense-fresh-ultra-pacs-100ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Samsonite Freeform 2-Piece Hardside Set (Carry-On/Large), Black",
+    "summary": "A black Freeform carry-on and large checked spinner sold together, $80 under Amazon's typical price for the pair. Sold at Amazon.",
+    "url": "/deals/#samsonite-freeform-2pc-set-carry-on-large-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Philips Sonicare DiamondClean 9500 Electric Toothbrush, 3 Brush Heads, Gray",
+    "summary": "Sonicare's DiamondClean 9500 with three brush heads, at the lowest Amazon price camelcamelcamel has recorded. Sold at Amazon.",
+    "url": "/deals/#philips-sonicare-diamondclean-9500-gray-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Samsonite Andante 2 Wheeled Duffel Bag, 22-Inch, All Black",
+    "summary": "A 22-inch rolling duffel from Samsonite with end pockets for shoes, for under $35. Sold at Amazon.",
+    "url": "/deals/#samsonite-andante-2-wheeled-duffel-22in-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "SWISSGEAR Signature Hardside 3-Piece Luggage Set (Carry-On/Medium/Large), Black",
+    "summary": "Three matching polycarbonate spinners, carry-on through large checked, $176 under Amazon's typical price. Sold at Amazon.",
+    "url": "/deals/#swissgear-signature-hardside-3pc-set-black-amazon",
     "type": "Product",
     "topic": "Travel"
   }
