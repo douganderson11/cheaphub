@@ -524,13 +524,6 @@
     "merchant": "Amazon",
     "title": "Ring Battery Doorbell 2K, Speckled Gray"
   },
-  "kingstone-65pc-silverware-set-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GY76T5ZK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GY76T5ZK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KINGSTONE 65-Piece Silverware Set for 12"
-  },
   "jansport-superbreak-one-backpack-black-amazon": {
     "destination": "https://www.amazon.com/dp/B0007QCQGI?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0007QCQGI",
@@ -586,13 +579,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "National Tree 24-Inch Pre-Lit Crestwood Spruce Wreath"
-  },
-  "tim-hortons-kcup-variety-90ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B08Q8RRBPY?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B08Q8RRBPY",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Tim Hortons K-Cup Variety Pack, 90 Count"
   },
   "cascade-free-clear-dishwasher-pods-47ct-amazon": {
     "destination": "https://www.amazon.com/dp/B0GMRBL49C?tag=cheaphubus-20",
@@ -691,13 +677,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On"
-  },
-  "jessica-simpson-aris-20in-carry-on-niagara-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GNR6PLV8?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GNR6PLV8",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Jessica Simpson Aris 20-Inch Expandable Spinner Carry-On, Niagara Mist"
   },
   "emeril-lagasse-25qt-dual-zone-air-fryer-amazon": {
     "destination": "https://www.amazon.com/dp/B0BZ52FLKC?tag=cheaphubus-20",
@@ -923,13 +902,6 @@
     "merchant": "Amazon",
     "title": "SwissGear Sion Softside Expandable Spinner Carry-On, Black"
   },
-  "cuisinart-fusionplus-skillet-set-fps-5sscr-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FJHYKFCQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FJHYKFCQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Cuisinart FusionPlus 5-Piece Hybrid Skillet Set, FPS-5SSCR"
-  },
   "crock-pot-7qt-programmable-slow-cooker-mytime-amazon": {
     "destination": "https://www.amazon.com/dp/B097F4QKVY?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B097F4QKVY",
@@ -1014,13 +986,6 @@
     "merchant": "Amazon",
     "title": "Zojirushi Stainless Steel Travel Mug, 16 oz, Smoky Blue"
   },
-  "zojirushi-ns-zcc10-neuro-fuzzy-rice-cooker-amazon": {
-    "destination": "https://www.amazon.com/dp/B00007J5U7?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00007J5U7",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Zojirushi NS-ZCC10 Neuro Fuzzy 5.5-Cup Rice Cooker and Warmer, White"
-  },
   "finish-ultimate-quantum-infinity-shine-62ct-amazon": {
     "destination": "https://www.amazon.com/dp/B0CBL8TGXQ?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0CBL8TGXQ",
@@ -1062,13 +1027,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Bare Home Queen Comforter Set, Ultra-Soft, Grey"
-  },
-  "circulon-premier-professional-12pc-cookware-bronze-amazon": {
-    "destination": "https://www.amazon.com/dp/B0C6YD6YVF?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0C6YD6YVF",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Circulon Premier Professional Induction Pots and Pans Set, 12-Piece, Bronze"
   },
   "samsonite-freeform-28in-spinner-navy-amazon": {
     "destination": "https://www.amazon.com/dp/B07BKLWYZS?tag=cheaphubus-20",
@@ -1153,5 +1111,47 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "SWISSGEAR Signature Hardside 3-Piece Luggage Set (Carry-On/Medium/Large), Black"
+  },
+  "oral-b-io3-limited-white-2-heads-amazon": {
+    "destination": "https://www.amazon.com/dp/B0B5HT9TSK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0B5HT9TSK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Oral-B iO3 Limited Rechargeable Electric Toothbrush, 2 Brush Heads, Travel Case, White"
+  },
+  "philips-sonicare-7300-white-3-heads-amazon": {
+    "destination": "https://www.amazon.com/dp/B0G67KHJ47?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0G67KHJ47",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Philips Sonicare 7300 Rechargeable Electric Toothbrush, 3 Brush Heads, White"
+  },
+  "winix-5520-true-hepa-air-purifier-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DT4F8T4L?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DT4F8T4L",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "WINIX 5520 True HEPA Air Purifier with Air Quality Indicator"
+  },
+  "all-free-clear-mighty-pacs-original-80ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DXQHH966?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DXQHH966",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "all free clear MIGHTY PACS Original Laundry Detergent, 80 Count"
+  },
+  "amazon-basics-13gal-drawstring-bags-clean-scent-45ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B09CD86MCT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09CD86MCT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Tall Kitchen Drawstring Trash Bags, Clean Scent, 13 Gallon, 45 Count"
+  },
+  "hamilton-beach-compact-gooseneck-kettle-20oz-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GQC7HGXP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GQC7HGXP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach Compact Gooseneck Electric Kettle, 0.6 Liter / 20 oz"
   }
 }

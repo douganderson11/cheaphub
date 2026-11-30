@@ -644,13 +644,6 @@
     "topic": "Home"
   },
   {
-    "title": "KINGSTONE 65-Piece Silverware Set for 12",
-    "summary": "A 65-piece KINGSTONE flatware set in 18/10 stainless steel with a mirror finish, sized for 12 place settings plus serving pieces. Sold at Amazon.",
-    "url": "/deals/#kingstone-65pc-silverware-set-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "JanSport SuperBreak One Backpack, Black",
     "summary": "A black JanSport SuperBreak One. The product name describes one main compartment and a front pocket with a built-in organizer. Sold at Amazon.",
     "url": "/deals/#jansport-superbreak-one-backpack-black-amazon",
@@ -705,13 +698,6 @@
     "url": "/deals/#national-tree-24in-crestwood-spruce-wreath-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Tim Hortons K-Cup Variety Pack, 90 Count",
-    "summary": "A 90-count Tim Hortons K-Cup variety pack for Keurig brewers. Sold at Amazon.",
-    "url": "/deals/#tim-hortons-kcup-variety-90ct-amazon",
-    "type": "Product",
-    "topic": "Everyday"
   },
   {
     "title": "Cascade Free & Clear Dishwasher Pods, 47 Count",
@@ -808,13 +794,6 @@
     "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On",
     "summary": "A 20-inch TRIPS AXIS hardside spinner carry-on with eight wheels, sold as a cabin-size bag. Sold at Amazon.",
     "url": "/deals/#trips-axis-20in-carry-on-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
-    "title": "Jessica Simpson Aris 20-Inch Expandable Spinner Carry-On, Niagara Mist",
-    "summary": "Jessica Simpson's Aris 20-inch expandable spinner in Niagara Mist, with eight wheels. Sold at Amazon.",
-    "url": "/deals/#jessica-simpson-aris-20in-carry-on-niagara-amazon",
     "type": "Product",
     "topic": "Travel"
   },
@@ -1043,13 +1022,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Cuisinart FusionPlus 5-Piece Hybrid Skillet Set, FPS-5SSCR",
-    "summary": "Three Cuisinart hybrid skillets (8, 10 and 12 inches) with stainless peaks over a ceramic nonstick base, plus lids for the two bigger pans. Sold at Amazon.",
-    "url": "/deals/#cuisinart-fusionplus-skillet-set-fps-5sscr-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Crock-Pot 7-Quart Programmable Slow Cooker with Locking Lid, Stainless Steel",
     "summary": "A 7-quart programmable Crock-Pot with a locking lid, so leftovers or a potluck dish can ride in the car without sloshing. Sold at Amazon.",
     "url": "/deals/#crock-pot-7qt-programmable-slow-cooker-mytime-amazon",
@@ -1134,13 +1106,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Zojirushi NS-ZCC10 Neuro Fuzzy 5.5-Cup Rice Cooker and Warmer, White",
-    "summary": "Zojirushi's 5.5-cup Neuro Fuzzy rice cooker, with settings for white, brown, sushi rice and porridge. Sold at Amazon.",
-    "url": "/deals/#zojirushi-ns-zcc10-neuro-fuzzy-rice-cooker-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Finish Ultimate Quantum Dishwasher Pods, Infinity Shine, Fresh Scent, 62 Count",
     "summary": "62 of Finish's top-tier Ultimate Quantum pods, at the lowest Amazon price camelcamelcamel has recorded. Sold at Amazon.",
     "url": "/deals/#finish-ultimate-quantum-infinity-shine-62ct-amazon",
@@ -1179,13 +1144,6 @@
     "title": "Bare Home Queen Comforter Set, Ultra-Soft, Grey",
     "summary": "A grey queen down-alternative comforter with two matching shams, machine washable. Sold at Amazon.",
     "url": "/deals/#bare-home-queen-comforter-set-grey-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Circulon Premier Professional Induction Pots and Pans Set, 12-Piece, Bronze",
-    "summary": "Circulon's hard-anodized 12-piece nonstick set in bronze, with stainless bases that work on induction. Sold at Amazon.",
-    "url": "/deals/#circulon-premier-professional-12pc-cookware-bronze-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1272,5 +1230,47 @@
     "url": "/deals/#swissgear-signature-hardside-3pc-set-black-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Oral-B iO3 Limited Rechargeable Electric Toothbrush, 2 Brush Heads, Travel Case, White",
+    "summary": "Oral-B's iO3 with a pressure sensor, two brush heads and a travel case, $50 under its typical Amazon price. Sold at Amazon.",
+    "url": "/deals/#oral-b-io3-limited-white-2-heads-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Philips Sonicare 7300 Rechargeable Electric Toothbrush, 3 Brush Heads, White",
+    "summary": "The Sonicare 7300 at half its typical Amazon price, and it comes with three brush heads. Sold at Amazon.",
+    "url": "/deals/#philips-sonicare-7300-white-3-heads-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "WINIX 5520 True HEPA Air Purifier with Air Quality Indicator",
+    "summary": "WINIX's 5520 purifier with True HEPA and a carbon filter, at the lowest Amazon price on camelcamelcamel's record. Sold at Amazon.",
+    "url": "/deals/#winix-5520-true-hepa-air-purifier-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "all free clear MIGHTY PACS Original Laundry Detergent, 80 Count",
+    "summary": "An 80-count tub of unscented all free clear pacs for about 17 cents a load. Sold at Amazon.",
+    "url": "/deals/#all-free-clear-mighty-pacs-original-80ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Tall Kitchen Drawstring Trash Bags, Clean Scent, 13 Gallon, 45 Count",
+    "summary": "45 scented 13-gallon kitchen bags for $5.39, about 12 cents a bag. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-13gal-drawstring-bags-clean-scent-45ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Hamilton Beach Compact Gooseneck Electric Kettle, 0.6 Liter / 20 oz",
+    "summary": "A small 1200-watt gooseneck kettle for pour-over or tea for two, at $25. Sold at Amazon.",
+    "url": "/deals/#hamilton-beach-compact-gooseneck-kettle-20oz-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
