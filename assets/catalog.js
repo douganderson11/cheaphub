@@ -96,6 +96,23 @@
         "ring-outdoor-cam-2k-battery-white-amazon"
       ]
     },
+    "stocking-stuffers-under-25": {
+      ids: [
+        "travelon-self-laminating-luggage-tags-3pk-amazon",
+        "samsonite-manual-luggage-scale-amazon",
+        "epicka-universal-travel-adapter-6port-amazon",
+        "klein-16ft-compact-tape-amazon",
+        "klein-11in1-screwdriver-nut-driver-amazon",
+        "kitchenaid-albany-mini-oven-mitt-2pk-honey-amazon",
+        "oxo-kitchen-herb-scissors-oxo-com",
+        "powcan-26oz-bottle-cotton-candy-amazon",
+        "zojirushi-stainless-mug-16oz-smoky-blue-amazon",
+        "rip-van-dark-chocolate-peanut-butter-wafers-16ct-amazon",
+        "two-rivers-hot-chocolate-pods-40ct-amazon",
+        "yankee-candle-kitchen-spice-22oz-amazon",
+        "blink-mini-2k-plus-camera-amazon"
+      ]
+    },
     "thanksgiving-hosting": {
       ids: [
         "crockpot-2-5qt-casserole-slow-cooker-amazon",
