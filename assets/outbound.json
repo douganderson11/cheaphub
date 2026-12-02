@@ -174,13 +174,6 @@
     "merchant": "Amazon",
     "title": "Lodge 10.25\" Seasoned Cast Iron Skillet (L8SK3)"
   },
-  "pyrex-3pc-measuring-cup-set-amazon": {
-    "destination": "https://www.amazon.com/dp/B00M2J7PCI?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00M2J7PCI",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Pyrex 3-Piece Glass Measuring Cup Set (1/2/4 cup)"
-  },
   "microplane-premium-classic-zester-target": {
     "destination": "https://www.target.com/p/microplane-premium-classic-zester-grater/-/A-88337174",
     "product_url": "https://www.target.com/p/microplane-premium-classic-zester-grater/-/A-88337174",
@@ -482,6 +475,13 @@
     "merchant": "Amazon",
     "title": "Maruchan Yakisoba Cheddar Cheese Noodles, 8 Pack"
   },
+  "travel-inspira-digital-luggage-scale-amazon": {
+    "destination": "https://www.amazon.com/dp/B07QFTGGYF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07QFTGGYF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Travel Inspira Digital Luggage Scale"
+  },
   "jansport-superbreak-one-backpack-black-amazon": {
     "destination": "https://www.amazon.com/dp/B0007QCQGI?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0007QCQGI",
@@ -495,13 +495,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Tramontina Signature Tri-Ply 12-Inch Frying Pan"
-  },
-  "yankee-candle-sugared-cinnamon-apple-22oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B0F3DR5YWF?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0F3DR5YWF",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Yankee Candle Sugared Cinnamon Apple, 22 oz"
   },
   "amazon-basics-jersey-sheet-set-queen-oatmeal-amazon": {
     "destination": "https://www.amazon.com/dp/B01BTBS6LS?tag=cheaphubus-20",
@@ -559,13 +552,6 @@
     "merchant": "Amazon",
     "title": "nutribullet Power Core Blender, 1400W, Matte Black"
   },
-  "yankee-candle-kitchen-spice-22oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B0F3F5F9D7?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0F3F5F9D7",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Yankee Candle Kitchen Spice, 22 oz Large Jar"
-  },
   "wrangler-22in-hardside-spinner-lilac-amazon": {
     "destination": "https://www.amazon.com/dp/B0C7YWMBGP?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0C7YWMBGP",
@@ -600,13 +586,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Permanent Outdoor Lights for House, 50ft RGB+IC"
-  },
-  "clif-protein-bars-crunchy-peanut-butter-15ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CXQ6QP2B?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CXQ6QP2B",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "CLIF Protein Energy Bars, Crunchy Peanut Butter, 15 Count"
   },
   "blink-mini-2k-plus-camera-amazon": {
     "destination": "https://www.amazon.com/dp/B0F3BC8661?tag=cheaphubus-20",
@@ -650,13 +629,6 @@
     "merchant": "Amazon",
     "title": "Lasko 29-Inch Tower Space Heater with Remote, Model 5586"
   },
-  "black-decker-slip-joint-pliers-2pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B08TRGGL8Y?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B08TRGGL8Y",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "BLACK+DECKER Slip Joint Pliers, 2-Pack (BDHT84001)"
-  },
   "epicka-universal-travel-adapter-6port-amazon": {
     "destination": "https://www.amazon.com/dp/B078S3M2NX?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B078S3M2NX",
@@ -698,13 +670,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "CRAFTSMAN 189-Piece Mechanics Tool Set, CMMT12134"
-  },
-  "brita-metro-6-cup-pitcher-fiery-red-amazon": {
-    "destination": "https://www.amazon.com/dp/B09W4JQQ9K?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09W4JQQ9K",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Brita Metro 6-Cup Water Filter Pitcher, Fiery Red"
   },
   "crock-pot-7qt-programmable-slow-cooker-mytime-amazon": {
     "destination": "https://www.amazon.com/dp/B097F4QKVY?tag=cheaphubus-20",
@@ -776,13 +741,6 @@
     "merchant": "Amazon",
     "title": "Samsonite Omni PC Hardside 2-Piece Set (20/24), Black"
   },
-  "vicks-filter-free-ultrasonic-humidifier-1-2gal-amazon": {
-    "destination": "https://www.amazon.com/dp/B00F8MJXMG?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00F8MJXMG",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Vicks Filter-Free Ultrasonic Cool Mist Humidifier, 1.2 Gallon"
-  },
   "hefty-ultra-strong-13gal-kitchen-bags-110ct-amazon": {
     "destination": "https://www.amazon.com/dp/B0F5QTZGLV?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0F5QTZGLV",
@@ -845,5 +803,47 @@
     "affiliate_url": null,
     "merchant": "Walmart",
     "title": "De'Longhi Stilosa Espresso Machine, Matte Black"
+  },
+  "nestle-rich-hot-chocolate-50pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B00281PIBA?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00281PIBA",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Nestle Rich Hot Chocolate Mix, 50 Single Packets"
+  },
+  "coffee-mate-creamer-singles-variety-150ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B07SNJVT1L?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07SNJVT1L",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Coffee mate Creamer Singles Variety Pack, 150 Count"
+  },
+  "zoa-zero-sugar-strawberry-watermelon-12pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BPJ55NDP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BPJ55NDP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "ZOA Zero Sugar Energy Drink, Strawberry Watermelon, 12-Pack"
+  },
+  "hamilton-beach-3in1-indoor-grill-griddle-amazon": {
+    "destination": "https://www.amazon.com/dp/B0083I7TCI?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0083I7TCI",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach 3-in-1 Electric Indoor Grill and Griddle"
+  },
+  "ninja-air-fryer-pro-af141-5qt-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CSZ7WBYW?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CSZ7WBYW",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Air Fryer Pro, 5-Quart, Grey, AF141"
+  },
+  "ninja-hyperheat-pressure-cooker-pc201gy-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GHPPYJ8N?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GHPPYJ8N",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja HyperHeat 9-in-1 Pressure Cooker, 6.5-Quart, Dark Gray, PC201GY"
   }
 }
