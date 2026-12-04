@@ -405,13 +405,6 @@
     "merchant": "Amazon",
     "title": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner, 3353"
   },
-  "keurig-k-express-island-berry-amazon": {
-    "destination": "https://www.amazon.com/dp/B0D3MR4M4C?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0D3MR4M4C",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Keurig K-Express Single Serve Coffee Maker, Island Berry"
-  },
   "samsonite-omni-pc-24in-black-amazon": {
     "destination": "https://www.amazon.com/dp/B013WFNVGY?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B013WFNVGY",
@@ -545,13 +538,6 @@
     "merchant": "Amazon",
     "title": "Wrangler 22-Inch Hardside Spinner Carry-On, Lilac"
   },
-  "rachael-ray-cucina-14pc-sea-salt-gray-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BV71QDZY?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BV71QDZY",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Rachael Ray Cucina Nonstick Cookware Set, 14-Piece, Sea Salt Gray"
-  },
   "trips-axis-20in-carry-on-amazon": {
     "destination": "https://www.amazon.com/dp/B0GY5YXDYJ?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0GY5YXDYJ",
@@ -678,13 +664,6 @@
     "merchant": "Amazon",
     "title": "Finish Quantum Dishwasher Pods, Fresh Scent, 100 Count"
   },
-  "keurig-k-express-coffee-maker-warm-stone-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CT43D46H?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CT43D46H",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Warm Stone"
-  },
   "mr-coffee-espresso-cappuccino-machine-15-bar-amazon": {
     "destination": "https://www.amazon.com/dp/B007K9OIMU?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B007K9OIMU",
@@ -719,13 +698,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "SWISSGEAR Signature Hardside 3-Piece Luggage Set (Carry-On/Medium/Large), Black"
-  },
-  "hamilton-beach-compact-gooseneck-kettle-20oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GQC7HGXP?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GQC7HGXP",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Hamilton Beach Compact Gooseneck Electric Kettle, 0.6 Liter / 20 oz"
   },
   "kitchenaid-classic-45qt-k45ss-onyx-black-amazon": {
     "destination": "https://www.amazon.com/dp/B003OXNBYC?tag=cheaphubus-20",
@@ -824,5 +796,47 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Nuwave Brio Plus 7-Quart Air Fryer"
+  },
+  "samsonite-omni-pc-20in-caribbean-blue-amazon": {
+    "destination": "https://www.amazon.com/dp/B013WFNQJG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B013WFNQJG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Omni PC Hardside Carry-On, 20-Inch, Caribbean Blue"
+  },
+  "mccafe-premium-roast-kcup-96ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B08DBYJKVW?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08DBYJKVW",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "McCafe Premium Roast K-Cup Pods, Medium Roast, 96 Count"
+  },
+  "amazon-basics-digital-kitchen-scale-amazon": {
+    "destination": "https://www.amazon.com/dp/B06X9NQ8GX?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B06X9NQ8GX",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Digital Kitchen Scale, 11 lb, Black and Stainless Steel"
+  },
+  "lavazza-espresso-barista-gran-crema-2-2lb-amazon": {
+    "destination": "https://www.amazon.com/dp/B005OJ4X32?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B005OJ4X32",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb"
+  },
+  "nescafe-gold-espresso-blonde-3-5oz-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CS12LZLS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CS12LZLS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "NESCAF\u00c9 Gold Espresso Blonde Instant Coffee, 3.5 oz"
+  },
+  "coca-cola-16-9oz-bottles-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B000T9WM62?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000T9WM62",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack"
   }
 }
