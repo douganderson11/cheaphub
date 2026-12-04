@@ -532,13 +532,6 @@
     "topic": "Home"
   },
   {
-    "title": "Keurig K-Express Single Serve Coffee Maker, Island Berry",
-    "summary": "Keurig's K-Express in Island Berry, for a single pod cup in 8, 10, or 12 ounces. Sold at Amazon.",
-    "url": "/deals/#keurig-k-express-island-berry-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Samsonite Omni PC 24-Inch Hardside Checked Luggage, Black",
     "summary": "A black 24-inch Samsonite Omni PC checked spinner, scratch-resistant polycarbonate, with side TSA locks. Sold at Amazon.",
     "url": "/deals/#samsonite-omni-pc-24in-black-amazon",
@@ -672,13 +665,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Rachael Ray Cucina Nonstick Cookware Set, 14-Piece, Sea Salt Gray",
-    "summary": "Rachael Ray's Cucina nonstick pots and pans in Sea Salt Gray, sold as a 14-piece set. Sold at Amazon.",
-    "url": "/deals/#rachael-ray-cucina-14pc-sea-salt-gray-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On",
     "summary": "A 20-inch TRIPS AXIS hardside spinner carry-on with eight wheels, sold as a cabin-size bag. Sold at Amazon.",
     "url": "/deals/#trips-axis-20in-carry-on-amazon",
@@ -805,13 +791,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Warm Stone",
-    "summary": "Keurig's slim K-Express in Warm Stone, at the lowest Amazon price camelcamelcamel has recorded for it. Sold at Amazon.",
-    "url": "/deals/#keurig-k-express-coffee-maker-warm-stone-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Mr. Coffee Espresso and Cappuccino Machine, Stainless Steel, 15-Bar",
     "summary": "A one-touch espresso, cappuccino and latte maker with a built-in automatic milk frother. Sold at Amazon.",
     "url": "/deals/#mr-coffee-espresso-cappuccino-machine-15-bar-amazon",
@@ -845,13 +824,6 @@
     "url": "/deals/#swissgear-signature-hardside-3pc-set-black-amazon",
     "type": "Product",
     "topic": "Travel"
-  },
-  {
-    "title": "Hamilton Beach Compact Gooseneck Electric Kettle, 0.6 Liter / 20 oz",
-    "summary": "A small 1200-watt gooseneck kettle for pour-over or tea for two, at $25. Sold at Amazon.",
-    "url": "/deals/#hamilton-beach-compact-gooseneck-kettle-20oz-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "KitchenAid Classic 4.5-Quart Tilt-Head Stand Mixer, Onyx Black",
@@ -950,5 +922,47 @@
     "url": "/deals/#nuwave-brio-plus-7qt-air-fryer-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "Samsonite Omni PC Hardside Carry-On, 20-Inch, Caribbean Blue",
+    "summary": "A 20-inch Caribbean Blue Omni PC spinner with four wheels and side TSA locks. Sold at Amazon.",
+    "url": "/deals/#samsonite-omni-pc-20in-caribbean-blue-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "McCafe Premium Roast K-Cup Pods, Medium Roast, 96 Count",
+    "summary": "Ninety-six McCafe Premium Roast K-Cup pods, medium roast, in one listing. Sold at Amazon.",
+    "url": "/deals/#mccafe-premium-roast-kcup-96ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Digital Kitchen Scale, 11 lb, Black and Stainless Steel",
+    "summary": "An Amazon Basics kitchen scale with an LCD, a tare button, and an 11-pound capacity. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-digital-kitchen-scale-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb",
+    "summary": "Lavazza Espresso Barista Gran Crema whole bean coffee in a 2.2-pound bag. Sold at Amazon.",
+    "url": "/deals/#lavazza-espresso-barista-gran-crema-2-2lb-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "NESCAF\u00c9 Gold Espresso Blonde Instant Coffee, 3.5 oz",
+    "summary": "A 3.5-ounce jar of NESCAF\u00c9 Gold Espresso Blonde instant coffee. Sold at Amazon.",
+    "url": "/deals/#nescafe-gold-espresso-blonde-3-5oz-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack",
+    "summary": "Six 16.9-ounce bottles of Coca-Cola in one pack. Sold at Amazon.",
+    "url": "/deals/#coca-cola-16-9oz-bottles-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]
