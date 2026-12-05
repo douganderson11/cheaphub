@@ -440,13 +440,6 @@
     "merchant": "Amazon",
     "title": "POWCAN 26 oz Insulated Water Bottle, Cotton Candy"
   },
-  "sterilite-15qt-latching-box-12pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B01NBMM34J?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B01NBMM34J",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Sterilite 15-Quart Latching Storage Box, 12-Pack"
-  },
   "swiss-miss-milk-chocolate-cocoa-50ct-amazon": {
     "destination": "https://www.amazon.com/dp/B07HFKB7D6?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07HFKB7D6",
@@ -685,13 +678,6 @@
     "merchant": "Amazon",
     "title": "Hefty Ultra Strong 13 Gallon Purple Kitchen Trash Bags, 110 Count"
   },
-  "all-free-clear-mighty-pacs-66ct-2pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B08CNGPC5B?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B08CNGPC5B",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "all free clear MIGHTY PACS Laundry Detergent, 66 Count, 2-Pack"
-  },
   "swissgear-signature-hardside-3pc-set-black-amazon": {
     "destination": "https://www.amazon.com/dp/B07R72VCLT?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07R72VCLT",
@@ -754,13 +740,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Ninja HyperHeat 9-in-1 Pressure Cooker, 6.5-Quart, Dark Gray, PC201GY"
-  },
-  "starbucks-coffee-protein-mocha-12pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GPY78BJX?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GPY78BJX",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Starbucks Coffee & Protein, Caffe Mocha, 12-Pack"
   },
   "ninja-slushi-frozen-drink-maker-fs351br-amazon": {
     "destination": "https://www.amazon.com/dp/B0HC7N76GW?tag=cheaphubus-20",
@@ -838,5 +817,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack"
+  },
+  "klein-93mcls-mini-cross-line-laser-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CNDCR749?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CNDCR749",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Klein Tools 93MCLS Mini Cross-Line Laser Level, 35-Foot"
+  },
+  "craftsman-v20-led-work-light-cmcl020b-amazon": {
+    "destination": "https://www.amazon.com/dp/B07KKB4RJ4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07KKB4RJ4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "CRAFTSMAN V20 LED Work Light, 140 Lumens, CMCL020B"
+  },
+  "cuisinart-butter-wheel-cbw-201b-amazon": {
+    "destination": "https://www.amazon.com/dp/B07M6ZVKJR?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07M6ZVKJR",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B"
+  },
+  "instant-pot-rio-6qt-amazon": {
+    "destination": "https://www.amazon.com/dp/B0B4PQDFCL?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0B4PQDFCL",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Instant Pot Rio 6-Quart 7-in-1 Pressure Cooker, Black"
+  },
+  "izze-sparkling-juice-variety-24pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B00XA0DP86?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00XA0DP86",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count"
+  },
+  "miss-vickies-jalapeno-chips-28pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B07DQ5B2MP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07DQ5B2MP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Miss Vickie's Jalapeno Kettle Cooked Potato Chips, 28 Count"
+  },
+  "odoban-fresh-linen-360-spray-4pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B097YTTQFZ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B097YTTQFZ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "OdoBan Fresh Linen 360 Continuous Spray, 14.6 oz, 4 Pack"
+  },
+  "american-tourister-stratum-2-carry-on-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0B2WZ37NV?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0B2WZ37NV",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "American Tourister Stratum 2.0 Hardside Carry-On, Jet Black"
   }
 }

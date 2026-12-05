@@ -567,13 +567,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Sterilite 15-Quart Latching Storage Box, 12-Pack",
-    "summary": "Twelve Sterilite 15-quart latching boxes. The listing puts the outside of each box at 16 1/4 by 11 1/4 by 6 3/4 inches. Sold at Amazon.",
-    "url": "/deals/#sterilite-15qt-latching-box-12pk-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50 Count",
     "summary": "Fifty 1.38-ounce packets of Swiss Miss milk chocolate hot cocoa mix. Sold at Amazon.",
     "url": "/deals/#swiss-miss-milk-chocolate-cocoa-50ct-amazon",
@@ -812,13 +805,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "all free clear MIGHTY PACS Laundry Detergent, 66 Count, 2-Pack",
-    "summary": "Two tubs of unscented all free clear pacs, 132 loads, at about 17 cents a pac. Sold at Amazon.",
-    "url": "/deals/#all-free-clear-mighty-pacs-66ct-2pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "SWISSGEAR Signature Hardside 3-Piece Luggage Set (Carry-On/Medium/Large), Black",
     "summary": "Three matching polycarbonate spinners, carry-on through large checked, $176 under Amazon's typical price. Sold at Amazon.",
     "url": "/deals/#swissgear-signature-hardside-3pc-set-black-amazon",
@@ -880,13 +866,6 @@
     "url": "/deals/#ninja-hyperheat-pressure-cooker-pc201gy-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Starbucks Coffee & Protein, Caffe Mocha, 12-Pack",
-    "summary": "Twelve 12-ounce bottles of Starbucks Coffee & Protein in caffe mocha. The listing puts 22 grams of protein in each bottle. Sold at Amazon.",
-    "url": "/deals/#starbucks-coffee-protein-mocha-12pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
   },
   {
     "title": "Ninja SLUSHi Smart Frozen Drink Maker, FS351BR",
@@ -964,5 +943,61 @@
     "url": "/deals/#coca-cola-16-9oz-bottles-6pk-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Klein Tools 93MCLS Mini Cross-Line Laser Level, 35-Foot",
+    "summary": "Klein's 93MCLS throws a red cross line out to 35 feet and comes with a magnetic bracket and a carrying case. Sold at Amazon.",
+    "url": "/deals/#klein-93mcls-mini-cross-line-laser-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "CRAFTSMAN V20 LED Work Light, 140 Lumens, CMCL020B",
+    "summary": "A CRAFTSMAN V20 handheld work light, model CMCL020B, with a pivoting head and a 140-lumen beam. Sold at Amazon.",
+    "url": "/deals/#craftsman-v20-led-work-light-cmcl020b-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B",
+    "summary": "A stainless Cuisinart butter wheel, model CBW-201B, for coating buns or bread on a griddle. Sold at Amazon.",
+    "url": "/deals/#cuisinart-butter-wheel-cbw-201b-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Instant Pot Rio 6-Quart 7-in-1 Pressure Cooker, Black",
+    "summary": "Instant Pot's Rio 6-quart cooker in black, with pressure, slow cook, saut\u00e9, steam, rice, yogurt, and keep-warm. Sold at Amazon.",
+    "url": "/deals/#instant-pot-rio-6qt-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count",
+    "summary": "Twenty-four 8.4-ounce cans of Izze sparkling juice: blackberry, clementine, apple, and grapefruit. Sold at Amazon.",
+    "url": "/deals/#izze-sparkling-juice-variety-24pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Miss Vickie's Jalapeno Kettle Cooked Potato Chips, 28 Count",
+    "summary": "Twenty-eight 1.375-ounce bags of Miss Vickie's jalape\u00f1o kettle-cooked chips. Sold at Amazon.",
+    "url": "/deals/#miss-vickies-jalapeno-chips-28pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "OdoBan Fresh Linen 360 Continuous Spray, 14.6 oz, 4 Pack",
+    "summary": "Four 14.6-ounce cans of OdoBan Fresh Linen continuous spray, for hard surfaces and fabric. Sold at Amazon.",
+    "url": "/deals/#odoban-fresh-linen-360-spray-4pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "American Tourister Stratum 2.0 Hardside Carry-On, Jet Black",
+    "summary": "An expandable American Tourister Stratum 2.0 hardside spinner carry-on in jet black. Sold at Amazon.",
+    "url": "/deals/#american-tourister-stratum-2-carry-on-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]
