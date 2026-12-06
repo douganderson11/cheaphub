@@ -573,13 +573,6 @@
     "merchant": "Amazon",
     "title": "CRAFTSMAN 20V MAX 1/4-Inch Impact Driver Kit, CMCF800C1"
   },
-  "rubbermaid-brilliance-16cup-amazon": {
-    "destination": "https://www.amazon.com/dp/B0752ZJ5LF?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0752ZJ5LF",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container"
-  },
   "lasko-5586-29in-tower-heater-amazon": {
     "destination": "https://www.amazon.com/dp/B0045LTBJG?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0045LTBJG",
@@ -600,13 +593,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker, Black"
-  },
-  "shark-ai-ultra-robot-vacuum-av2511ae-amazon": {
-    "destination": "https://www.amazon.com/dp/B09T4YZGQR?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09T4YZGQR",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Shark AI Ultra Robot Vacuum with Self-Empty Base, AV2511AE"
   },
   "bissell-crosswave-turbo-3888a-amazon": {
     "destination": "https://www.amazon.com/dp/B0C9V48DDZ?tag=cheaphubus-20",
@@ -734,13 +720,6 @@
     "merchant": "Amazon",
     "title": "Ninja Air Fryer Pro, 5-Quart, Grey, AF141"
   },
-  "ninja-hyperheat-pressure-cooker-pc201gy-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GHPPYJ8N?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GHPPYJ8N",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ninja HyperHeat 9-in-1 Pressure Cooker, 6.5-Quart, Dark Gray, PC201GY"
-  },
   "ninja-slushi-frozen-drink-maker-fs351br-amazon": {
     "destination": "https://www.amazon.com/dp/B0HC7N76GW?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0HC7N76GW",
@@ -754,13 +733,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush, Black"
-  },
-  "bissell-cleanview-upright-4438-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FXXYXQ6Z?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FXXYXQ6Z",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Bissell CleanView Full-Size Upright Vacuum, 4438"
   },
   "cuisinart-air-fryer-6qt-air-200nas-amazon": {
     "destination": "https://www.amazon.com/dp/B0BYF8PT3L?tag=cheaphubus-20",
@@ -839,13 +811,6 @@
     "merchant": "Amazon",
     "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B"
   },
-  "instant-pot-rio-6qt-amazon": {
-    "destination": "https://www.amazon.com/dp/B0B4PQDFCL?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0B4PQDFCL",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Instant Pot Rio 6-Quart 7-in-1 Pressure Cooker, Black"
-  },
   "izze-sparkling-juice-variety-24pk-amazon": {
     "destination": "https://www.amazon.com/dp/B00XA0DP86?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00XA0DP86",
@@ -873,5 +838,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "American Tourister Stratum 2.0 Hardside Carry-On, Jet Black"
+  },
+  "craftsman-3pc-adjustable-wrench-set-cmmt12001-amazon": {
+    "destination": "https://www.amazon.com/dp/B07QQ8P5K6?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07QQ8P5K6",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "CRAFTSMAN 3-Piece Adjustable Wrench Set, SAE and Metric (CMMT12001)"
+  },
+  "shark-navigator-lift-away-nv360-amazon": {
+    "destination": "https://www.amazon.com/dp/B00JH98GR4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00JH98GR4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark Navigator Lift-Away Upright Vacuum, Blue, NV360"
+  },
+  "keurig-k-duo-gen2-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0D8LXRHQ8?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0D8LXRHQ8",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Keurig K-Duo Gen 2 Hot and Iced Coffee Maker, Black"
+  },
+  "bella-2slice-slim-toaster-oatmilk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CYJBB2JQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CYJBB2JQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "bella Fits-Anywhere 2-Slice Slim Toaster, Oatmilk"
+  },
+  "craftsman-262pc-versastack-tool-set-cmmt45309-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CNKXHGZT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CNKXHGZT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "CRAFTSMAN 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK (CMMT45309)"
+  },
+  "under-armour-hustle-6-backpack-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CHGWX7HG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CHGWX7HG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Under Armour Hustle 6.0 Backpack, Black"
+  },
+  "scotch-brite-zero-scratch-sponges-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0043P0IAK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0043P0IAK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack"
+  },
+  "etekcity-food-kitchen-scale-11lb-amazon": {
+    "destination": "https://www.amazon.com/dp/B0113UZJE2?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0113UZJE2",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Etekcity Food Kitchen Scale, 11 lb"
   }
 }
