@@ -700,13 +700,6 @@
     "topic": "Home"
   },
   {
-    "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container",
-    "summary": "Rubbermaid's Brilliance 16-cup container is clear with a grey lid, and it's airtight for pantry staples such as flour and sugar. Sold at Amazon.",
-    "url": "/deals/#rubbermaid-brilliance-16cup-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Lasko 29-Inch Tower Space Heater with Remote, Model 5586",
     "summary": "Lasko model 5586, a black 29-inch tower heater with a remote. The listing rates the ceramic element at 1,500 watts. Sold at Amazon.",
     "url": "/deals/#lasko-5586-29in-tower-heater-amazon",
@@ -726,13 +719,6 @@
     "url": "/deals/#keurig-k-classic-coffee-maker-black-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Shark AI Ultra Robot Vacuum with Self-Empty Base, AV2511AE",
-    "summary": "Shark's AI Ultra robot vacuum with a bagless self-empty base, built for a mix of carpet and hard floors. Sold at Amazon.",
-    "url": "/deals/#shark-ai-ultra-robot-vacuum-av2511ae-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "BISSELL CrossWave Turbo Wet/Dry Vacuum Mop, 3888A",
@@ -861,13 +847,6 @@
     "topic": "Home"
   },
   {
-    "title": "Ninja HyperHeat 9-in-1 Pressure Cooker, 6.5-Quart, Dark Gray, PC201GY",
-    "summary": "Ninja's 6.5-quart HyperHeat pressure cooker, model PC201GY, in dark gray, with a removable pot. Sold at Amazon.",
-    "url": "/deals/#ninja-hyperheat-pressure-cooker-pc201gy-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Ninja SLUSHi Smart Frozen Drink Maker, FS351BR",
     "summary": "Ninja's SLUSHi frozen drink maker, model FS351BR. Sold at Amazon.",
     "url": "/deals/#ninja-slushi-frozen-drink-maker-fs351br-amazon",
@@ -880,13 +859,6 @@
     "url": "/deals/#philips-sonicare-4100-black-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Bissell CleanView Full-Size Upright Vacuum, 4438",
-    "summary": "Bissell's CleanView full-size upright vacuum, model 4438. Sold at Amazon.",
-    "url": "/deals/#bissell-cleanview-upright-4438-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Cuisinart 6-Quart Basket Air Fryer, AIR-200NAS",
@@ -966,13 +938,6 @@
     "topic": "Home"
   },
   {
-    "title": "Instant Pot Rio 6-Quart 7-in-1 Pressure Cooker, Black",
-    "summary": "Instant Pot's Rio 6-quart cooker in black, with pressure, slow cook, saut\u00e9, steam, rice, yogurt, and keep-warm. Sold at Amazon.",
-    "url": "/deals/#instant-pot-rio-6qt-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count",
     "summary": "Twenty-four 8.4-ounce cans of Izze sparkling juice: blackberry, clementine, apple, and grapefruit. Sold at Amazon.",
     "url": "/deals/#izze-sparkling-juice-variety-24pk-amazon",
@@ -999,5 +964,61 @@
     "url": "/deals/#american-tourister-stratum-2-carry-on-black-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "CRAFTSMAN 3-Piece Adjustable Wrench Set, SAE and Metric (CMMT12001)",
+    "summary": "CRAFTSMAN's CMMT12001 is a 3-piece adjustable wrench set with SAE and metric markings and a polished chrome finish. Sold at Amazon.",
+    "url": "/deals/#craftsman-3pc-adjustable-wrench-set-cmmt12001-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark Navigator Lift-Away Upright Vacuum, Blue, NV360",
+    "summary": "Shark's blue NV360 Navigator Lift-Away is an upright with a HEPA filter and a pod that comes off for stairs. Sold at Amazon.",
+    "url": "/deals/#shark-navigator-lift-away-nv360-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Keurig K-Duo Gen 2 Hot and Iced Coffee Maker, Black",
+    "summary": "The K-Duo Gen 2 in black brews a single K-Cup or a carafe of ground coffee. The page lists Strong Brew and Extra Hot for the single cup. Sold at Amazon.",
+    "url": "/deals/#keurig-k-duo-gen2-black-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "bella Fits-Anywhere 2-Slice Slim Toaster, Oatmilk",
+    "summary": "bella's oatmilk Fits-Anywhere toaster is 3.58 inches deep, with one extra-wide slot and six shade settings. Sold at Amazon.",
+    "url": "/deals/#bella-2slice-slim-toaster-oatmilk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "CRAFTSMAN 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK (CMMT45309)",
+    "summary": "CRAFTSMAN's CMMT45309 packs 262 pieces, including sockets, ratchets, wrenches, and hex keys, in a 3-drawer VERSASTACK box. Sold at Amazon.",
+    "url": "/deals/#craftsman-262pc-versastack-tool-set-cmmt45309-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Under Armour Hustle 6.0 Backpack, Black",
+    "summary": "Under Armour's black Hustle 6.0 backpack has a laptop sleeve listed for up to a 16-inch MacBook Pro and a side pocket for a 32-ounce bottle. Sold at Amazon.",
+    "url": "/deals/#under-armour-hustle-6-backpack-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack",
+    "summary": "A 6-count pack of Scotch-Brite zero-scratch scrub sponges, model 526-6. Sold at Amazon.",
+    "url": "/deals/#scotch-brite-zero-scratch-sponges-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Etekcity Food Kitchen Scale, 11 lb",
+    "summary": "Etekcity's EK6015 kitchen scale switches between grams and ounces and weighs up to 11 pounds. Sold at Amazon.",
+    "url": "/deals/#etekcity-food-kitchen-scale-11lb-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
