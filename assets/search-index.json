@@ -574,13 +574,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Maruchan Yakisoba Cheddar Cheese Noodles, 8 Pack",
-    "summary": "Eight 3.96-ounce cups of Maruchan Yakisoba in a cheddar cheese sauce. You add water and microwave them. Sold at Amazon.",
-    "url": "/deals/#maruchan-yakisoba-cheddar-8pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Travel Inspira Digital Luggage Scale",
     "summary": "A hanging digital luggage scale with a backlit screen. The listing says it reads up to 110 pounds and the box includes a battery. Sold at Amazon.",
     "url": "/deals/#travel-inspira-digital-luggage-scale-amazon",
@@ -924,13 +917,6 @@
     "topic": "Home"
   },
   {
-    "title": "CRAFTSMAN V20 LED Work Light, 140 Lumens, CMCL020B",
-    "summary": "A CRAFTSMAN V20 handheld work light, model CMCL020B, with a pivoting head and a 140-lumen beam. Sold at Amazon.",
-    "url": "/deals/#craftsman-v20-led-work-light-cmcl020b-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B",
     "summary": "A stainless Cuisinart butter wheel, model CBW-201B, for coating buns or bread on a griddle. Sold at Amazon.",
     "url": "/deals/#cuisinart-butter-wheel-cbw-201b-amazon",
@@ -1020,5 +1006,61 @@
     "url": "/deals/#etekcity-food-kitchen-scale-11lb-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum, HEPA, 39883",
+    "summary": "BISSELL's 39883 Pet Hair Eraser Allergen Lift-Off has a canister that comes off the handle and a HEPA filter the listing says holds dust inside the vacuum. Sold at Amazon.",
+    "url": "/deals/#bissell-pet-hair-eraser-lift-off-39883-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Almond Cream, KSM150PS",
+    "summary": "KitchenAid's almond cream Artisan, model KSM150PS, is a 5-quart tilt-head stand mixer with a metal body. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-almond-cream-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ninja UltraCrush Professional Blender, 1000W, BP201",
+    "summary": "Ninja's BP201 UltraCrush is a 1000-watt blender with three speeds and a pitcher the title lists at 72 ounces. Sold at Amazon.",
+    "url": "/deals/#ninja-ultracrush-blender-bp201-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ninja Kitchen System Pro, 1500W, 72 oz, Black, BL770",
+    "summary": "The Ninja BL770 Kitchen System Pro is a 1500-watt blender and food processor with a 72-ounce pitcher. Sold at Amazon.",
+    "url": "/deals/#ninja-kitchen-system-pro-bl770-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DEWALT 20V MAX Drill and Impact Driver Kit, DCK277D2",
+    "summary": "DEWALT's DCK277D2 pairs a 20V MAX drill with a 1/4-inch impact driver, and the product details say two batteries are included. Sold at Amazon.",
+    "url": "/deals/#dewalt-20v-drill-impact-kit-dck277d2-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Keurig K-Express Compact Single Serve Coffee Maker, Black",
+    "summary": "Keurig's black K-Express is a compact one-cup brewer, and the page lists a Strong Brew setting. Sold at Amazon.",
+    "url": "/deals/#keurig-k-express-compact-black-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Core Power Fairlife Chocolate Protein Shake, 26g, 14 oz, 12 Pack",
+    "summary": "Twelve 14-ounce bottles of Core Power chocolate shakes, with 26 grams of protein in each bottle. Sold at Amazon.",
+    "url": "/deals/#core-power-fairlife-chocolate-26g-12pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Kleenex Disposable Paper Hand Towels, 6 Boxes, 60 Count",
+    "summary": "Six boxes of Kleenex disposable paper hand towels, 60 towels in each box. Sold at Amazon.",
+    "url": "/deals/#kleenex-paper-hand-towels-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]
