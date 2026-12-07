@@ -447,13 +447,6 @@
     "merchant": "Amazon",
     "title": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50 Count"
   },
-  "maruchan-yakisoba-cheddar-8pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0025UMAZQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0025UMAZQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Maruchan Yakisoba Cheddar Cheese Noodles, 8 Pack"
-  },
   "travel-inspira-digital-luggage-scale-amazon": {
     "destination": "https://www.amazon.com/dp/B07QFTGGYF?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07QFTGGYF",
@@ -797,13 +790,6 @@
     "merchant": "Amazon",
     "title": "Klein Tools 93MCLS Mini Cross-Line Laser Level, 35-Foot"
   },
-  "craftsman-v20-led-work-light-cmcl020b-amazon": {
-    "destination": "https://www.amazon.com/dp/B07KKB4RJ4?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07KKB4RJ4",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "CRAFTSMAN V20 LED Work Light, 140 Lumens, CMCL020B"
-  },
   "cuisinart-butter-wheel-cbw-201b-amazon": {
     "destination": "https://www.amazon.com/dp/B07M6ZVKJR?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07M6ZVKJR",
@@ -894,5 +880,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Etekcity Food Kitchen Scale, 11 lb"
+  },
+  "bissell-pet-hair-eraser-lift-off-39883-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DP5JNLQR?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DP5JNLQR",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum, HEPA, 39883"
+  },
+  "kitchenaid-artisan-5qt-ksm150ps-almond-cream-amazon": {
+    "destination": "https://www.amazon.com/dp/B00007G309?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00007G309",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Almond Cream, KSM150PS"
+  },
+  "ninja-ultracrush-blender-bp201-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GH8PVFHS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GH8PVFHS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja UltraCrush Professional Blender, 1000W, BP201"
+  },
+  "ninja-kitchen-system-pro-bl770-amazon": {
+    "destination": "https://www.amazon.com/dp/B00939I7EK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00939I7EK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Kitchen System Pro, 1500W, 72 oz, Black, BL770"
+  },
+  "dewalt-20v-drill-impact-kit-dck277d2-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C3PQHGR7?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C3PQHGR7",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DEWALT 20V MAX Drill and Impact Driver Kit, DCK277D2"
+  },
+  "keurig-k-express-compact-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B09715G57M?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09715G57M",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Keurig K-Express Compact Single Serve Coffee Maker, Black"
+  },
+  "core-power-fairlife-chocolate-26g-12pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B07LD2NV9X?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07LD2NV9X",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Core Power Fairlife Chocolate Protein Shake, 26g, 14 oz, 12 Pack"
+  },
+  "kleenex-paper-hand-towels-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B00BFUSDO4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00BFUSDO4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kleenex Disposable Paper Hand Towels, 6 Boxes, 60 Count"
   }
 }
