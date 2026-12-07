@@ -30,6 +30,22 @@
       category: "travel",
       ceiling: ["under_25", "under_50"]
     },
+    "travel-accessories-under-50": {
+      ids: [
+        "travelon-self-laminating-luggage-tags-3pk-amazon",
+        "travel-inspira-digital-luggage-scale-amazon",
+        "european-type-c-plug-adapter-2pk-amazon",
+        "epicka-universal-travel-adapter-6port-amazon",
+        "cabeau-evolution-classic-travel-pillow-target",
+        "zeoprix-memory-foam-travel-neck-pillow-black-amazon",
+        "nalgene-32oz-wide-mouth-amazon",
+        "powcan-26oz-bottle-cotton-candy-amazon",
+        "zojirushi-stainless-mug-16oz-smoky-blue-amazon",
+        "packit-freezable-lunch-bag-travel-note",
+        "jansport-superbreak-one-backpack-black-amazon",
+        "under-armour-hustle-6-backpack-black-amazon"
+      ]
+    },
     "everyday-staples": {
       category: "everyday"
     },
