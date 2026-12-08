@@ -33,7 +33,6 @@
     "travel-accessories-under-50": {
       ids: [
         "travelon-self-laminating-luggage-tags-3pk-amazon",
-        "travel-inspira-digital-luggage-scale-amazon",
         "european-type-c-plug-adapter-2pk-amazon",
         "epicka-universal-travel-adapter-6port-amazon",
         "cabeau-evolution-classic-travel-pillow-target",
@@ -71,14 +70,14 @@
     },
     "carry-on-luggage-under-150": {
       ids: [
+        "samsonite-solyte-dlx-20in-midnight-black-amazon",
         "trips-axis-20in-carry-on-amazon",
         "jessica-simpson-aris-20in-carry-on-niagara-amazon",
         "wrangler-22in-hardside-spinner-lilac-amazon",
         "kenneth-cole-chelsea-underseat-laptop-amazon",
         "kenneth-cole-diamond-tower-2pc-luggage-amazon",
         "kenneth-cole-madison-square-2pc-luggage-amazon",
-        "jessica-simpson-countryside-3pc-set-amazon",
-        "samsonite-omni-pc-24in-black-amazon"
+        "jessica-simpson-countryside-3pc-set-amazon"
       ]
     },
     "everyday-restock-under-25": {
