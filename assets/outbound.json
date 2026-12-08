@@ -405,13 +405,6 @@
     "merchant": "Amazon",
     "title": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner, 3353"
   },
-  "samsonite-omni-pc-24in-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B013WFNVGY?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B013WFNVGY",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Samsonite Omni PC 24-Inch Hardside Checked Luggage, Black"
-  },
   "hellmanns-real-mayo-20oz-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B091DCC2CH?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B091DCC2CH",
@@ -446,13 +439,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50 Count"
-  },
-  "travel-inspira-digital-luggage-scale-amazon": {
-    "destination": "https://www.amazon.com/dp/B07QFTGGYF?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07QFTGGYF",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Travel Inspira Digital Luggage Scale"
   },
   "jansport-superbreak-one-backpack-black-amazon": {
     "destination": "https://www.amazon.com/dp/B0007QCQGI?tag=cheaphubus-20",
@@ -509,13 +495,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "KitchenAid Albany Mini Oven Mitt 2-Pack, Honey"
-  },
-  "nutribullet-power-core-1400w-matte-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GL4XLTDQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GL4XLTDQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "nutribullet Power Core Blender, 1400W, Matte Black"
   },
   "wrangler-22in-hardside-spinner-lilac-amazon": {
     "destination": "https://www.amazon.com/dp/B0C7YWMBGP?tag=cheaphubus-20",
@@ -692,26 +671,12 @@
     "merchant": "Amazon",
     "title": "Coffee mate Creamer Singles Variety Pack, 150 Count"
   },
-  "zoa-zero-sugar-strawberry-watermelon-12pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BPJ55NDP?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BPJ55NDP",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "ZOA Zero Sugar Energy Drink, Strawberry Watermelon, 12-Pack"
-  },
   "hamilton-beach-3in1-indoor-grill-griddle-amazon": {
     "destination": "https://www.amazon.com/dp/B0083I7TCI?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0083I7TCI",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Hamilton Beach 3-in-1 Electric Indoor Grill and Griddle"
-  },
-  "ninja-air-fryer-pro-af141-5qt-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CSZ7WBYW?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CSZ7WBYW",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ninja Air Fryer Pro, 5-Quart, Grey, AF141"
   },
   "ninja-slushi-frozen-drink-maker-fs351br-amazon": {
     "destination": "https://www.amazon.com/dp/B0HC7N76GW?tag=cheaphubus-20",
@@ -782,13 +747,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack"
-  },
-  "klein-93mcls-mini-cross-line-laser-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CNDCR749?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CNDCR749",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Klein Tools 93MCLS Mini Cross-Line Laser Level, 35-Foot"
   },
   "cuisinart-butter-wheel-cbw-201b-amazon": {
     "destination": "https://www.amazon.com/dp/B07M6ZVKJR?tag=cheaphubus-20",
@@ -923,18 +881,67 @@
     "merchant": "Amazon",
     "title": "Keurig K-Express Compact Single Serve Coffee Maker, Black"
   },
-  "core-power-fairlife-chocolate-26g-12pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B07LD2NV9X?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07LD2NV9X",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Core Power Fairlife Chocolate Protein Shake, 26g, 14 oz, 12 Pack"
-  },
   "kleenex-paper-hand-towels-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B00BFUSDO4?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00BFUSDO4",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Kleenex Disposable Paper Hand Towels, 6 Boxes, 60 Count"
+  },
+  "starbucks-strawberry-acai-refresher-concentrate-32oz-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FQDCP3MN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FQDCP3MN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Starbucks Strawberry Acai Refreshers Concentrate, 32 fl oz"
+  },
+  "american-tourister-stratum-3-28in-pink-blush-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FJP975YL?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FJP975YL",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
+  },
+  "oxo-poultry-shears-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B000PGG7ZQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000PGG7ZQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "OXO Good Grips Spring-Loaded Poultry Shears, Black"
+  },
+  "rubbermaid-brilliance-plastic-16cup-3pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B09QHBLG59?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09QHBLG59",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count"
+  },
+  "oxo-rice-washing-colander-amazon": {
+    "destination": "https://www.amazon.com/dp/B016BA0AAM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B016BA0AAM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "OXO Good Grips Rice and Small Grains Washing Colander"
+  },
+  "samsonite-solyte-dlx-20in-midnight-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B07PLKWGTZ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07PLKWGTZ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Solyte DLX Softside Expandable Carry-On, 20-Inch, Midnight Black"
+  },
+  "keurig-k-iced-gray-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BSMGNYN3?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BSMGNYN3",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Keurig K-Iced Single Serve Coffee Maker, Gray"
+  },
+  "kitchenaid-ksmmga-food-grinder-attachment-amazon": {
+    "destination": "https://www.amazon.com/dp/B07GK7XKJK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07GK7XKJK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers"
   }
 }

@@ -532,13 +532,6 @@
     "topic": "Home"
   },
   {
-    "title": "Samsonite Omni PC 24-Inch Hardside Checked Luggage, Black",
-    "summary": "A black 24-inch Samsonite Omni PC checked spinner, scratch-resistant polycarbonate, with side TSA locks. Sold at Amazon.",
-    "url": "/deals/#samsonite-omni-pc-24in-black-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack",
     "summary": "Three 20-ounce squeeze bottles of Hellmann's real mayonnaise. Sold at Amazon.",
     "url": "/deals/#hellmanns-real-mayo-20oz-3pk-amazon",
@@ -572,13 +565,6 @@
     "url": "/deals/#swiss-miss-milk-chocolate-cocoa-50ct-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Travel Inspira Digital Luggage Scale",
-    "summary": "A hanging digital luggage scale with a backlit screen. The listing says it reads up to 110 pounds and the box includes a battery. Sold at Amazon.",
-    "url": "/deals/#travel-inspira-digital-luggage-scale-amazon",
-    "type": "Product",
-    "topic": "Travel"
   },
   {
     "title": "JanSport SuperBreak One Backpack, Black",
@@ -633,13 +619,6 @@
     "title": "KitchenAid Albany Mini Oven Mitt 2-Pack, Honey",
     "summary": "Two honey-striped mini oven mitts, 5.5 by 8 inches, with a silicone grip print and a hanging loop on each. Sold at Amazon.",
     "url": "/deals/#kitchenaid-albany-mini-oven-mitt-2pk-honey-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "nutribullet Power Core Blender, 1400W, Matte Black",
-    "summary": "A matte black full-size nutribullet with a 1400-watt motor, a 72-ounce pitcher, three speeds, pulse, and a smoothie button. Sold at Amazon.",
-    "url": "/deals/#nutribullet-power-core-1400w-matte-black-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -819,23 +798,9 @@
     "topic": "Everyday"
   },
   {
-    "title": "ZOA Zero Sugar Energy Drink, Strawberry Watermelon, 12-Pack",
-    "summary": "A 12-pack of ZOA zero-sugar energy drink, strawberry watermelon, 12 ounces a can. Sold at Amazon.",
-    "url": "/deals/#zoa-zero-sugar-strawberry-watermelon-12pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Hamilton Beach 3-in-1 Electric Indoor Grill and Griddle",
     "summary": "Hamilton Beach's indoor grill with a reversible griddle plate. Sold at Amazon.",
     "url": "/deals/#hamilton-beach-3in1-indoor-grill-griddle-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Ninja Air Fryer Pro, 5-Quart, Grey, AF141",
-    "summary": "Ninja's 5-quart Air Fryer Pro, model AF141, in grey. The listing gives it four jobs: air fry, roast, reheat, and dehydrate. Sold at Amazon.",
-    "url": "/deals/#ninja-air-fryer-pro-af141-5qt-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -908,13 +873,6 @@
     "url": "/deals/#coca-cola-16-9oz-bottles-6pk-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Klein Tools 93MCLS Mini Cross-Line Laser Level, 35-Foot",
-    "summary": "Klein's 93MCLS throws a red cross line out to 35 feet and comes with a magnetic bracket and a carrying case. Sold at Amazon.",
-    "url": "/deals/#klein-93mcls-mini-cross-line-laser-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B",
@@ -1050,17 +1008,66 @@
     "topic": "Everyday"
   },
   {
-    "title": "Core Power Fairlife Chocolate Protein Shake, 26g, 14 oz, 12 Pack",
-    "summary": "Twelve 14-ounce bottles of Core Power chocolate shakes, with 26 grams of protein in each bottle. Sold at Amazon.",
-    "url": "/deals/#core-power-fairlife-chocolate-26g-12pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Kleenex Disposable Paper Hand Towels, 6 Boxes, 60 Count",
     "summary": "Six boxes of Kleenex disposable paper hand towels, 60 towels in each box. Sold at Amazon.",
     "url": "/deals/#kleenex-paper-hand-towels-6pk-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Starbucks Strawberry Acai Refreshers Concentrate, 32 fl oz",
+    "summary": "A 32-ounce bottle of Starbucks Strawberry Acai Refreshers concentrate. The page says it is 18% juice and that one bottle makes 5 drinks when mixed as directed. Sold at Amazon.",
+    "url": "/deals/#starbucks-strawberry-acai-refresher-concentrate-32oz-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush",
+    "summary": "American Tourister's pink blush Stratum 3.0 is a 28-inch checked spinner. A bullet lists a 10.98 lb weight and an extra 1.5 inches of expansion. Sold at Amazon.",
+    "url": "/deals/#american-tourister-stratum-3-28in-pink-blush-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "OXO Good Grips Spring-Loaded Poultry Shears, Black",
+    "summary": "OXO's black Good Grips poultry shears have spring-loaded handles, and the blades come apart for cleaning. Sold at Amazon.",
+    "url": "/deals/#oxo-poultry-shears-black-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count",
+    "summary": "Three 16-cup Rubbermaid Brilliance containers in Tritan plastic, each with a lid and a half-cup scoop. Sold at Amazon.",
+    "url": "/deals/#rubbermaid-brilliance-plastic-16cup-3pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "OXO Good Grips Rice and Small Grains Washing Colander",
+    "summary": "OXO's rice and small-grains colander holds rinse water so you can see when it runs clear, and the pour spout has extra drain holes. Sold at Amazon.",
+    "url": "/deals/#oxo-rice-washing-colander-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Samsonite Solyte DLX Softside Expandable Carry-On, 20-Inch, Midnight Black",
+    "summary": "Samsonite's midnight black Solyte DLX is a 20-inch softside spinner. The page lists packing dimensions of 19 by 13.5 by 7.75 inches and a weight of 7.1 lb. Sold at Amazon.",
+    "url": "/deals/#samsonite-solyte-dlx-20in-midnight-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Keurig K-Iced Single Serve Coffee Maker, Gray",
+    "summary": "Keurig's gray K-Iced brews a hot cup or an iced one. The page says Brew Over Ice starts hotter, then cools so the ice melts less. Sold at Amazon.",
+    "url": "/deals/#keurig-k-iced-gray-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers",
+    "summary": "KitchenAid's KSMMGA metal food grinder attaches to a stand mixer hub. The box includes fine, medium, and coarse plates plus two sausage stuffer tubes. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-ksmmga-food-grinder-attachment-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
