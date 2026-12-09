@@ -329,13 +329,6 @@
     "topic": "Home"
   },
   {
-    "title": "Rubbermaid Brilliance Glass 8-Cup Food Storage Container with Lid",
-    "summary": "Leak-resistant glass container with venting lid for leftovers and meal prep without staining. Sold at Target.",
-    "url": "/deals/#rubbermaid-brilliance-glass-8cup-target",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "OXO Good Grips Kitchen and Herb Scissors",
     "summary": "Kitchen and herb scissors with an herb stripper, linked to the locked Amazon listing for this model. Sold at Amazon.",
     "url": "/deals/#oxo-kitchen-herb-scissors-oxo-com",
@@ -567,13 +560,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "JanSport SuperBreak One Backpack, Black",
-    "summary": "A black JanSport SuperBreak One. The product name describes one main compartment and a front pocket with a built-in organizer. Sold at Amazon.",
-    "url": "/deals/#jansport-superbreak-one-backpack-black-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Tramontina Signature Tri-Ply 12-Inch Frying Pan",
     "summary": "A 12-inch Tramontina Signature frying pan. The listing says the body is tri-ply clad stainless with an aluminum core, and that the pan is oven-safe to 500\u00b0F. Sold at Amazon.",
     "url": "/deals/#tramontina-signature-12in-frying-pan-amazon",
@@ -635,13 +621,6 @@
     "url": "/deals/#trips-axis-20in-carry-on-amazon",
     "type": "Product",
     "topic": "Travel"
-  },
-  {
-    "title": "MEATER Plus Smart Meat Thermometer, Walnut",
-    "summary": "A wireless MEATER Plus meat thermometer in walnut, for the grill or the oven. The listing puts the Bluetooth range at 165 feet. Sold at Amazon.",
-    "url": "/deals/#meater-plus-smart-thermometer-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Permanent Outdoor Lights for House, 50ft RGB+IC",
@@ -959,13 +938,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Etekcity Food Kitchen Scale, 11 lb",
-    "summary": "Etekcity's EK6015 kitchen scale switches between grams and ounces and weighs up to 11 pounds. Sold at Amazon.",
-    "url": "/deals/#etekcity-food-kitchen-scale-11lb-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum, HEPA, 39883",
     "summary": "BISSELL's 39883 Pet Hair Eraser Allergen Lift-Off has a canister that comes off the handle and a HEPA filter the listing says holds dust inside the vacuum. Sold at Amazon.",
     "url": "/deals/#bissell-pet-hair-eraser-lift-off-39883-amazon",
@@ -1069,5 +1041,75 @@
     "url": "/deals/#kitchenaid-ksmmga-food-grinder-attachment-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "Ninja Flip Toaster Oven and Air Fryer, Stainless, SP151",
+    "summary": "Ninja's stainless SP151 is a large countertop oven that flips up to air fry. The page lists it as model SP151. Sold at Amazon.",
+    "url": "/deals/#ninja-flip-toaster-oven-sp151-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Instant Pot Vortex Plus Mini 4-Quart Air Fryer, Stainless",
+    "summary": "Instant Pot's stainless Vortex Plus Mini is a 4-quart air fryer with six cooking functions. Sold at Amazon.",
+    "url": "/deals/#instant-pot-vortex-plus-mini-4qt-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Nespresso Vertuo Pop+ Deluxe by De'Longhi, ENV95WG",
+    "summary": "De'Longhi's Nespresso Vertuo Pop+ Deluxe, model ENV95WG, brews coffee and espresso from Vertuo pods. Sold at Amazon.",
+    "url": "/deals/#nespresso-vertuo-pop-plus-deluxe-env95-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Echo Dot Max, Amethyst",
+    "summary": "The amethyst Echo Dot Max is Amazon's larger Dot speaker for a living room. Other colors are separate listings. Sold at Amazon.",
+    "url": "/deals/#echo-dot-max-amethyst-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Cuisinart Precision Master 5.5-Quart Stand Mixer, SM-50",
+    "summary": "Cuisinart's Precision Master SM-50 is a 5.5-quart stand mixer with 12 speeds and a 500-watt motor. Sold at Amazon.",
+    "url": "/deals/#cuisinart-precision-master-sm50-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Bissell CleanView Max Allergen Upright Vacuum, 4377",
+    "summary": "Bissell's CleanView Max Allergen is an upright vacuum, model 4377. Sold at Amazon.",
+    "url": "/deals/#bissell-cleanview-max-allergen-4377-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Hamilton Beach Double Flip Belgian Waffle Maker, 26021",
+    "summary": "Hamilton Beach model 26021 is a flip Belgian waffle maker that cooks two waffles. Sold at Amazon.",
+    "url": "/deals/#hamilton-beach-double-flip-waffle-26021-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Cuisinart 15-Piece Triple Rivet Knife Set, White, C77WTR-15P",
+    "summary": "Cuisinart's white C77WTR-15P is a 15-piece triple-rivet knife block, and the set includes steak knives. Sold at Amazon.",
+    "url": "/deals/#cuisinart-15pc-triple-rivet-knife-set-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Lodge 12-Inch Cast Iron Skillet, Spacious Skies",
+    "summary": "Lodge's 12-inch pre-seasoned skillet in the Spacious Skies finish, model L10SKA250. Sold at Amazon.",
+    "url": "/deals/#lodge-12in-skillet-spacious-skies-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Samsonite Tote-A-Ton 32.5-Inch Duffel, Turquoise",
+    "summary": "Samsonite's turquoise Tote-A-Ton is a 32.5-inch duffel, model 41210-1879. Sold at Amazon.",
+    "url": "/deals/#samsonite-tote-a-ton-32in-turquoise-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]
