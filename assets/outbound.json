@@ -181,13 +181,6 @@
     "merchant": "Target",
     "title": "Microplane Premium Classic Fine Zester / Grater (Dark Blue)"
   },
-  "rubbermaid-brilliance-glass-8cup-target": {
-    "destination": "https://www.target.com/p/rubbermaid-8-cup-1-9-liter-large-brilliance-glass/-/A-79652750",
-    "product_url": "https://www.target.com/p/rubbermaid-8-cup-1-9-liter-large-brilliance-glass/-/A-79652750",
-    "affiliate_url": null,
-    "merchant": "Target",
-    "title": "Rubbermaid Brilliance Glass 8-Cup Food Storage Container with Lid"
-  },
   "oxo-kitchen-herb-scissors-oxo-com": {
     "destination": "https://www.amazon.com/OXO-Grips-Multi-Purpose-Kitchen-Shears/dp/B000KILLXM?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/OXO-Grips-Multi-Purpose-Kitchen-Shears/dp/B000KILLXM",
@@ -440,13 +433,6 @@
     "merchant": "Amazon",
     "title": "Swiss Miss Milk Chocolate Hot Cocoa Mix, 50 Count"
   },
-  "jansport-superbreak-one-backpack-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0007QCQGI?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0007QCQGI",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "JanSport SuperBreak One Backpack, Black"
-  },
   "tramontina-signature-12in-frying-pan-amazon": {
     "destination": "https://www.amazon.com/dp/B00JAP44MQ?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00JAP44MQ",
@@ -509,13 +495,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On"
-  },
-  "meater-plus-smart-thermometer-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FGQ6MKKH?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FGQ6MKKH",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "MEATER Plus Smart Meat Thermometer, Walnut"
   },
   "ecoeve-50ft-permanent-outdoor-lights-amazon": {
     "destination": "https://www.amazon.com/dp/B0HBWNCBCG?tag=cheaphubus-20",
@@ -832,13 +811,6 @@
     "merchant": "Amazon",
     "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack"
   },
-  "etekcity-food-kitchen-scale-11lb-amazon": {
-    "destination": "https://www.amazon.com/dp/B0113UZJE2?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0113UZJE2",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Etekcity Food Kitchen Scale, 11 lb"
-  },
   "bissell-pet-hair-eraser-lift-off-39883-amazon": {
     "destination": "https://www.amazon.com/dp/B0DP5JNLQR?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0DP5JNLQR",
@@ -943,5 +915,75 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers"
+  },
+  "ninja-flip-toaster-oven-sp151-amazon": {
+    "destination": "https://www.amazon.com/dp/B0D1CXL52G?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0D1CXL52G",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Flip Toaster Oven and Air Fryer, Stainless, SP151"
+  },
+  "instant-pot-vortex-plus-mini-4qt-amazon": {
+    "destination": "https://www.amazon.com/dp/B08R6KMBQT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08R6KMBQT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Instant Pot Vortex Plus Mini 4-Quart Air Fryer, Stainless"
+  },
+  "nespresso-vertuo-pop-plus-deluxe-env95-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H9DC6DD8?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H9DC6DD8",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Nespresso Vertuo Pop+ Deluxe by De'Longhi, ENV95WG"
+  },
+  "echo-dot-max-amethyst-amazon": {
+    "destination": "https://www.amazon.com/dp/B0D6V1H9PM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0D6V1H9PM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Echo Dot Max, Amethyst"
+  },
+  "cuisinart-precision-master-sm50-amazon": {
+    "destination": "https://www.amazon.com/dp/B01K2FQ4DE?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01K2FQ4DE",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cuisinart Precision Master 5.5-Quart Stand Mixer, SM-50"
+  },
+  "bissell-cleanview-max-allergen-4377-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GFXNFHNP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GFXNFHNP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Bissell CleanView Max Allergen Upright Vacuum, 4377"
+  },
+  "hamilton-beach-double-flip-waffle-26021-amazon": {
+    "destination": "https://www.amazon.com/dp/B084P5CCZC?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B084P5CCZC",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach Double Flip Belgian Waffle Maker, 26021"
+  },
+  "cuisinart-15pc-triple-rivet-knife-set-amazon": {
+    "destination": "https://www.amazon.com/dp/B01ALYD1WI?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01ALYD1WI",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cuisinart 15-Piece Triple Rivet Knife Set, White, C77WTR-15P"
+  },
+  "lodge-12in-skillet-spacious-skies-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GK34FJ7R?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GK34FJ7R",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Lodge 12-Inch Cast Iron Skillet, Spacious Skies"
+  },
+  "samsonite-tote-a-ton-32in-turquoise-amazon": {
+    "destination": "https://www.amazon.com/dp/B003KR1K4A?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B003KR1K4A",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Tote-A-Ton 32.5-Inch Duffel, Turquoise"
   }
 }
