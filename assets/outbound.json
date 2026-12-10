@@ -461,13 +461,6 @@
     "merchant": "Amazon",
     "title": "Cascade Free & Clear Dishwasher Pods, 47 Count"
   },
-  "celsius-spritz-vibe-12pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0H2K3KGM5?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0H2K3KGM5",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "CELSIUS Sparkling Spritz Vibe, 12-Pack"
-  },
   "dr-pepper-mini-cans-10ct-amazon": {
     "destination": "https://www.amazon.com/dp/B07VCL2R9S?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07VCL2R9S",
@@ -985,5 +978,68 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Samsonite Tote-A-Ton 32.5-Inch Duffel, Turquoise"
+  },
+  "echo-show-8-graphite-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DC8ZMR1P",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Echo Show 8 (newest model), Graphite"
+  },
+  "kitchenaid-hand-blender-khbv53-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BWNXZWHJ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BWNXZWHJ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Variable Speed Corded Hand Blender, KHBV53, Contour Silver"
+  },
+  "kitchenaid-hand-mixer-khm512-amazon": {
+    "destination": "https://www.amazon.com/dp/B009VUHLHA?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B009VUHLHA",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid 5-Speed Hand Mixer, KHM512, Empire Red"
+  },
+  "cosori-turboblaze-6qt-air-fryer-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C33CHG99?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C33CHG99",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cosori TurboBlaze 6-Quart Air Fryer, CAF-DC601"
+  },
+  "breville-smart-oven-air-fryer-pro-bov900-amazon": {
+    "destination": "https://www.amazon.com/dp/B01N5UPTZS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01N5UPTZS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Breville Smart Oven Air Fryer Pro, BOV900BSS, Brushed Stainless"
+  },
+  "stanley-quencher-h2-40oz-peony-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CRMP3RQT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CRMP3RQT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony"
+  },
+  "kleenex-ultra-soft-facial-tissue-8pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CTD36YKK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CTD36YKK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kleenex Ultra Soft Facial Tissues, 8 Cube Boxes, 80 Count"
+  },
+  "sprite-zero-16-9oz-bottles-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B01LHMHP0C?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01LHMHP0C",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack"
+  },
+  "arm-hammer-power-sheets-50ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0G4KBVBJK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0G4KBVBJK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Arm & Hammer 5-in-1 Power Sheets Laundry Detergent, Spring Rain, 50 Count"
   }
 }
