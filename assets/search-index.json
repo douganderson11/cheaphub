@@ -588,13 +588,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "CELSIUS Sparkling Spritz Vibe, 12-Pack",
-    "summary": "Twelve 12-ounce cans of CELSIUS Sparkling Spritz Vibe. The listing says each can has 200mg of caffeine and is sugar-free. Sold at Amazon.",
-    "url": "/deals/#celsius-spritz-vibe-12pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Dr Pepper, 7.5 oz Mini Cans, 10 Count",
     "summary": "A 10-pack of Dr Pepper in 7.5-ounce mini cans. Sold at Amazon.",
     "url": "/deals/#dr-pepper-mini-cans-10ct-amazon",
@@ -1111,5 +1104,68 @@
     "url": "/deals/#samsonite-tote-a-ton-32in-turquoise-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Amazon Echo Show 8 (newest model), Graphite",
+    "summary": "Amazon's graphite Echo Show 8, the current model, with an 8.7-inch HD display and a built-in smart home hub. Sold at Amazon.",
+    "url": "/deals/#echo-show-8-graphite-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid Variable Speed Corded Hand Blender, KHBV53, Contour Silver",
+    "summary": "KitchenAid's Contour Silver KHBV53 is a corded hand blender with a variable-speed trigger and a removable blending arm. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-hand-blender-khbv53-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid 5-Speed Hand Mixer, KHM512, Empire Red",
+    "summary": "KitchenAid's Empire Red KHM512 hand mixer has five speeds and a cord that locks to either side of the body. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-hand-mixer-khm512-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Cosori TurboBlaze 6-Quart Air Fryer, CAF-DC601",
+    "summary": "Cosori's 6-quart TurboBlaze air fryer uses a ceramic-coated basket the listing describes as PFAS-free. Sold at Amazon.",
+    "url": "/deals/#cosori-turboblaze-6qt-air-fryer-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Breville Smart Oven Air Fryer Pro, BOV900BSS, Brushed Stainless",
+    "summary": "Breville's brushed stainless BOV900BSS is the Smart Oven Air Fryer Pro, a countertop oven with an air-fry function. Sold at Amazon.",
+    "url": "/deals/#breville-smart-oven-air-fryer-pro-bov900-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony",
+    "summary": "Stanley's 40-ounce Quencher H2.0 in Peony, with the FlowState lid and a handle. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-40oz-peony-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Kleenex Ultra Soft Facial Tissues, 8 Cube Boxes, 80 Count",
+    "summary": "Eight cube boxes of Kleenex Ultra Soft facial tissues, 80 three-ply sheets in each box. Sold at Amazon.",
+    "url": "/deals/#kleenex-ultra-soft-facial-tissue-8pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack",
+    "summary": "A six-pack of 16.9-ounce Sprite Zero Sugar bottles. The listing says the soda has no caffeine. Sold at Amazon.",
+    "url": "/deals/#sprite-zero-16-9oz-bottles-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Arm & Hammer 5-in-1 Power Sheets Laundry Detergent, Spring Rain, 50 Count",
+    "summary": "Arm & Hammer laundry sheets in Spring Rain. The box is 50 sheets, and the listing says that covers up to 100 small loads. Sold at Amazon.",
+    "url": "/deals/#arm-hammer-power-sheets-50ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]
