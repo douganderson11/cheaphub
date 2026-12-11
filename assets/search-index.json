@@ -525,6 +525,13 @@
     "topic": "Home"
   },
   {
+    "title": "Breville Smart Grinder Pro, BCG820BSS, Brushed Stainless",
+    "summary": "Breville's Smart Grinder Pro, a conical-burr grinder with 60 settings and a dosing timer. Sold at Amazon.",
+    "url": "/deals/#breville-smart-grinder-pro-bcg820bss-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
     "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack",
     "summary": "Three 20-ounce squeeze bottles of Hellmann's real mayonnaise. Sold at Amazon.",
     "url": "/deals/#hellmanns-real-mayo-20oz-3pk-amazon",
@@ -584,13 +591,6 @@
     "title": "Cascade Free & Clear Dishwasher Pods, 47 Count",
     "summary": "A 47-count bag of unscented Cascade Free & Clear dishwasher pods. Sold at Amazon.",
     "url": "/deals/#cascade-free-clear-dishwasher-pods-47ct-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
-    "title": "Dr Pepper, 7.5 oz Mini Cans, 10 Count",
-    "summary": "A 10-pack of Dr Pepper in 7.5-ounce mini cans. Sold at Amazon.",
-    "url": "/deals/#dr-pepper-mini-cans-10ct-amazon",
     "type": "Product",
     "topic": "Everyday"
   },
@@ -675,13 +675,6 @@
     "title": "CRAFTSMAN 189-Piece Mechanics Tool Set, CMMT12134",
     "summary": "A 189-piece CRAFTSMAN socket and wrench set with 1/4, 3/8 and 1/2-inch drives in a two-drawer case. Sold at Amazon.",
     "url": "/deals/#craftsman-189pc-mechanics-tool-set-cmmt12134-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Crock-Pot 7-Quart Programmable Slow Cooker with Locking Lid, Stainless Steel",
-    "summary": "A 7-quart programmable Crock-Pot with a locking lid, so leftovers or a potluck dish can ride in the car without sloshing. Sold at Amazon.",
-    "url": "/deals/#crock-pot-7qt-programmable-slow-cooker-mytime-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -817,13 +810,6 @@
     "url": "/deals/#mccafe-premium-roast-kcup-96ct-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Amazon Basics Digital Kitchen Scale, 11 lb, Black and Stainless Steel",
-    "summary": "An Amazon Basics kitchen scale with an LCD, a tare button, and an 11-pound capacity. Sold at Amazon.",
-    "url": "/deals/#amazon-basics-digital-kitchen-scale-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb",
@@ -1148,13 +1134,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Kleenex Ultra Soft Facial Tissues, 8 Cube Boxes, 80 Count",
-    "summary": "Eight cube boxes of Kleenex Ultra Soft facial tissues, 80 three-ply sheets in each box. Sold at Amazon.",
-    "url": "/deals/#kleenex-ultra-soft-facial-tissue-8pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack",
     "summary": "A six-pack of 16.9-ounce Sprite Zero Sugar bottles. The listing says the soda has no caffeine. Sold at Amazon.",
     "url": "/deals/#sprite-zero-16-9oz-bottles-6pk-amazon",
@@ -1167,5 +1146,40 @@
     "url": "/deals/#arm-hammer-power-sheets-50ct-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Marshall Acton III Bluetooth Home Speaker, Black",
+    "summary": "Marshall's black Acton III is a Bluetooth home speaker. Sold at Amazon.",
+    "url": "/deals/#marshall-acton-iii-black-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz",
+    "summary": "Contigo's licorice Streeterville 2.0 is a 24-ounce stainless tumbler with a flex straw and an AutoClose lid. Sold at Amazon.",
+    "url": "/deals/#contigo-streeterville-2-24oz-licorice-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Ring Battery Doorbell 2K Plus, Nickel Silver",
+    "summary": "Ring's nickel-silver Battery Doorbell 2K Plus is the current model, with 2K video and two-way talk. Sold at Amazon.",
+    "url": "/deals/#ring-battery-doorbell-2k-plus-nickel-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "TheraGun Relief Massage Gun, Navy",
+    "summary": "Therabody's navy Theragun Relief is a 3-speed percussive massage gun with three attachments. Sold at Amazon.",
+    "url": "/deals/#theragun-relief-navy-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Joseph Joseph Tota Trio 90-Liter Laundry Hamper, Ecru",
+    "summary": "Joseph Joseph's ecru Tota Trio is a 90-liter laundry hamper with a lid and three removable bags. Sold at Amazon.",
+    "url": "/deals/#joseph-joseph-tota-trio-90l-ecru-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
