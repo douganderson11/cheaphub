@@ -398,6 +398,13 @@
     "merchant": "Amazon",
     "title": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner, 3353"
   },
+  "breville-smart-grinder-pro-bcg820bss-amazon": {
+    "destination": "https://www.amazon.com/dp/B00OXGXW8O?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00OXGXW8O",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Breville Smart Grinder Pro, BCG820BSS, Brushed Stainless"
+  },
   "hellmanns-real-mayo-20oz-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B091DCC2CH?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B091DCC2CH",
@@ -460,13 +467,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Cascade Free & Clear Dishwasher Pods, 47 Count"
-  },
-  "dr-pepper-mini-cans-10ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B07VCL2R9S?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07VCL2R9S",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Dr Pepper, 7.5 oz Mini Cans, 10 Count"
   },
   "kitchenaid-albany-mini-oven-mitt-2pk-honey-amazon": {
     "destination": "https://www.amazon.com/dp/B0BMLK6RKG?tag=cheaphubus-20",
@@ -551,13 +551,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "CRAFTSMAN 189-Piece Mechanics Tool Set, CMMT12134"
-  },
-  "crock-pot-7qt-programmable-slow-cooker-mytime-amazon": {
-    "destination": "https://www.amazon.com/dp/B097F4QKVY?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B097F4QKVY",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Crock-Pot 7-Quart Programmable Slow Cooker with Locking Lid, Stainless Steel"
   },
   "lasko-755320-digital-ceramic-tower-heater-amazon": {
     "destination": "https://www.amazon.com/dp/B000TTV2QS?tag=cheaphubus-20",
@@ -691,13 +684,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "McCafe Premium Roast K-Cup Pods, Medium Roast, 96 Count"
-  },
-  "amazon-basics-digital-kitchen-scale-amazon": {
-    "destination": "https://www.amazon.com/dp/B06X9NQ8GX?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B06X9NQ8GX",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Amazon Basics Digital Kitchen Scale, 11 lb, Black and Stainless Steel"
   },
   "lavazza-espresso-barista-gran-crema-2-2lb-amazon": {
     "destination": "https://www.amazon.com/dp/B005OJ4X32?tag=cheaphubus-20",
@@ -1021,13 +1007,6 @@
     "merchant": "Amazon",
     "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony"
   },
-  "kleenex-ultra-soft-facial-tissue-8pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CTD36YKK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CTD36YKK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Kleenex Ultra Soft Facial Tissues, 8 Cube Boxes, 80 Count"
-  },
   "sprite-zero-16-9oz-bottles-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B01LHMHP0C?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B01LHMHP0C",
@@ -1041,5 +1020,40 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Arm & Hammer 5-in-1 Power Sheets Laundry Detergent, Spring Rain, 50 Count"
+  },
+  "marshall-acton-iii-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BC27MM5Z?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BC27MM5Z",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Marshall Acton III Bluetooth Home Speaker, Black"
+  },
+  "contigo-streeterville-2-24oz-licorice-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DCGMPQHK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DCGMPQHK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz"
+  },
+  "ring-battery-doorbell-2k-plus-nickel-amazon": {
+    "destination": "https://www.amazon.com/dp/B0F14N7HHH?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0F14N7HHH",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ring Battery Doorbell 2K Plus, Nickel Silver"
+  },
+  "theragun-relief-navy-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CNS894RH?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CNS894RH",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "TheraGun Relief Massage Gun, Navy"
+  },
+  "joseph-joseph-tota-trio-90l-ecru-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BS1CX1LR?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BS1CX1LR",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Joseph Joseph Tota Trio 90-Liter Laundry Hamper, Ecru"
   }
 }
