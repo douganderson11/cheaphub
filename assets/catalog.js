@@ -74,6 +74,7 @@
         "trips-axis-20in-carry-on-amazon",
         "jessica-simpson-aris-20in-carry-on-niagara-amazon",
         "wrangler-22in-hardside-spinner-lilac-amazon",
+        "kenneth-cole-chelsea-20in-backpack-bundle-amazon",
         "kenneth-cole-chelsea-underseat-laptop-amazon",
         "kenneth-cole-diamond-tower-2pc-luggage-amazon",
         "kenneth-cole-madison-square-2pc-luggage-amazon",

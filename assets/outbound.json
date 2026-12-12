@@ -790,6 +790,13 @@
     "merchant": "Amazon",
     "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack"
   },
+  "etekcity-food-kitchen-scale-11lb-amazon": {
+    "destination": "https://www.amazon.com/dp/B0113UZJE2?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0113UZJE2",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Etekcity Food Kitchen Scale, 11 lb"
+  },
   "bissell-pet-hair-eraser-lift-off-39883-amazon": {
     "destination": "https://www.amazon.com/dp/B0DP5JNLQR?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0DP5JNLQR",
@@ -1055,5 +1062,54 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Joseph Joseph Tota Trio 90-Liter Laundry Hamper, Ecru"
+  },
+  "kitchenaid-gourmet-box-grater-empire-red-amazon": {
+    "destination": "https://www.amazon.com/dp/B005FQ28SQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B005FQ28SQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Gourmet Box Grater with Container, Empire Red"
+  },
+  "bissell-little-green-1400b-amazon": {
+    "destination": "https://www.amazon.com/dp/B0016HF5GK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0016HF5GK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BISSELL Little Green Portable Carpet Cleaner, 1400B"
+  },
+  "hamilton-beach-flexbrew-trio-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C63Y4MLQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C63Y4MLQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach FlexBrew Trio Coffee Maker, White"
+  },
+  "hamilton-beach-frontfill-12cup-amazon": {
+    "destination": "https://www.amazon.com/dp/B07684BPLB?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07684BPLB",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach FrontFill 12-Cup Coffee Maker"
+  },
+  "kenneth-cole-chelsea-20in-backpack-bundle-amazon": {
+    "destination": "https://www.amazon.com/dp/B07T4DYXPG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07T4DYXPG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kenneth Cole Reaction Chelsea 20-Inch Carry-On and 15-Inch Laptop Backpack, Black"
+  },
+  "diet-coke-16-9oz-bottles-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B000T9UV8S?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000T9UV8S",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Diet Coke, 16.9 oz Bottles, 6 Pack"
+  },
+  "coca-cola-zero-16-9oz-bottles-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B00FU1YIEI?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00FU1YIEI",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Coca-Cola Zero Sugar, 16.9 oz Bottles, 6 Pack"
   }
 }
