@@ -518,13 +518,6 @@
     "topic": "Home"
   },
   {
-    "title": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner, 3353",
-    "summary": "BISSELL's Little Green Pet Deluxe, model 3353, a portable spot cleaner for carpets, upholstery, and car seats. Sold at Amazon.",
-    "url": "/deals/#bissell-little-green-pet-deluxe-3353-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Breville Smart Grinder Pro, BCG820BSS, Brushed Stainless",
     "summary": "Breville's Smart Grinder Pro, a conical-burr grinder with 60 settings and a dosing timer. Sold at Amazon.",
     "url": "/deals/#breville-smart-grinder-pro-bcg820bss-amazon",
@@ -663,13 +656,6 @@
     "url": "/deals/#keurig-k-classic-coffee-maker-black-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "BISSELL CrossWave Turbo Wet/Dry Vacuum Mop, 3888A",
-    "summary": "BISSELL's CrossWave Turbo vacuums and washes in the same pass, for sealed hard floors and area rugs. Sold at Amazon.",
-    "url": "/deals/#bissell-crosswave-turbo-3888a-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "CRAFTSMAN 189-Piece Mechanics Tool Set, CMMT12134",
@@ -833,13 +819,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B",
-    "summary": "A stainless Cuisinart butter wheel, model CBW-201B, for coating buns or bread on a griddle. Sold at Amazon.",
-    "url": "/deals/#cuisinart-butter-wheel-cbw-201b-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count",
     "summary": "Twenty-four 8.4-ounce cans of Izze sparkling juice: blackberry, clementine, apple, and grapefruit. Sold at Amazon.",
     "url": "/deals/#izze-sparkling-juice-variety-24pk-amazon",
@@ -887,13 +866,6 @@
     "url": "/deals/#keurig-k-duo-gen2-black-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "bella Fits-Anywhere 2-Slice Slim Toaster, Oatmilk",
-    "summary": "bella's oatmilk Fits-Anywhere toaster is 3.58 inches deep, with one extra-wide slot and six shade settings. Sold at Amazon.",
-    "url": "/deals/#bella-2slice-slim-toaster-oatmilk-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "CRAFTSMAN 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK (CMMT45309)",
@@ -1148,13 +1120,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Arm & Hammer 5-in-1 Power Sheets Laundry Detergent, Spring Rain, 50 Count",
-    "summary": "Arm & Hammer laundry sheets in Spring Rain. The box is 50 sheets, and the listing says that covers up to 100 small loads. Sold at Amazon.",
-    "url": "/deals/#arm-hammer-power-sheets-50ct-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Marshall Acton III Bluetooth Home Speaker, Black",
     "summary": "Marshall's black Acton III is a Bluetooth home speaker. Sold at Amazon.",
     "url": "/deals/#marshall-acton-iii-black-amazon",
@@ -1235,6 +1200,62 @@
     "title": "Coca-Cola Zero Sugar, 16.9 oz Bottles, 6 Pack",
     "summary": "Six 16.9-ounce bottles of Coca-Cola Zero Sugar, a different six-pack from the classic Coca-Cola bottles already listed. Sold at Amazon.",
     "url": "/deals/#coca-cola-zero-16-9oz-bottles-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Dyson V9 Motorbar Cordless Vacuum",
+    "summary": "The V9 Motorbar is Dyson's stick vacuum with a cleaner head that pulls hair off the brush, and the listing puts runtime at up to 40 minutes. Sold at Amazon.",
+    "url": "/deals/#dyson-v9-motorbar-cordless-vacuum-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ninja DualBrew Coffee Maker, CFP153A",
+    "summary": "This Ninja brews from a pod or from grounds, and the panel lists Classic, Rich, Over Ice, and Cold Brew. Sold at Amazon.",
+    "url": "/deals/#ninja-dualbrew-coffee-maker-cfp153a-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ember Tumbler 2 Heated Travel Mug, Black",
+    "summary": "A 16-ounce heated mug from Ember that the listing says will sit in a standard car cup holder. Sold at Amazon.",
+    "url": "/deals/#ember-tumbler-2-heated-travel-mug-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Ninja Creami Scoop & Swirl Ice Cream Maker, NC701BR",
+    "summary": "Ninja's Scoop & Swirl model, NC701BR, turns a frozen pint into a scoop or a soft-serve swirl. Sold at Amazon.",
+    "url": "/deals/#ninja-creami-scoop-swirl-nc701br-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Beckham Hotel Collection Bed Pillows, Standard, Set of 2",
+    "summary": "A pair of standard bed pillows, 20 by 26 inches, with a cotton cover and a down-alternative fill. Sold at Amazon.",
+    "url": "/deals/#beckham-hotel-collection-bed-pillows-standard-2pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DREO Air Purifier, DR-HAP008",
+    "summary": "A white DREO purifier, model DR-HAP008, with a PM2.5 reading on the display and a sleep mode. Sold at Amazon.",
+    "url": "/deals/#dreo-air-purifier-dr-hap008-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Dunkin' Refreshers Singles To Go, Strawberry Dragonfruit Lemonade, 10 Count",
+    "summary": "Ten packets of Dunkin' Strawberry Dragonfruit Lemonade refresher mix. Stir one into 16 ounces of water. Sold at Amazon.",
+    "url": "/deals/#dunkin-refreshers-strawberry-dragonfruit-singles-to-go-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Caf\u00e9 La Llave Espresso, Dark Roast, 10 oz, 4 Pack",
+    "summary": "Four vacuum-sealed 10-ounce bricks of Caf\u00e9 La Llave dark roast, ground for espresso, a moka pot, or drip. Sold at Amazon.",
+    "url": "/deals/#cafe-la-llave-espresso-10oz-4pk-amazon",
     "type": "Product",
     "topic": "Everyday"
   }

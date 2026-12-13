@@ -391,13 +391,6 @@
     "merchant": "Amazon",
     "title": "Breville Compact Smart Oven, BOV650XL, Brushed Stainless"
   },
-  "bissell-little-green-pet-deluxe-3353-amazon": {
-    "destination": "https://www.amazon.com/dp/B09XFGWM2B?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09XFGWM2B",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "BISSELL Little Green Pet Deluxe Portable Carpet Cleaner, 3353"
-  },
   "breville-smart-grinder-pro-bcg820bss-amazon": {
     "destination": "https://www.amazon.com/dp/B00OXGXW8O?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00OXGXW8O",
@@ -537,13 +530,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Keurig K-Classic Single Serve K-Cup Pod Coffee Maker, Black"
-  },
-  "bissell-crosswave-turbo-3888a-amazon": {
-    "destination": "https://www.amazon.com/dp/B0C9V48DDZ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0C9V48DDZ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "BISSELL CrossWave Turbo Wet/Dry Vacuum Mop, 3888A"
   },
   "craftsman-189pc-mechanics-tool-set-cmmt12134-amazon": {
     "destination": "https://www.amazon.com/dp/B0CPZ7RBHG?tag=cheaphubus-20",
@@ -706,13 +692,6 @@
     "merchant": "Amazon",
     "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack"
   },
-  "cuisinart-butter-wheel-cbw-201b-amazon": {
-    "destination": "https://www.amazon.com/dp/B07M6ZVKJR?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07M6ZVKJR",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Cuisinart Stainless Steel Butter Wheel, CBW-201B"
-  },
   "izze-sparkling-juice-variety-24pk-amazon": {
     "destination": "https://www.amazon.com/dp/B00XA0DP86?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00XA0DP86",
@@ -761,13 +740,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Keurig K-Duo Gen 2 Hot and Iced Coffee Maker, Black"
-  },
-  "bella-2slice-slim-toaster-oatmilk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CYJBB2JQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CYJBB2JQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "bella Fits-Anywhere 2-Slice Slim Toaster, Oatmilk"
   },
   "craftsman-262pc-versastack-tool-set-cmmt45309-amazon": {
     "destination": "https://www.amazon.com/dp/B0CNKXHGZT?tag=cheaphubus-20",
@@ -1021,13 +993,6 @@
     "merchant": "Amazon",
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack"
   },
-  "arm-hammer-power-sheets-50ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B0G4KBVBJK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0G4KBVBJK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Arm & Hammer 5-in-1 Power Sheets Laundry Detergent, Spring Rain, 50 Count"
-  },
   "marshall-acton-iii-black-amazon": {
     "destination": "https://www.amazon.com/dp/B0BC27MM5Z?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0BC27MM5Z",
@@ -1111,5 +1076,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Coca-Cola Zero Sugar, 16.9 oz Bottles, 6 Pack"
+  },
+  "dyson-v9-motorbar-cordless-vacuum-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HGNPTSMT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HGNPTSMT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Dyson V9 Motorbar Cordless Vacuum"
+  },
+  "ninja-dualbrew-coffee-maker-cfp153a-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HN5ZLP5K",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja DualBrew Coffee Maker, CFP153A"
+  },
+  "ember-tumbler-2-heated-travel-mug-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HKT43RX9?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HKT43RX9",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ember Tumbler 2 Heated Travel Mug, Black"
+  },
+  "ninja-creami-scoop-swirl-nc701br-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HCQYBWNR?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HCQYBWNR",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Creami Scoop & Swirl Ice Cream Maker, NC701BR"
+  },
+  "beckham-hotel-collection-bed-pillows-standard-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H7T1L789?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H7T1L789",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Beckham Hotel Collection Bed Pillows, Standard, Set of 2"
+  },
+  "dreo-air-purifier-dr-hap008-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H699TJC3?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H699TJC3",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DREO Air Purifier, DR-HAP008"
+  },
+  "dunkin-refreshers-strawberry-dragonfruit-singles-to-go-amazon": {
+    "destination": "https://www.amazon.com/dp/B0G6DDQTFD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0G6DDQTFD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Dunkin' Refreshers Singles To Go, Strawberry Dragonfruit Lemonade, 10 Count"
+  },
+  "cafe-la-llave-espresso-10oz-4pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GKJCDQ7R?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GKJCDQ7R",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Caf\u00e9 La Llave Espresso, Dark Roast, 10 oz, 4 Pack"
   }
 }
