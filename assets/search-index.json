@@ -896,13 +896,6 @@
     "topic": "Home"
   },
   {
-    "title": "BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum, HEPA, 39883",
-    "summary": "BISSELL's 39883 Pet Hair Eraser Allergen Lift-Off has a canister that comes off the handle and a HEPA filter the listing says holds dust inside the vacuum. Sold at Amazon.",
-    "url": "/deals/#bissell-pet-hair-eraser-lift-off-39883-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Almond Cream, KSM150PS",
     "summary": "KitchenAid's almond cream Artisan, model KSM150PS, is a 5-quart tilt-head stand mixer with a metal body. Sold at Amazon.",
     "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-almond-cream-amazon",
@@ -1106,13 +1099,6 @@
     "topic": "Home"
   },
   {
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony",
-    "summary": "Stanley's 40-ounce Quencher H2.0 in Peony, with the FlowState lid and a handle. Sold at Amazon.",
-    "url": "/deals/#stanley-quencher-h2-40oz-peony-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack",
     "summary": "A six-pack of 16.9-ounce Sprite Zero Sugar bottles. The listing says the soda has no caffeine. Sold at Amazon.",
     "url": "/deals/#sprite-zero-16-9oz-bottles-6pk-amazon",
@@ -1139,13 +1125,6 @@
     "url": "/deals/#ring-battery-doorbell-2k-plus-nickel-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "TheraGun Relief Massage Gun, Navy",
-    "summary": "Therabody's navy Theragun Relief is a 3-speed percussive massage gun with three attachments. Sold at Amazon.",
-    "url": "/deals/#theragun-relief-navy-amazon",
-    "type": "Product",
-    "topic": "Everyday"
   },
   {
     "title": "Joseph Joseph Tota Trio 90-Liter Laundry Hamper, Ecru",
@@ -1258,5 +1237,61 @@
     "url": "/deals/#cafe-la-llave-espresso-10oz-4pk-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Crock-Pot Electric Lunch Box, Faded Blue, 20 oz",
+    "summary": "Crock-Pot's 20-ounce electric lunch box in faded blue, with a lid for the commute and a dishwasher-safe inner container. Sold at Amazon.",
+    "url": "/deals/#crock-pot-electric-lunch-box-faded-blue-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Burt's Bees Classics Gift Set, 6 Products in a Tin",
+    "summary": "A Burt's Bees tin packed with six of the brand's classic products. Sold at Amazon.",
+    "url": "/deals/#burts-bees-classics-gift-set-tin-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker, Premium White",
+    "summary": "Zojirushi's 10-cup Neuro Fuzzy rice cooker in premium white, model NS-ZCC18, with delay start and an extended keep-warm setting. Sold at Amazon.",
+    "url": "/deals/#zojirushi-neuro-fuzzy-10cup-premium-white-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid KGM All Metal Grain Mill Attachment",
+    "summary": "KitchenAid's KGM metal attachment that grinds wheat, corn, and rice on a household stand mixer. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-kgm-grain-mill-attachment-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid 6-Speed Hand Mixer, KHM6118, Ice Blue",
+    "summary": "KitchenAid's ice-blue KHM6118 hand mixer, with six speeds, Flex Edge beaters, and a clip that stores the attachments underneath. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-6speed-hand-mixer-khm6118-ice-blue-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DEWALT 20V MAX Drill and Impact Driver Kit, DCK240C2",
+    "summary": "DeWalt's DCK240C2 20V MAX combo pairs a compact drill/driver with an impact driver, and the page title includes two batteries, a charger, and a bag. Sold at Amazon.",
+    "url": "/deals/#dewalt-20v-drill-impact-kit-dck240c2-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "BLACK+DECKER 20V MAX 68-Piece Drill and Home Tool Kit, LDX120PK",
+    "summary": "BLACK+DECKER's LDX120PK 20V MAX drill kit, sold as a 68-piece home project set with a storage bag. Sold at Amazon.",
+    "url": "/deals/#black-decker-ldx120pk-68pc-drill-kit-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Samsonite Underseat Carry-On Spinner with USB Port, Purple",
+    "summary": "A purple Samsonite underseat spinner with four wheels, a USB port, and a sleeve sized for a 13.3-inch laptop. Sold at Amazon.",
+    "url": "/deals/#samsonite-underseat-carry-on-spinner-purple-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]
