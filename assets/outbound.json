@@ -769,13 +769,6 @@
     "merchant": "Amazon",
     "title": "Etekcity Food Kitchen Scale, 11 lb"
   },
-  "bissell-pet-hair-eraser-lift-off-39883-amazon": {
-    "destination": "https://www.amazon.com/dp/B0DP5JNLQR?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0DP5JNLQR",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "BISSELL Pet Hair Eraser Allergen Lift-Off Vacuum, HEPA, 39883"
-  },
   "kitchenaid-artisan-5qt-ksm150ps-almond-cream-amazon": {
     "destination": "https://www.amazon.com/dp/B00007G309?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00007G309",
@@ -979,13 +972,6 @@
     "merchant": "Amazon",
     "title": "Breville Smart Oven Air Fryer Pro, BOV900BSS, Brushed Stainless"
   },
-  "stanley-quencher-h2-40oz-peony-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CRMP3RQT?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CRMP3RQT",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony"
-  },
   "sprite-zero-16-9oz-bottles-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B01LHMHP0C?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B01LHMHP0C",
@@ -1013,13 +999,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Ring Battery Doorbell 2K Plus, Nickel Silver"
-  },
-  "theragun-relief-navy-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CNS894RH?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CNS894RH",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "TheraGun Relief Massage Gun, Navy"
   },
   "joseph-joseph-tota-trio-90l-ecru-amazon": {
     "destination": "https://www.amazon.com/dp/B0BS1CX1LR?tag=cheaphubus-20",
@@ -1132,5 +1111,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Caf\u00e9 La Llave Espresso, Dark Roast, 10 oz, 4 Pack"
+  },
+  "crock-pot-electric-lunch-box-faded-blue-amazon": {
+    "destination": "https://www.amazon.com/dp/B09BDG5RP3?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09BDG5RP3",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Crock-Pot Electric Lunch Box, Faded Blue, 20 oz"
+  },
+  "burts-bees-classics-gift-set-tin-amazon": {
+    "destination": "https://www.amazon.com/dp/B00VK5SG46?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00VK5SG46",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Burt's Bees Classics Gift Set, 6 Products in a Tin"
+  },
+  "zojirushi-neuro-fuzzy-10cup-premium-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B000A7NN4I?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000A7NN4I",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker, Premium White"
+  },
+  "kitchenaid-kgm-grain-mill-attachment-amazon": {
+    "destination": "https://www.amazon.com/dp/B003DVP1V6?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B003DVP1V6",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid KGM All Metal Grain Mill Attachment"
+  },
+  "kitchenaid-6speed-hand-mixer-khm6118-ice-blue-amazon": {
+    "destination": "https://www.amazon.com/dp/B09JV8DBX5?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09JV8DBX5",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid 6-Speed Hand Mixer, KHM6118, Ice Blue"
+  },
+  "dewalt-20v-drill-impact-kit-dck240c2-amazon": {
+    "destination": "https://www.amazon.com/dp/B00IJ0ALYS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00IJ0ALYS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DEWALT 20V MAX Drill and Impact Driver Kit, DCK240C2"
+  },
+  "black-decker-ldx120pk-68pc-drill-kit-amazon": {
+    "destination": "https://www.amazon.com/dp/B00C625KVE?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00C625KVE",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BLACK+DECKER 20V MAX 68-Piece Drill and Home Tool Kit, LDX120PK"
+  },
+  "samsonite-underseat-carry-on-spinner-purple-amazon": {
+    "destination": "https://www.amazon.com/dp/B07H8SWKPC?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07H8SWKPC",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Underseat Carry-On Spinner with USB Port, Purple"
   }
 }
