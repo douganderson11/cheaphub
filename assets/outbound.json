@@ -930,13 +930,6 @@
     "merchant": "Amazon",
     "title": "Lodge 12-Inch Cast Iron Skillet, Spacious Skies"
   },
-  "samsonite-tote-a-ton-32in-turquoise-amazon": {
-    "destination": "https://www.amazon.com/dp/B003KR1K4A?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B003KR1K4A",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Samsonite Tote-A-Ton 32.5-Inch Duffel, Turquoise"
-  },
   "echo-show-8-graphite-amazon": {
     "destination": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0DC8ZMR1P",
@@ -1167,5 +1160,47 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Samsonite Underseat Carry-On Spinner with USB Port, Purple"
+  },
+  "hasbro-candy-land-kingdom-sweet-adventures-amazon": {
+    "destination": "https://www.amazon.com/dp/B00000DMF5?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00000DMF5",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game"
+  },
+  "kitsch-continuous-spray-bottle-180ml-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H845D5QD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H845D5QD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kitsch Large Continuous Spray Bottle, Black, 180 ml"
+  },
+  "two-rivers-flavored-coffee-pods-40ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B00N0JIACS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00N0JIACS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Two Rivers Flavored Coffee Pods, Variety Pack, 40 Count"
+  },
+  "alpha-grillers-instant-read-thermometer-amazon": {
+    "destination": "https://www.amazon.com/dp/B00S93EQUK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00S93EQUK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Alpha Grillers Instant-Read Digital Meat Thermometer"
+  },
+  "olarhike-10pc-compression-packing-cubes-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0D99J3X5L?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0D99J3X5L",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "OlarHike 10-Piece Compression Packing Cube Set, Black"
+  },
+  "brita-elite-replacement-filter-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B01MU7973W?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01MU7973W",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Brita Elite Replacement Water Filter, 2-Pack"
   }
 }
