@@ -1057,13 +1057,6 @@
     "topic": "Home"
   },
   {
-    "title": "Samsonite Tote-A-Ton 32.5-Inch Duffel, Turquoise",
-    "summary": "Samsonite's turquoise Tote-A-Ton is a 32.5-inch duffel, model 41210-1879. Sold at Amazon.",
-    "url": "/deals/#samsonite-tote-a-ton-32in-turquoise-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Amazon Echo Show 8 (newest model), Graphite",
     "summary": "Amazon's graphite Echo Show 8, the current model, with an 8.7-inch HD display and a built-in smart home hub. Sold at Amazon.",
     "url": "/deals/#echo-show-8-graphite-amazon",
@@ -1293,5 +1286,47 @@
     "url": "/deals/#samsonite-underseat-carry-on-spinner-purple-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game",
+    "summary": "The beginner Candy Land race, ages 3 and up, with colored cards and a gingerbread pawn headed for the castle. Sold at Amazon.",
+    "url": "/deals/#hasbro-candy-land-kingdom-sweet-adventures-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Kitsch Large Continuous Spray Bottle, Black, 180 ml",
+    "summary": "A 180 ml black continuous-mist bottle with an easy-pull trigger, light enough to pack for hair, toner, or a plant. Sold at Amazon.",
+    "url": "/deals/#kitsch-continuous-spray-bottle-180ml-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Two Rivers Flavored Coffee Pods, Variety Pack, 40 Count",
+    "summary": "Forty Keurig-compatible pods in one mixed box, with maple, chocolate, cinnamon, vanilla, and hazelnut among the flavors. Sold at Amazon.",
+    "url": "/deals/#two-rivers-flavored-coffee-pods-40ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Alpha Grillers Instant-Read Digital Meat Thermometer",
+    "summary": "A waterproof instant-read probe with a backlit dial, for meat, candy, and frying oil, that the listing says answers in a second or two. Sold at Amazon.",
+    "url": "/deals/#alpha-grillers-instant-read-thermometer-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "OlarHike 10-Piece Compression Packing Cube Set, Black",
+    "summary": "Four compression cubes in XL through small, plus toiletry, shoe, and laundry bags, with a second zipper that cinches the clothes. Sold at Amazon.",
+    "url": "/deals/#olarhike-10pc-compression-packing-cubes-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Brita Elite Replacement Water Filter, 2-Pack",
+    "summary": "Two Elite pitcher filters, each rated for about 120 gallons or six months, and certified to reduce lead plus a longer contaminant list. Sold at Amazon.",
+    "url": "/deals/#brita-elite-replacement-filter-2pk-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
