@@ -119,8 +119,8 @@
     "title": "Craftsman 20 oz. Fiberglass Hammer"
   },
   "craftsman-8in-long-nose-pliers-amazon": {
-    "destination": "https://www.craftsman.com/en-us/product/cmht81645/craftsman-8-inch-long-nose-pliers",
-    "product_url": "https://www.craftsman.com/en-us/product/cmht81645/craftsman-8-inch-long-nose-pliers",
+    "destination": "https://www.craftsman.com/en-us/product/cmht81645/8-long-nose-pliers",
+    "product_url": "https://www.craftsman.com/en-us/product/cmht81645/8-long-nose-pliers",
     "affiliate_url": null,
     "merchant": "CRAFTSMAN",
     "title": "Craftsman 8-Inch Long Nose Pliers (CMHT81645)"
@@ -678,13 +678,6 @@
     "merchant": "Amazon",
     "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb"
   },
-  "nescafe-gold-espresso-blonde-3-5oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CS12LZLS?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CS12LZLS",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "NESCAF\u00c9 Gold Espresso Blonde Instant Coffee, 3.5 oz"
-  },
   "coca-cola-16-9oz-bottles-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B000T9WM62?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000T9WM62",
@@ -1202,5 +1195,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Brita Elite Replacement Water Filter, 2-Pack"
+  },
+  "amazon-basics-mini-ceramic-space-heater-amazon": {
+    "destination": "https://www.amazon.com/dp/B074MX8VN5?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B074MX8VN5",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics 500W Ceramic Mini Space Heater, Black"
+  },
+  "safer-home-flying-insect-trap-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CQ8RSTDW?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CQ8RSTDW",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Safer Home Plug-in Flying Insect Trap, 2-Pack"
+  },
+  "qeeig-bathroom-floating-shelves-2pk-brown-amazon": {
+    "destination": "https://www.amazon.com/dp/B094FPRBQ6?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B094FPRBQ6",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "QEEIG Bathroom Floating Shelves, Brown, Set of 2"
+  },
+  "filtrete-16x25x1-merv11-4pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B005GZ89WU?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B005GZ89WU",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Filtrete 16x25x1 Air Filter, MERV 11, 4-Pack"
+  },
+  "amazon-basics-packaging-tape-dispenser-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B08D4MT4WQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08D4MT4WQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Heavy Duty Packaging Tape with Dispenser, 6-Pack"
+  },
+  "bodyarmor-lyte-peach-mango-12pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B071S2VTC3?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B071S2VTC3",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BODYARMOR LYTE Sports Drink, Peach Mango, 16 oz, 12-Pack"
+  },
+  "pull-ups-boys-4t5t-99ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B07XCVX9B1?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07XCVX9B1",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Pull-Ups Boys' Potty Training Pants, Size 4T-5T, 99 Count"
+  },
+  "samsonite-omni-2-carry-on-midnight-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FY7B5K71?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FY7B5K71",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Omni 2 Carry-On Spinner, Midnight Black"
   }
 }

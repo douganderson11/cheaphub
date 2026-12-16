@@ -805,13 +805,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "NESCAF\u00c9 Gold Espresso Blonde Instant Coffee, 3.5 oz",
-    "summary": "A 3.5-ounce jar of NESCAF\u00c9 Gold Espresso Blonde instant coffee. Sold at Amazon.",
-    "url": "/deals/#nescafe-gold-espresso-blonde-3-5oz-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack",
     "summary": "Six 16.9-ounce bottles of Coca-Cola in one pack. Sold at Amazon.",
     "url": "/deals/#coca-cola-16-9oz-bottles-6pk-amazon",
@@ -1328,5 +1321,61 @@
     "url": "/deals/#brita-elite-replacement-filter-2pk-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics 500W Ceramic Mini Space Heater, Black",
+    "summary": "A corded 500-watt ceramic heater about the size of a large mug, at 1.4 pounds, with a tip-over shutoff. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-mini-ceramic-space-heater-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Safer Home Plug-in Flying Insect Trap, 2-Pack",
+    "summary": "Two plug-in traps with a UV LED and glue cards, for fruit flies, gnats, and moths indoors. Sold at Amazon.",
+    "url": "/deals/#safer-home-flying-insect-trap-2pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "QEEIG Bathroom Floating Shelves, Brown, Set of 2",
+    "summary": "Two brown 15.7-inch floating shelves, 6.7 inches deep, with steel brackets the listing rates to 25 pounds. Sold at Amazon.",
+    "url": "/deals/#qeeig-bathroom-floating-shelves-2pk-brown-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Filtrete 16x25x1 Air Filter, MERV 11, 4-Pack",
+    "summary": "Four pleated 16-by-25-by-1-inch Filtrete furnace filters, MERV 11, with a 90-day change interval on the box. Sold at Amazon.",
+    "url": "/deals/#filtrete-16x25x1-merv11-4pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Heavy Duty Packaging Tape with Dispenser, 6-Pack",
+    "summary": "Six rolls of clear 1.88-inch packing tape, 22.2 yards each, with a hand dispenser in the pack. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-packaging-tape-dispenser-6pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "BODYARMOR LYTE Sports Drink, Peach Mango, 16 oz, 12-Pack",
+    "summary": "Twelve 16-ounce bottles of peach-mango BODYARMOR LYTE, the lower-calorie drink made with coconut water. Sold at Amazon.",
+    "url": "/deals/#bodyarmor-lyte-peach-mango-12pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Pull-Ups Boys' Potty Training Pants, Size 4T-5T, 99 Count",
+    "summary": "A 99-count box of boys' Pull-Ups in size 4T-5T, listed for kids from 38 to 50 pounds. Sold at Amazon.",
+    "url": "/deals/#pull-ups-boys-4t5t-99ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Samsonite Omni 2 Carry-On Spinner, Midnight Black",
+    "summary": "Samsonite's midnight black Omni 2 carry-on, 22 by 14 by 9 inches, with four spinner wheels and a TSA lock. Sold at Amazon.",
+    "url": "/deals/#samsonite-omni-2-carry-on-midnight-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]
