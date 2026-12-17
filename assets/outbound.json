@@ -391,19 +391,19 @@
     "merchant": "Amazon",
     "title": "Breville Compact Smart Oven, BOV650XL, Brushed Stainless"
   },
-  "breville-smart-grinder-pro-bcg820bss-amazon": {
-    "destination": "https://www.amazon.com/dp/B00OXGXW8O?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00OXGXW8O",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Breville Smart Grinder Pro, BCG820BSS, Brushed Stainless"
-  },
   "hellmanns-real-mayo-20oz-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B091DCC2CH?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B091DCC2CH",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack"
+  },
+  "energizer-alkaline-power-aaa-32-amazon": {
+    "destination": "https://www.amazon.com/dp/B09RTVN5GN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09RTVN5GN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Energizer Alkaline Power AAA Batteries, 32 Count"
   },
   "dewalt-40pc-flextorq-impact-bit-set-amazon": {
     "destination": "https://www.amazon.com/dp/B00GMXFK3G?tag=cheaphubus-20",
@@ -650,13 +650,6 @@
     "merchant": "Amazon",
     "title": "Cuisinart 6-Quart Basket Air Fryer, AIR-200NAS"
   },
-  "nuwave-brio-plus-7qt-air-fryer-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FVPGTCGC?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FVPGTCGC",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Nuwave Brio Plus 7-Quart Air Fryer"
-  },
   "samsonite-omni-pc-20in-caribbean-blue-amazon": {
     "destination": "https://www.amazon.com/dp/B013WFNQJG?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B013WFNQJG",
@@ -691,13 +684,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count"
-  },
-  "miss-vickies-jalapeno-chips-28pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B07DQ5B2MP?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07DQ5B2MP",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Miss Vickie's Jalapeno Kettle Cooked Potato Chips, 28 Count"
   },
   "odoban-fresh-linen-360-spray-4pk-amazon": {
     "destination": "https://www.amazon.com/dp/B097YTTQFZ?tag=cheaphubus-20",
@@ -1168,13 +1154,6 @@
     "merchant": "Amazon",
     "title": "Kitsch Large Continuous Spray Bottle, Black, 180 ml"
   },
-  "two-rivers-flavored-coffee-pods-40ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B00N0JIACS?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00N0JIACS",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Two Rivers Flavored Coffee Pods, Variety Pack, 40 Count"
-  },
   "alpha-grillers-instant-read-thermometer-amazon": {
     "destination": "https://www.amazon.com/dp/B00S93EQUK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00S93EQUK",
@@ -1245,11 +1224,67 @@
     "merchant": "Amazon",
     "title": "Pull-Ups Boys' Potty Training Pants, Size 4T-5T, 99 Count"
   },
-  "samsonite-omni-2-carry-on-midnight-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FY7B5K71?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FY7B5K71",
+  "worx-pegasus-folding-workbench-wx051-amazon": {
+    "destination": "https://www.amazon.com/dp/B01HREBZ3M?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01HREBZ3M",
     "affiliate_url": null,
     "merchant": "Amazon",
-    "title": "Samsonite Omni 2 Carry-On Spinner, Midnight Black"
+    "title": "WORX Pegasus Folding Workbench and Sawhorse, WX051"
+  },
+  "farberware-15pc-knife-set-amazon": {
+    "destination": "https://www.amazon.com/dp/B007RWD11Y?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B007RWD11Y",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block"
+  },
+  "myq-smart-garage-video-keypad-2k-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GVFJ4BS8?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GVFJ4BS8",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "myQ Smart Garage Door Video Keypad, 2K"
+  },
+  "amazon-basics-ceramic-electric-griddle-10x20-amazon": {
+    "destination": "https://www.amazon.com/dp/B0F1F88YM6?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0F1F88YM6",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics 10 x 20 Inch Electric Griddle, Ceramic Nonstick"
+  },
+  "mccook-15pc-knife-block-set-amazon": {
+    "destination": "https://www.amazon.com/dp/B09G6QX21B?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09G6QX21B",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "McCook 15-Piece Knife Block Set with Built-in Sharpener"
+  },
+  "amazon-basics-foam-cannon-amazon": {
+    "destination": "https://www.amazon.com/dp/B07TWFS61H?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07TWFS61H",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Foam Cannon, 1/4-Inch Quick Connect, 33 oz"
+  },
+  "philips-sonicare-4200-pink-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H4793JRV?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H4793JRV",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Philips Sonicare 4200 Rechargeable Toothbrush, Pink, 1 Brush Head"
+  },
+  "amazon-basics-vacuum-storage-bags-12pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B07RSCK4XS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07RSCK4XS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Vacuum Storage Bags with Hand Pump, 12 Pack"
+  },
+  "contigo-snapseal-20oz-2pk-blue-corn-midnight-berry-amazon": {
+    "destination": "https://www.amazon.com/dp/B09RNC6BB9?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09RNC6BB9",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Contigo SnapSeal 20 oz Travel Mugs, 2 Pack, Blue Corn and Midnight Berry"
   }
 }
