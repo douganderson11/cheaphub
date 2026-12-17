@@ -518,16 +518,16 @@
     "topic": "Home"
   },
   {
-    "title": "Breville Smart Grinder Pro, BCG820BSS, Brushed Stainless",
-    "summary": "Breville's Smart Grinder Pro, a conical-burr grinder with 60 settings and a dosing timer. Sold at Amazon.",
-    "url": "/deals/#breville-smart-grinder-pro-bcg820bss-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack",
     "summary": "Three 20-ounce squeeze bottles of Hellmann's real mayonnaise. Sold at Amazon.",
     "url": "/deals/#hellmanns-real-mayo-20oz-3pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Energizer Alkaline Power AAA Batteries, 32 Count",
+    "summary": "A 32-pack of Energizer Alkaline Power AAA batteries. Sold at Amazon.",
+    "url": "/deals/#energizer-alkaline-power-aaa-32-amazon",
     "type": "Product",
     "topic": "Everyday"
   },
@@ -777,13 +777,6 @@
     "topic": "Home"
   },
   {
-    "title": "Nuwave Brio Plus 7-Quart Air Fryer",
-    "summary": "Nuwave's Brio Plus 7-quart air fryer. The listing calls the basket PFAS-free. Sold at Amazon.",
-    "url": "/deals/#nuwave-brio-plus-7qt-air-fryer-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Samsonite Omni PC Hardside Carry-On, 20-Inch, Caribbean Blue",
     "summary": "A 20-inch Caribbean Blue Omni PC spinner with four wheels and side TSA locks. Sold at Amazon.",
     "url": "/deals/#samsonite-omni-pc-20in-caribbean-blue-amazon",
@@ -815,13 +808,6 @@
     "title": "Izze Sparkling Juice Variety Pack, 8.4 oz, 24 Count",
     "summary": "Twenty-four 8.4-ounce cans of Izze sparkling juice: blackberry, clementine, apple, and grapefruit. Sold at Amazon.",
     "url": "/deals/#izze-sparkling-juice-variety-24pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
-    "title": "Miss Vickie's Jalapeno Kettle Cooked Potato Chips, 28 Count",
-    "summary": "Twenty-eight 1.375-ounce bags of Miss Vickie's jalape\u00f1o kettle-cooked chips. Sold at Amazon.",
-    "url": "/deals/#miss-vickies-jalapeno-chips-28pk-amazon",
     "type": "Product",
     "topic": "Everyday"
   },
@@ -1295,13 +1281,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Two Rivers Flavored Coffee Pods, Variety Pack, 40 Count",
-    "summary": "Forty Keurig-compatible pods in one mixed box, with maple, chocolate, cinnamon, vanilla, and hazelnut among the flavors. Sold at Amazon.",
-    "url": "/deals/#two-rivers-flavored-coffee-pods-40ct-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Alpha Grillers Instant-Read Digital Meat Thermometer",
     "summary": "A waterproof instant-read probe with a backlit dial, for meat, candy, and frying oil, that the listing says answers in a second or two. Sold at Amazon.",
     "url": "/deals/#alpha-grillers-instant-read-thermometer-amazon",
@@ -1372,9 +1351,65 @@
     "topic": "Everyday"
   },
   {
-    "title": "Samsonite Omni 2 Carry-On Spinner, Midnight Black",
-    "summary": "Samsonite's midnight black Omni 2 carry-on, 22 by 14 by 9 inches, with four spinner wheels and a TSA lock. Sold at Amazon.",
-    "url": "/deals/#samsonite-omni-2-carry-on-midnight-black-amazon",
+    "title": "WORX Pegasus Folding Workbench and Sawhorse, WX051",
+    "summary": "WORX's Pegasus WX051 opens to a 31 by 25 inch table at 32 inches high. The listing rates it for 300 pounds as a bench and 1,000 pounds as a sawhorse, and puts the weight at 30 pounds. Sold at Amazon.",
+    "url": "/deals/#worx-pegasus-folding-workbench-wx051-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block",
+    "summary": "Farberware's 15-piece set includes an 8-inch chef knife, a bread knife, a santoku, six steak knives, shears, a sharpening tool, and a black pinewood block. Sold at Amazon.",
+    "url": "/deals/#farberware-15pc-knife-set-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "myQ Smart Garage Door Video Keypad, 2K",
+    "summary": "myQ's garage keypad adds a 2K wide-angle camera, shareable PIN codes, and two-way audio. The listing says recorded events are a free trial in the myQ app. Sold at Amazon.",
+    "url": "/deals/#myq-smart-garage-video-keypad-2k-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics 10 x 20 Inch Electric Griddle, Ceramic Nonstick",
+    "summary": "Amazon Basics' 10 by 20 inch electric griddle uses a removable probe for 200 to 400 degrees. The ceramic plate and drip tray both come off for the dishwasher. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-ceramic-electric-griddle-10x20-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "McCook 15-Piece Knife Block Set with Built-in Sharpener",
+    "summary": "McCook's 15-piece block includes an 8-inch chef knife, a santoku, steak knives, two pairs of shears, and a bamboo block with a built-in sharpener. The listing says to hand wash them. Sold at Amazon.",
+    "url": "/deals/#mccook-15pc-knife-block-set-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Foam Cannon, 1/4-Inch Quick Connect, 33 oz",
+    "summary": "Amazon Basics' foam cannon holds 33 ounces and connects to a pressure washer with a 1/4-inch quick connector. The listing asks for at least 2.0 GPM and 1,000 psi. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-foam-cannon-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Philips Sonicare 4200 Rechargeable Toothbrush, Pink, 1 Brush Head",
+    "summary": "Philips Sonicare 4200 in pink, sold with one W DiamondClean brush head. The handle has high, medium, and low settings and a pressure sensor that vibrates if you press too hard. Sold at Amazon.",
+    "url": "/deals/#philips-sonicare-4200-pink-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Vacuum Storage Bags with Hand Pump, 12 Pack",
+    "summary": "A 12-pack of Amazon Basics vacuum bags with a hand pump: three jumbo, three large, three medium, and three small. The valve also fits a vacuum-cleaner hose. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-vacuum-storage-bags-12pk-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Contigo SnapSeal 20 oz Travel Mugs, 2 Pack, Blue Corn and Midnight Berry",
+    "summary": "Two Contigo 20-ounce SnapSeal mugs, Blue Corn and Midnight Berry. The listing rates the insulation at 7 hours hot or 18 hours cold, and the lid is leak-proof when it is closed. Sold at Amazon.",
+    "url": "/deals/#contigo-snapseal-20oz-2pk-blue-corn-midnight-berry-amazon",
     "type": "Product",
     "topic": "Travel"
   }
