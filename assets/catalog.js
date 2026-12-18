@@ -45,6 +45,22 @@
         "under-armour-hustle-6-backpack-black-amazon"
       ]
     },
+    "coffee-at-home": {
+      ids: [
+        "keurig-k-iced-gray-amazon",
+        "keurig-k-express-compact-black-amazon",
+        "keurig-k-classic-coffee-maker-black-amazon",
+        "hamilton-beach-frontfill-12cup-amazon",
+        "hamilton-beach-flexbrew-trio-white-amazon",
+        "keurig-k-duo-gen2-black-amazon",
+        "ninja-dualbrew-coffee-maker-cfp153a-amazon",
+        "nespresso-vertuo-pop-plus-deluxe-env95-amazon",
+        "nescafe-gold-espresso-blonde-3-5oz-amazon",
+        "lavazza-espresso-barista-gran-crema-2-2lb-amazon",
+        "cafe-la-llave-espresso-10oz-4pk-amazon",
+        "mccafe-premium-roast-kcup-96ct-amazon"
+      ]
+    },
     "everyday-staples": {
       category: "everyday"
     },
