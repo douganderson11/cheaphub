@@ -293,12 +293,12 @@
     "merchant": "Amazon",
     "title": "Travelon Set of 3 Self-Laminating Luggage Tags"
   },
-  "tsa-clear-quart-toiletry-bag-amazon": {
-    "destination": "https://www.amazon.com/s?k=TSA+approved+clear+quart+toiletry+bag",
-    "product_url": "https://www.amazon.com/s?k=TSA+approved+clear+quart+toiletry+bag",
+  "bagsmart-clear-quart-toiletry-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BFR2C7Y1?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BFR2C7Y1",
     "affiliate_url": null,
     "merchant": "Amazon",
-    "title": "TSA-Approved Clear Quart Toiletry Bag (3-1-1 kit)"
+    "title": "BAGSMART Clear Quart Toiletry Bag, 2-Pack"
   },
   "nalgene-32oz-wide-mouth-amazon": {
     "destination": "https://www.amazon.com/dp/B0B9T4KCV7?tag=cheaphubus-20",
@@ -790,13 +790,6 @@
     "merchant": "Amazon",
     "title": "Kleenex Disposable Paper Hand Towels, 6 Boxes, 60 Count"
   },
-  "starbucks-strawberry-acai-refresher-concentrate-32oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B0FQDCP3MN?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0FQDCP3MN",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Starbucks Strawberry Acai Refreshers Concentrate, 32 fl oz"
-  },
   "american-tourister-stratum-3-28in-pink-blush-amazon": {
     "destination": "https://www.amazon.com/dp/B0FJP975YL?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0FJP975YL",
@@ -817,13 +810,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count"
-  },
-  "oxo-rice-washing-colander-amazon": {
-    "destination": "https://www.amazon.com/dp/B016BA0AAM?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B016BA0AAM",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "OXO Good Grips Rice and Small Grains Washing Colander"
   },
   "samsonite-solyte-dlx-20in-midnight-black-amazon": {
     "destination": "https://www.amazon.com/dp/B07PLKWGTZ?tag=cheaphubus-20",
@@ -1147,13 +1133,6 @@
     "merchant": "Amazon",
     "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game"
   },
-  "kitsch-continuous-spray-bottle-180ml-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0H845D5QD?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0H845D5QD",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Kitsch Large Continuous Spray Bottle, Black, 180 ml"
-  },
   "alpha-grillers-instant-read-thermometer-amazon": {
     "destination": "https://www.amazon.com/dp/B00S93EQUK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00S93EQUK",
@@ -1286,5 +1265,40 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Contigo SnapSeal 20 oz Travel Mugs, 2 Pack, Blue Corn and Midnight Berry"
+  },
+  "glamburg-8pc-towel-set-pink-amazon": {
+    "destination": "https://www.amazon.com/dp/B082QRCRBP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B082QRCRBP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "GLAMBURG 8-Piece Cotton Towel Set, Pink"
+  },
+  "sylvania-eco-led-a19-8pk-soft-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B08FRSS4BF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08FRSS4BF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack"
+  },
+  "craftsman-159pc-socket-set-cmmt12125-amazon": {
+    "destination": "https://www.amazon.com/dp/B0D8SDFVJY?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0D8SDFVJY",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "CRAFTSMAN 159-Piece Mechanics Socket Set, CMMT12125"
+  },
+  "flat-plug-power-strip-10ft-8-outlet-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DPKKMPBD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DPKKMPBD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Flat Plug Power Strip, 10 ft, 8 Outlets and 4 USB Ports, White"
+  },
+  "holiday-mixed-nuts-gift-basket-amazon": {
+    "destination": "https://www.amazon.com/dp/B08X94JGJ1?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08X94JGJ1",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Holiday Mixed Nuts Gift Basket"
   }
 }
