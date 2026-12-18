@@ -441,6 +441,13 @@
     "topic": "Travel"
   },
   {
+    "title": "BAGSMART Clear Quart Toiletry Bag, 2-Pack",
+    "summary": "Two clear PVC pouches, 8.2 by 2 by 6 inches, sold as a TSA quart-size pair for carry-on liquids. Sold at Amazon.",
+    "url": "/deals/#bagsmart-clear-quart-toiletry-2pk-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
     "title": "Nalgene 32 oz Wide Mouth Bottle, Gray with Black Lid",
     "summary": "Durable wide-mouth bottle for hiking days and hotel refills\u2014measure markings help tracking intake. Sold at Amazon.",
     "url": "/deals/#nalgene-32oz-wide-mouth-amazon",
@@ -917,13 +924,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Starbucks Strawberry Acai Refreshers Concentrate, 32 fl oz",
-    "summary": "A 32-ounce bottle of Starbucks Strawberry Acai Refreshers concentrate. The page says it is 18% juice and that one bottle makes 5 drinks when mixed as directed. Sold at Amazon.",
-    "url": "/deals/#starbucks-strawberry-acai-refresher-concentrate-32oz-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush",
     "summary": "American Tourister's pink blush Stratum 3.0 is a 28-inch checked spinner. A bullet lists a 10.98 lb weight and an extra 1.5 inches of expansion. Sold at Amazon.",
     "url": "/deals/#american-tourister-stratum-3-28in-pink-blush-amazon",
@@ -941,13 +941,6 @@
     "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count",
     "summary": "Three 16-cup Rubbermaid Brilliance containers in Tritan plastic, each with a lid and a half-cup scoop. Sold at Amazon.",
     "url": "/deals/#rubbermaid-brilliance-plastic-16cup-3pk-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "OXO Good Grips Rice and Small Grains Washing Colander",
-    "summary": "OXO's rice and small-grains colander holds rinse water so you can see when it runs clear, and the pour spout has extra drain holes. Sold at Amazon.",
-    "url": "/deals/#oxo-rice-washing-colander-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1274,13 +1267,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Kitsch Large Continuous Spray Bottle, Black, 180 ml",
-    "summary": "A 180 ml black continuous-mist bottle with an easy-pull trigger, light enough to pack for hair, toner, or a plant. Sold at Amazon.",
-    "url": "/deals/#kitsch-continuous-spray-bottle-180ml-black-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Alpha Grillers Instant-Read Digital Meat Thermometer",
     "summary": "A waterproof instant-read probe with a backlit dial, for meat, candy, and frying oil, that the listing says answers in a second or two. Sold at Amazon.",
     "url": "/deals/#alpha-grillers-instant-read-thermometer-amazon",
@@ -1412,5 +1398,40 @@
     "url": "/deals/#contigo-snapseal-20oz-2pk-blue-corn-midnight-berry-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "GLAMBURG 8-Piece Cotton Towel Set, Pink",
+    "summary": "GLAMBURG's pink set is two bath towels at 27 by 54 inches, two hand towels at 16 by 28, and four washcloths at 13 by 13, in ringspun cotton. Sold at Amazon.",
+    "url": "/deals/#glamburg-8pc-towel-set-pink-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack",
+    "summary": "An 8-pack of Sylvania ECO A19 LEDs, each listed at 9 watts, 750 lumens, and 2700K soft white, as a 60-watt incandescent replacement. The bulbs are non-dimmable. Sold at Amazon.",
+    "url": "/deals/#sylvania-eco-led-a19-8pk-soft-white-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "CRAFTSMAN 159-Piece Mechanics Socket Set, CMMT12125",
+    "summary": "CRAFTSMAN's CMMT12125 set is 159 pieces, with 1/4-inch, 3/8-inch, and 1/2-inch drives, a 90-tooth ratchet, and a blow-molded case. Sold at Amazon.",
+    "url": "/deals/#craftsman-159pc-socket-set-cmmt12125-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Flat Plug Power Strip, 10 ft, 8 Outlets and 4 USB Ports, White",
+    "summary": "A white 10-foot power strip with a flat plug, eight outlets, three USB-A ports, and one USB-C port. The listing says a circuit breaker cuts power if the load runs too high. Sold at Amazon.",
+    "url": "/deals/#flat-plug-power-strip-10ft-8-outlet-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Holiday Mixed Nuts Gift Basket",
+    "summary": "A holiday gift box of sweet and roasted nuts. The listing says the box holds about 1 pound and names toffee peanuts, glazed almonds, roasted almonds, pistachios, and cashews. Sold at Amazon.",
+    "url": "/deals/#holiday-mixed-nuts-gift-basket-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "policy": "Do not list a product without a photo. These seed rows stay in draft until a verified merchant image is attached.",
-  "count": 14,
+  "count": 13,
   "products": [
     {
       "id": "hart-2-position-ratcheting-screwdriver-walmart",
@@ -80,14 +80,6 @@
       "merchant": "Amazon",
       "product_url": "https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B0194WDVHI",
       "reason": "Original ASIN B0194WDVHI returns 404; A1263 PowerCore 10000 is under CPSC recall. Not substituting a different Anker 10K.",
-      "status": "draft_excluded_pending_photo"
-    },
-    {
-      "id": "tsa-clear-quart-toiletry-bag-amazon",
-      "title": "TSA-Approved Clear Quart Toiletry Bag (3-1-1 kit)",
-      "merchant": "Amazon",
-      "product_url": "https://www.amazon.com/s?k=TSA+approved+clear+quart+toiletry+bag",
-      "reason": "Generic 3-1-1 category; no single brand/ASIN locked. Search URL stays image-less.",
       "status": "draft_excluded_pending_photo"
     },
     {
