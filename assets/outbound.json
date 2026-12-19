@@ -391,13 +391,6 @@
     "merchant": "Amazon",
     "title": "Breville Compact Smart Oven, BOV650XL, Brushed Stainless"
   },
-  "hellmanns-real-mayo-20oz-3pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B091DCC2CH?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B091DCC2CH",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack"
-  },
   "energizer-alkaline-power-aaa-32-amazon": {
     "destination": "https://www.amazon.com/dp/B09RTVN5GN?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B09RTVN5GN",
@@ -615,13 +608,6 @@
     "merchant": "Walmart",
     "title": "De'Longhi Stilosa Espresso Machine, Matte Black"
   },
-  "coffee-mate-creamer-singles-variety-150ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B07SNJVT1L?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07SNJVT1L",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Coffee mate Creamer Singles Variety Pack, 150 Count"
-  },
   "hamilton-beach-3in1-indoor-grill-griddle-amazon": {
     "destination": "https://www.amazon.com/dp/B0083I7TCI?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0083I7TCI",
@@ -797,26 +783,12 @@
     "merchant": "Amazon",
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
   },
-  "oxo-poultry-shears-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B000PGG7ZQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B000PGG7ZQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "OXO Good Grips Spring-Loaded Poultry Shears, Black"
-  },
   "rubbermaid-brilliance-plastic-16cup-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B09QHBLG59?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B09QHBLG59",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count"
-  },
-  "samsonite-solyte-dlx-20in-midnight-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B07PLKWGTZ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07PLKWGTZ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Samsonite Solyte DLX Softside Expandable Carry-On, 20-Inch, Midnight Black"
   },
   "keurig-k-iced-gray-amazon": {
     "destination": "https://www.amazon.com/dp/B0BSMGNYN3?tag=cheaphubus-20",
@@ -929,6 +901,13 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Breville Smart Oven Air Fryer Pro, BOV900BSS, Brushed Stainless"
+  },
+  "stanley-quencher-h2-40oz-peony-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CRMP3RQT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CRMP3RQT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony"
   },
   "sprite-zero-16-9oz-bottles-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B01LHMHP0C?tag=cheaphubus-20",
@@ -1077,13 +1056,6 @@
     "merchant": "Amazon",
     "title": "Crock-Pot Electric Lunch Box, Faded Blue, 20 oz"
   },
-  "burts-bees-classics-gift-set-tin-amazon": {
-    "destination": "https://www.amazon.com/dp/B00VK5SG46?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00VK5SG46",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Burt's Bees Classics Gift Set, 6 Products in a Tin"
-  },
   "zojirushi-neuro-fuzzy-10cup-premium-white-amazon": {
     "destination": "https://www.amazon.com/dp/B000A7NN4I?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000A7NN4I",
@@ -1118,13 +1090,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "BLACK+DECKER 20V MAX 68-Piece Drill and Home Tool Kit, LDX120PK"
-  },
-  "samsonite-underseat-carry-on-spinner-purple-amazon": {
-    "destination": "https://www.amazon.com/dp/B07H8SWKPC?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07H8SWKPC",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Samsonite Underseat Carry-On Spinner with USB Port, Purple"
   },
   "hasbro-candy-land-kingdom-sweet-adventures-amazon": {
     "destination": "https://www.amazon.com/dp/B00000DMF5?tag=cheaphubus-20",
@@ -1280,25 +1245,53 @@
     "merchant": "Amazon",
     "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack"
   },
-  "craftsman-159pc-socket-set-cmmt12125-amazon": {
-    "destination": "https://www.amazon.com/dp/B0D8SDFVJY?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0D8SDFVJY",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "CRAFTSMAN 159-Piece Mechanics Socket Set, CMMT12125"
-  },
-  "flat-plug-power-strip-10ft-8-outlet-amazon": {
-    "destination": "https://www.amazon.com/dp/B0DPKKMPBD?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0DPKKMPBD",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Flat Plug Power Strip, 10 ft, 8 Outlets and 4 USB Ports, White"
-  },
   "holiday-mixed-nuts-gift-basket-amazon": {
     "destination": "https://www.amazon.com/dp/B08X94JGJ1?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B08X94JGJ1",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Holiday Mixed Nuts Gift Basket"
+  },
+  "milwaukee-m12-battery-charger-screwdriver-kit-homedepot": {
+    "destination": "https://www.homedepot.com/p/Milwaukee-M12-12-Volt-Lithium-Ion-Compact-Battery-Pack-2-0Ah-and-Charger-Starter-Kit-w-M12-Screwdriver-48-59-2420-2402-20/343493664",
+    "product_url": "https://www.homedepot.com/p/Milwaukee-M12-12-Volt-Lithium-Ion-Compact-Battery-Pack-2-0Ah-and-Charger-Starter-Kit-w-M12-Screwdriver-48-59-2420-2402-20/343493664",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "Milwaukee M12 Battery and Charger Starter Kit with M12 Screwdriver"
+  },
+  "waterpik-aquarius-wp660-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B00HFQQ0VU?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00HFQQ0VU",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Waterpik Aquarius Countertop Water Flosser, White"
+  },
+  "crock-pot-7qt-manual-slow-cooker-stainless-amazon": {
+    "destination": "https://www.amazon.com/dp/B003OAJGJO?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B003OAJGJO",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart"
+  },
+  "lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon": {
+    "destination": "https://www.amazon.com/dp/B000N4WN08?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000N4WN08",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Caribbean Blue"
+  },
+  "samsonite-freeform-carry-on-lilac-amazon": {
+    "destination": "https://www.amazon.com/dp/B087LPP7ZM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B087LPP7ZM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Lilac"
+  },
+  "bagail-compression-packing-cubes-6-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B081JSFHZK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B081JSFHZK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BAGAIL Compression Packing Cubes, 6-Piece Set, Black"
   }
 }
