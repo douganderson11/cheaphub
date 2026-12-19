@@ -525,13 +525,6 @@
     "topic": "Home"
   },
   {
-    "title": "Hellmann's Real Mayonnaise, 20 oz Squeeze, 3-Pack",
-    "summary": "Three 20-ounce squeeze bottles of Hellmann's real mayonnaise. Sold at Amazon.",
-    "url": "/deals/#hellmanns-real-mayo-20oz-3pk-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Energizer Alkaline Power AAA Batteries, 32 Count",
     "summary": "A 32-pack of Energizer Alkaline Power AAA batteries. Sold at Amazon.",
     "url": "/deals/#energizer-alkaline-power-aaa-32-amazon",
@@ -749,13 +742,6 @@
     "topic": "Home"
   },
   {
-    "title": "Coffee mate Creamer Singles Variety Pack, 150 Count",
-    "summary": "A three-box pack of Coffee mate liquid creamer singles, 150 tubs, in original, French vanilla, and hazelnut. Sold at Amazon.",
-    "url": "/deals/#coffee-mate-creamer-singles-variety-150ct-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Hamilton Beach 3-in-1 Electric Indoor Grill and Griddle",
     "summary": "Hamilton Beach's indoor grill with a reversible griddle plate. Sold at Amazon.",
     "url": "/deals/#hamilton-beach-3in1-indoor-grill-griddle-amazon",
@@ -931,25 +917,11 @@
     "topic": "Travel"
   },
   {
-    "title": "OXO Good Grips Spring-Loaded Poultry Shears, Black",
-    "summary": "OXO's black Good Grips poultry shears have spring-loaded handles, and the blades come apart for cleaning. Sold at Amazon.",
-    "url": "/deals/#oxo-poultry-shears-black-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count",
     "summary": "Three 16-cup Rubbermaid Brilliance containers in Tritan plastic, each with a lid and a half-cup scoop. Sold at Amazon.",
     "url": "/deals/#rubbermaid-brilliance-plastic-16cup-3pk-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Samsonite Solyte DLX Softside Expandable Carry-On, 20-Inch, Midnight Black",
-    "summary": "Samsonite's midnight black Solyte DLX is a 20-inch softside spinner. The page lists packing dimensions of 19 by 13.5 by 7.75 inches and a weight of 7.1 lb. Sold at Amazon.",
-    "url": "/deals/#samsonite-solyte-dlx-20in-midnight-black-amazon",
-    "type": "Product",
-    "topic": "Travel"
   },
   {
     "title": "Keurig K-Iced Single Serve Coffee Maker, Gray",
@@ -1062,6 +1034,13 @@
     "url": "/deals/#breville-smart-oven-air-fryer-pro-bov900-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Peony",
+    "summary": "Stanley's 40-ounce Quencher H2.0 in Peony, with the FlowState lid and a handle. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-40oz-peony-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   },
   {
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack",
@@ -1211,13 +1190,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Burt's Bees Classics Gift Set, 6 Products in a Tin",
-    "summary": "A Burt's Bees tin packed with six of the brand's classic products. Sold at Amazon.",
-    "url": "/deals/#burts-bees-classics-gift-set-tin-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker, Premium White",
     "summary": "Zojirushi's 10-cup Neuro Fuzzy rice cooker in premium white, model NS-ZCC18, with delay start and an extended keep-warm setting. Sold at Amazon.",
     "url": "/deals/#zojirushi-neuro-fuzzy-10cup-premium-white-amazon",
@@ -1251,13 +1223,6 @@
     "url": "/deals/#black-decker-ldx120pk-68pc-drill-kit-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Samsonite Underseat Carry-On Spinner with USB Port, Purple",
-    "summary": "A purple Samsonite underseat spinner with four wheels, a USB port, and a sleeve sized for a 13.3-inch laptop. Sold at Amazon.",
-    "url": "/deals/#samsonite-underseat-carry-on-spinner-purple-amazon",
-    "type": "Product",
-    "topic": "Travel"
   },
   {
     "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game",
@@ -1414,24 +1379,52 @@
     "topic": "Home"
   },
   {
-    "title": "CRAFTSMAN 159-Piece Mechanics Socket Set, CMMT12125",
-    "summary": "CRAFTSMAN's CMMT12125 set is 159 pieces, with 1/4-inch, 3/8-inch, and 1/2-inch drives, a 90-tooth ratchet, and a blow-molded case. Sold at Amazon.",
-    "url": "/deals/#craftsman-159pc-socket-set-cmmt12125-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Flat Plug Power Strip, 10 ft, 8 Outlets and 4 USB Ports, White",
-    "summary": "A white 10-foot power strip with a flat plug, eight outlets, three USB-A ports, and one USB-C port. The listing says a circuit breaker cuts power if the load runs too high. Sold at Amazon.",
-    "url": "/deals/#flat-plug-power-strip-10ft-8-outlet-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Holiday Mixed Nuts Gift Basket",
     "summary": "A holiday gift box of sweet and roasted nuts. The listing says the box holds about 1 pound and names toffee peanuts, glazed almonds, roasted almonds, pistachios, and cashews. Sold at Amazon.",
     "url": "/deals/#holiday-mixed-nuts-gift-basket-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Milwaukee M12 Battery and Charger Starter Kit with M12 Screwdriver",
+    "summary": "Milwaukee's M12 starter kit with a 2.0Ah battery, a charger, and an M12 screwdriver. Home Depot lists it as a daily deal. Sold at Home Depot.",
+    "url": "/deals/#milwaukee-m12-battery-charger-screwdriver-kit-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Waterpik Aquarius Countertop Water Flosser, White",
+    "summary": "Waterpik's Aquarius countertop flosser in white, with 10 pressure settings and 7 tips. Sold at Amazon.",
+    "url": "/deals/#waterpik-aquarius-wp660-white-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart",
+    "summary": "A stainless 7-quart Crock-Pot with high, low, and warm. The listing sizes it for a 7-pound roast. Sold at Amazon.",
+    "url": "/deals/#crock-pot-7qt-manual-slow-cooker-stainless-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Caribbean Blue",
+    "summary": "Lodge's 6-quart enameled Dutch oven in Caribbean blue. This is a different color from the expired oyster-white pot. Sold at Amazon.",
+    "url": "/deals/#lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Lilac",
+    "summary": "Samsonite's Freeform hardside carry-on in lilac, with spinner wheels and a TSA lock. Sold at Amazon.",
+    "url": "/deals/#samsonite-freeform-carry-on-lilac-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "BAGAIL Compression Packing Cubes, 6-Piece Set, Black",
+    "summary": "A 6-piece BAGAIL compression packing-cube set in black, with a middle zipper meant to squeeze clothes down. Sold at Amazon.",
+    "url": "/deals/#bagail-compression-packing-cubes-6-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]
