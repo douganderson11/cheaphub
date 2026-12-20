@@ -293,13 +293,6 @@
     "merchant": "Amazon",
     "title": "Travelon Set of 3 Self-Laminating Luggage Tags"
   },
-  "bagsmart-clear-quart-toiletry-2pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BFR2C7Y1?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BFR2C7Y1",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "BAGSMART Clear Quart Toiletry Bag, 2-Pack"
-  },
   "nalgene-32oz-wide-mouth-amazon": {
     "destination": "https://www.amazon.com/dp/B0B9T4KCV7?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0B9T4KCV7",
@@ -860,13 +853,6 @@
     "merchant": "Amazon",
     "title": "Cuisinart 15-Piece Triple Rivet Knife Set, White, C77WTR-15P"
   },
-  "lodge-12in-skillet-spacious-skies-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GK34FJ7R?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GK34FJ7R",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Lodge 12-Inch Cast Iron Skillet, Spacious Skies"
-  },
   "echo-show-8-graphite-amazon": {
     "destination": "https://www.amazon.com/dp/B0DC8ZMR1P?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0DC8ZMR1P",
@@ -1119,13 +1105,6 @@
     "merchant": "Amazon",
     "title": "Brita Elite Replacement Water Filter, 2-Pack"
   },
-  "amazon-basics-mini-ceramic-space-heater-amazon": {
-    "destination": "https://www.amazon.com/dp/B074MX8VN5?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B074MX8VN5",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Amazon Basics 500W Ceramic Mini Space Heater, Black"
-  },
   "safer-home-flying-insect-trap-2pk-amazon": {
     "destination": "https://www.amazon.com/dp/B0CQ8RSTDW?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0CQ8RSTDW",
@@ -1245,20 +1224,6 @@
     "merchant": "Amazon",
     "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack"
   },
-  "holiday-mixed-nuts-gift-basket-amazon": {
-    "destination": "https://www.amazon.com/dp/B08X94JGJ1?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B08X94JGJ1",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Holiday Mixed Nuts Gift Basket"
-  },
-  "milwaukee-m12-battery-charger-screwdriver-kit-homedepot": {
-    "destination": "https://www.homedepot.com/p/Milwaukee-M12-12-Volt-Lithium-Ion-Compact-Battery-Pack-2-0Ah-and-Charger-Starter-Kit-w-M12-Screwdriver-48-59-2420-2402-20/343493664",
-    "product_url": "https://www.homedepot.com/p/Milwaukee-M12-12-Volt-Lithium-Ion-Compact-Battery-Pack-2-0Ah-and-Charger-Starter-Kit-w-M12-Screwdriver-48-59-2420-2402-20/343493664",
-    "affiliate_url": null,
-    "merchant": "Home Depot",
-    "title": "Milwaukee M12 Battery and Charger Starter Kit with M12 Screwdriver"
-  },
   "waterpik-aquarius-wp660-white-amazon": {
     "destination": "https://www.amazon.com/dp/B00HFQQ0VU?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00HFQQ0VU",
@@ -1293,5 +1258,54 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "BAGAIL Compression Packing Cubes, 6-Piece Set, Black"
+  },
+  "apple-airtag-2nd-gen-4pack-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GJTXVN9Z?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GJTXVN9Z",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Apple AirTag (2nd Generation), 4 Pack"
+  },
+  "veken-compression-packing-cubes-9-beige-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FH9QS56B?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FH9QS56B",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Veken 9-Set Compression Packing Cubes, Beige"
+  },
+  "blink-outdoor-4-1cam-sync-module-core-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DHLSZXQD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DHLSZXQD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Blink Outdoor 4 Camera with Sync Module Core, 1 Camera Kit"
+  },
+  "life360-tile-bluetooth-tracker-4pack-amazon": {
+    "destination": "https://www.amazon.com/dp/B0F2TQBG6T?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0F2TQBG6T",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Life360 Tile Bluetooth Tracker, 4-Pack"
+  },
+  "hydro-flask-micro-bottle-400ml-winterberry-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HCPFXCS8?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HCPFXCS8",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hydro Flask Micro Bottle, 400 mL, Gloss Winterberry"
+  },
+  "cosori-electric-kettle-1-7l-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B08PP48979?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08PP48979",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cosori Electric Kettle, 1.7L, Black"
+  },
+  "utopia-bedding-fleece-blanket-queen-grey-amazon": {
+    "destination": "https://www.amazon.com/dp/B073H8STZ7?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B073H8STZ7",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Utopia Bedding Fleece Blanket, Queen, Grey"
   }
 }
