@@ -441,13 +441,6 @@
     "topic": "Travel"
   },
   {
-    "title": "BAGSMART Clear Quart Toiletry Bag, 2-Pack",
-    "summary": "Two clear PVC pouches, 8.2 by 2 by 6 inches, sold as a TSA quart-size pair for carry-on liquids. Sold at Amazon.",
-    "url": "/deals/#bagsmart-clear-quart-toiletry-2pk-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Nalgene 32 oz Wide Mouth Bottle, Gray with Black Lid",
     "summary": "Durable wide-mouth bottle for hiking days and hotel refills\u2014measure markings help tracking intake. Sold at Amazon.",
     "url": "/deals/#nalgene-32oz-wide-mouth-amazon",
@@ -994,13 +987,6 @@
     "topic": "Home"
   },
   {
-    "title": "Lodge 12-Inch Cast Iron Skillet, Spacious Skies",
-    "summary": "Lodge's 12-inch pre-seasoned skillet in the Spacious Skies finish, model L10SKA250. Sold at Amazon.",
-    "url": "/deals/#lodge-12in-skillet-spacious-skies-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Amazon Echo Show 8 (newest model), Graphite",
     "summary": "Amazon's graphite Echo Show 8, the current model, with an 8.7-inch HD display and a built-in smart home hub. Sold at Amazon.",
     "url": "/deals/#echo-show-8-graphite-amazon",
@@ -1253,13 +1239,6 @@
     "topic": "Home"
   },
   {
-    "title": "Amazon Basics 500W Ceramic Mini Space Heater, Black",
-    "summary": "A corded 500-watt ceramic heater about the size of a large mug, at 1.4 pounds, with a tip-over shutoff. Sold at Amazon.",
-    "url": "/deals/#amazon-basics-mini-ceramic-space-heater-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Safer Home Plug-in Flying Insect Trap, 2-Pack",
     "summary": "Two plug-in traps with a UV LED and glue cards, for fruit flies, gnats, and moths indoors. Sold at Amazon.",
     "url": "/deals/#safer-home-flying-insect-trap-2pk-amazon",
@@ -1379,20 +1358,6 @@
     "topic": "Home"
   },
   {
-    "title": "Holiday Mixed Nuts Gift Basket",
-    "summary": "A holiday gift box of sweet and roasted nuts. The listing says the box holds about 1 pound and names toffee peanuts, glazed almonds, roasted almonds, pistachios, and cashews. Sold at Amazon.",
-    "url": "/deals/#holiday-mixed-nuts-gift-basket-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
-    "title": "Milwaukee M12 Battery and Charger Starter Kit with M12 Screwdriver",
-    "summary": "Milwaukee's M12 starter kit with a 2.0Ah battery, a charger, and an M12 screwdriver. Home Depot lists it as a daily deal. Sold at Home Depot.",
-    "url": "/deals/#milwaukee-m12-battery-charger-screwdriver-kit-homedepot",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Waterpik Aquarius Countertop Water Flosser, White",
     "summary": "Waterpik's Aquarius countertop flosser in white, with 10 pressure settings and 7 tips. Sold at Amazon.",
     "url": "/deals/#waterpik-aquarius-wp660-white-amazon",
@@ -1426,5 +1391,54 @@
     "url": "/deals/#bagail-compression-packing-cubes-6-black-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Apple AirTag (2nd Generation), 4 Pack",
+    "summary": "Apple's second-generation AirTag 4-pack. The listing says the trackers work with Find My on iPhone and iPad. Sold at Amazon.",
+    "url": "/deals/#apple-airtag-2nd-gen-4pack-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Veken 9-Set Compression Packing Cubes, Beige",
+    "summary": "A beige 9-piece Veken compression packing-cube set. The listing counts four cubes plus toiletry, laundry, shoe, and zip pouches. Sold at Amazon.",
+    "url": "/deals/#veken-compression-packing-cubes-9-beige-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Blink Outdoor 4 Camera with Sync Module Core, 1 Camera Kit",
+    "summary": "A Blink Outdoor 4 one-camera kit with a Sync Module Core. The listing says the camera is wireless and uses two AA lithium batteries. Sold at Amazon.",
+    "url": "/deals/#blink-outdoor-4-1cam-sync-module-core-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Life360 Tile Bluetooth Tracker, 4-Pack",
+    "summary": "A four-pack of Life360 Tile trackers for keys, bags, and similar items. The listing says they work with iOS and Android. Sold at Amazon.",
+    "url": "/deals/#life360-tile-bluetooth-tracker-4pack-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Hydro Flask Micro Bottle, 400 mL, Gloss Winterberry",
+    "summary": "Hydro Flask's 400 mL Micro Bottle in Gloss Winterberry. The listing calls it insulated and leak-proof, sized for a purse or pocket. Sold at Amazon.",
+    "url": "/deals/#hydro-flask-micro-bottle-400ml-winterberry-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Cosori Electric Kettle, 1.7L, Black",
+    "summary": "Cosori's 1.7-liter glass electric kettle in black. The listing says water does not touch plastic inside, and that the kettle shuts off after boiling. Sold at Amazon.",
+    "url": "/deals/#cosori-electric-kettle-1-7l-black-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Utopia Bedding Fleece Blanket, Queen, Grey",
+    "summary": "A grey Utopia Bedding fleece blanket, queen size, 90 by 90 inches. The listing says it is microfiber and machine washable. Sold at Amazon.",
+    "url": "/deals/#utopia-bedding-fleece-blanket-queen-grey-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
