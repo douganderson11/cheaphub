@@ -777,13 +777,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb",
-    "summary": "Lavazza Espresso Barista Gran Crema whole bean coffee in a 2.2-pound bag. Sold at Amazon.",
-    "url": "/deals/#lavazza-espresso-barista-gran-crema-2-2lb-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Coca-Cola, 16.9 oz Bottles, 6 Pack",
     "summary": "Six 16.9-ounce bottles of Coca-Cola in one pack. Sold at Amazon.",
     "url": "/deals/#coca-cola-16-9oz-bottles-6pk-amazon",
@@ -945,13 +938,6 @@
     "topic": "Home"
   },
   {
-    "title": "Nespresso Vertuo Pop+ Deluxe by De'Longhi, ENV95WG",
-    "summary": "De'Longhi's Nespresso Vertuo Pop+ Deluxe, model ENV95WG, brews coffee and espresso from Vertuo pods. Sold at Amazon.",
-    "url": "/deals/#nespresso-vertuo-pop-plus-deluxe-env95-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Amazon Echo Dot Max, Amethyst",
     "summary": "The amethyst Echo Dot Max is Amazon's larger Dot speaker for a living room. Other colors are separate listings. Sold at Amazon.",
     "url": "/deals/#echo-dot-max-amethyst-amazon",
@@ -962,13 +948,6 @@
     "title": "Cuisinart Precision Master 5.5-Quart Stand Mixer, SM-50",
     "summary": "Cuisinart's Precision Master SM-50 is a 5.5-quart stand mixer with 12 speeds and a 500-watt motor. Sold at Amazon.",
     "url": "/deals/#cuisinart-precision-master-sm50-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Bissell CleanView Max Allergen Upright Vacuum, 4377",
-    "summary": "Bissell's CleanView Max Allergen is an upright vacuum, model 4377. Sold at Amazon.",
-    "url": "/deals/#bissell-cleanview-max-allergen-4377-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1120,13 +1099,6 @@
     "topic": "Home"
   },
   {
-    "title": "Ninja DualBrew Coffee Maker, CFP153A",
-    "summary": "This Ninja brews from a pod or from grounds, and the panel lists Classic, Rich, Over Ice, and Cold Brew. Sold at Amazon.",
-    "url": "/deals/#ninja-dualbrew-coffee-maker-cfp153a-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Ember Tumbler 2 Heated Travel Mug, Black",
     "summary": "A 16-ounce heated mug from Ember that the listing says will sit in a standard car cup holder. Sold at Amazon.",
     "url": "/deals/#ember-tumbler-2-heated-travel-mug-black-amazon",
@@ -1211,13 +1183,6 @@
     "topic": "Home"
   },
   {
-    "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game",
-    "summary": "The beginner Candy Land race, ages 3 and up, with colored cards and a gingerbread pawn headed for the castle. Sold at Amazon.",
-    "url": "/deals/#hasbro-candy-land-kingdom-sweet-adventures-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Alpha Grillers Instant-Read Digital Meat Thermometer",
     "summary": "A waterproof instant-read probe with a backlit dial, for meat, candy, and frying oil, that the listing says answers in a second or two. Sold at Amazon.",
     "url": "/deals/#alpha-grillers-instant-read-thermometer-amazon",
@@ -1242,20 +1207,6 @@
     "title": "Safer Home Plug-in Flying Insect Trap, 2-Pack",
     "summary": "Two plug-in traps with a UV LED and glue cards, for fruit flies, gnats, and moths indoors. Sold at Amazon.",
     "url": "/deals/#safer-home-flying-insect-trap-2pk-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "QEEIG Bathroom Floating Shelves, Brown, Set of 2",
-    "summary": "Two brown 15.7-inch floating shelves, 6.7 inches deep, with steel brackets the listing rates to 25 pounds. Sold at Amazon.",
-    "url": "/deals/#qeeig-bathroom-floating-shelves-2pk-brown-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Filtrete 16x25x1 Air Filter, MERV 11, 4-Pack",
-    "summary": "Four pleated 16-by-25-by-1-inch Filtrete furnace filters, MERV 11, with a 90-day change interval on the box. Sold at Amazon.",
-    "url": "/deals/#filtrete-16x25x1-merv11-4pk-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1379,13 +1330,6 @@
     "topic": "Home"
   },
   {
-    "title": "Samsonite Freeform Hardside Carry-On Spinner, Lilac",
-    "summary": "Samsonite's Freeform hardside carry-on in lilac, with spinner wheels and a TSA lock. Sold at Amazon.",
-    "url": "/deals/#samsonite-freeform-carry-on-lilac-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "BAGAIL Compression Packing Cubes, 6-Piece Set, Black",
     "summary": "A 6-piece BAGAIL compression packing-cube set in black, with a middle zipper meant to squeeze clothes down. Sold at Amazon.",
     "url": "/deals/#bagail-compression-packing-cubes-6-black-amazon",
@@ -1438,6 +1382,62 @@
     "title": "Utopia Bedding Fleece Blanket, Queen, Grey",
     "summary": "A grey Utopia Bedding fleece blanket, queen size, 90 by 90 inches. The listing says it is microfiber and machine washable. Sold at Amazon.",
     "url": "/deals/#utopia-bedding-fleece-blanket-queen-grey-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "napfun Memory Foam Travel Neck Pillow, Light Grey",
+    "summary": "A light grey napfun memory-foam neck pillow with a chin rest. The listing says it packs into its own travel bag. Sold at Amazon.",
+    "url": "/deals/#napfun-travel-neck-pillow-light-grey-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Taygeer Travel Backpack, Pink, 16-Inch Laptop",
+    "summary": "Taygeer's pink travel backpack with a wet pocket and a 16-inch laptop sleeve. The listing gives the size as 16.8 by 11 by 7 inches. Sold at Amazon.",
+    "url": "/deals/#taygeer-travel-backpack-pink-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Ultrean Digital Luggage Scale, 110 lb, White",
+    "summary": "A white Ultrean hanging luggage scale rated to 110 pounds. The listing says the box includes a CR2032 battery and that the screen is backlit. Sold at Amazon.",
+    "url": "/deals/#ultrean-luggage-scale-white-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 30 oz, Peony",
+    "summary": "Stanley's 30 oz Quencher in Peony, with a handle, straw, and three-position lid. This is a different size from the 40 oz Peony tumbler already listed. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-30oz-peony-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Fullstar Pro Vegetable Chopper and Spiralizer",
+    "summary": "Fullstar's original Pro chopper with a 5-cup catch container. The listing says the blades store inside the unit and that the parts are top-rack dishwasher safe. Sold at Amazon.",
+    "url": "/deals/#fullstar-pro-vegetable-chopper-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black",
+    "summary": "A 5-quart KitchenAid ceramic nonstick saute pan in matte black, sold with a glass lid. The listing says the pan is oven safe to 500 degrees and the lid to 350. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-5qt-ceramic-saute-pan-black-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "WoodWick Coastal Sunset Candle, 16 oz",
+    "summary": "WoodWick's 16 oz Coastal Sunset ellipse candle with a crackling wooden wick. The listing says the burn time is up to 100 hours. Sold at Amazon.",
+    "url": "/deals/#woodwick-coastal-sunset-candle-16oz-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Paris Hilton Heart-Shaped Enameled Dutch Oven, 2 Quart, Pink",
+    "summary": "A pink 2-quart heart-shaped enameled cast iron Dutch oven from Paris Hilton, sold with a lid. The listing says it is oven safe to 500 degrees. Sold at Amazon.",
+    "url": "/deals/#paris-hilton-heart-dutch-oven-2qt-pink-amazon",
     "type": "Product",
     "topic": "Home"
   }
