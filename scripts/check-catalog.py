@@ -94,6 +94,7 @@ def main() -> None:
         "best/everyday-restock-under-25/index.html": "everyday-restock-under-25",
         "best/carry-on-luggage-under-150/index.html": "carry-on-luggage-under-150",
         "best/travel-accessories-under-50/index.html": "travel-accessories-under-50",
+        "best/coffee-at-home/index.html": "coffee-at-home",
         "categories/home-savings/index.html": 'data-category="home"',
         "categories/everyday/index.html": "everyday-staples",
         "categories/travel/index.html": "travel-under-50",
@@ -130,6 +131,8 @@ def main() -> None:
         fail("catalog.js missing carry-on-luggage-under-150 module")
     if "travel-accessories-under-50" not in catalog_js:
         fail("catalog.js missing travel-accessories-under-50 module")
+    if "coffee-at-home" not in catalog_js:
+        fail("catalog.js missing coffee-at-home module")
 
     operator_pages = [
         "about/index.html",
