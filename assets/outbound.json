@@ -643,13 +643,6 @@
     "merchant": "Amazon",
     "title": "McCafe Premium Roast K-Cup Pods, Medium Roast, 96 Count"
   },
-  "lavazza-espresso-barista-gran-crema-2-2lb-amazon": {
-    "destination": "https://www.amazon.com/dp/B005OJ4X32?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B005OJ4X32",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Lavazza Espresso Barista Gran Crema Whole Bean Coffee, 2.2 lb"
-  },
   "coca-cola-16-9oz-bottles-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B000T9WM62?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000T9WM62",
@@ -811,13 +804,6 @@
     "merchant": "Amazon",
     "title": "Instant Pot Vortex Plus Mini 4-Quart Air Fryer, Stainless"
   },
-  "nespresso-vertuo-pop-plus-deluxe-env95-amazon": {
-    "destination": "https://www.amazon.com/dp/B0H9DC6DD8?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0H9DC6DD8",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Nespresso Vertuo Pop+ Deluxe by De'Longhi, ENV95WG"
-  },
   "echo-dot-max-amethyst-amazon": {
     "destination": "https://www.amazon.com/dp/B0D6V1H9PM?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0D6V1H9PM",
@@ -831,13 +817,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Cuisinart Precision Master 5.5-Quart Stand Mixer, SM-50"
-  },
-  "bissell-cleanview-max-allergen-4377-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GFXNFHNP?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GFXNFHNP",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Bissell CleanView Max Allergen Upright Vacuum, 4377"
   },
   "hamilton-beach-double-flip-waffle-26021-amazon": {
     "destination": "https://www.amazon.com/dp/B084P5CCZC?tag=cheaphubus-20",
@@ -986,13 +965,6 @@
     "merchant": "Amazon",
     "title": "Dyson V9 Motorbar Cordless Vacuum"
   },
-  "ninja-dualbrew-coffee-maker-cfp153a-amazon": {
-    "destination": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0HN5ZLP5K",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ninja DualBrew Coffee Maker, CFP153A"
-  },
   "ember-tumbler-2-heated-travel-mug-black-amazon": {
     "destination": "https://www.amazon.com/dp/B0HKT43RX9?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0HKT43RX9",
@@ -1077,13 +1049,6 @@
     "merchant": "Amazon",
     "title": "BLACK+DECKER 20V MAX 68-Piece Drill and Home Tool Kit, LDX120PK"
   },
-  "hasbro-candy-land-kingdom-sweet-adventures-amazon": {
-    "destination": "https://www.amazon.com/dp/B00000DMF5?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00000DMF5",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Hasbro Gaming Candy Land Kingdom of Sweet Adventures Board Game"
-  },
   "alpha-grillers-instant-read-thermometer-amazon": {
     "destination": "https://www.amazon.com/dp/B00S93EQUK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00S93EQUK",
@@ -1111,20 +1076,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Safer Home Plug-in Flying Insect Trap, 2-Pack"
-  },
-  "qeeig-bathroom-floating-shelves-2pk-brown-amazon": {
-    "destination": "https://www.amazon.com/dp/B094FPRBQ6?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B094FPRBQ6",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "QEEIG Bathroom Floating Shelves, Brown, Set of 2"
-  },
-  "filtrete-16x25x1-merv11-4pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B005GZ89WU?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B005GZ89WU",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Filtrete 16x25x1 Air Filter, MERV 11, 4-Pack"
   },
   "amazon-basics-packaging-tape-dispenser-6pk-amazon": {
     "destination": "https://www.amazon.com/dp/B08D4MT4WQ?tag=cheaphubus-20",
@@ -1245,13 +1196,6 @@
     "merchant": "Amazon",
     "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Caribbean Blue"
   },
-  "samsonite-freeform-carry-on-lilac-amazon": {
-    "destination": "https://www.amazon.com/dp/B087LPP7ZM?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B087LPP7ZM",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Samsonite Freeform Hardside Carry-On Spinner, Lilac"
-  },
   "bagail-compression-packing-cubes-6-black-amazon": {
     "destination": "https://www.amazon.com/dp/B081JSFHZK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B081JSFHZK",
@@ -1307,5 +1251,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Utopia Bedding Fleece Blanket, Queen, Grey"
+  },
+  "napfun-travel-neck-pillow-light-grey-amazon": {
+    "destination": "https://www.amazon.com/dp/B07SRRQS5B?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07SRRQS5B",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "napfun Memory Foam Travel Neck Pillow, Light Grey"
+  },
+  "taygeer-travel-backpack-pink-amazon": {
+    "destination": "https://www.amazon.com/dp/B09MQWWP87?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09MQWWP87",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Taygeer Travel Backpack, Pink, 16-Inch Laptop"
+  },
+  "ultrean-luggage-scale-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FCLRF124?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FCLRF124",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ultrean Digital Luggage Scale, 110 lb, White"
+  },
+  "stanley-quencher-h2-30oz-peony-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CRMWHW47?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CRMWHW47",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 30 oz, Peony"
+  },
+  "fullstar-pro-vegetable-chopper-amazon": {
+    "destination": "https://www.amazon.com/dp/B0764HS4SL?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0764HS4SL",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Fullstar Pro Vegetable Chopper and Spiralizer"
+  },
+  "kitchenaid-5qt-ceramic-saute-pan-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CSQYS145?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CSQYS145",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black"
+  },
+  "woodwick-coastal-sunset-candle-16oz-amazon": {
+    "destination": "https://www.amazon.com/dp/B01N9Y829Z?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01N9Y829Z",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "WoodWick Coastal Sunset Candle, 16 oz"
+  },
+  "paris-hilton-heart-dutch-oven-2qt-pink-amazon": {
+    "destination": "https://www.amazon.com/dp/B000UMG2XM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000UMG2XM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Paris Hilton Heart-Shaped Enameled Dutch Oven, 2 Quart, Pink"
   }
 }
