@@ -143,6 +143,22 @@
         "room-essentials-6pc-dorm-towel-set-target"
       ]
     },
+    "january-kitchen-home-reset": {
+      ids: [
+        "amazon-basics-vacuum-storage-bags-12pk-amazon",
+        "finish-quantum-dishwasher-pods-100ct-amazon",
+        "brita-elite-replacement-filter-2pk-amazon",
+        "rubbermaid-brilliance-plastic-16cup-3pk-amazon",
+        "cosori-electric-kettle-1-7l-black-amazon",
+        "crock-pot-7qt-manual-slow-cooker-stainless-amazon",
+        "lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon",
+        "lasko-755320-digital-ceramic-tower-heater-amazon",
+        "utopia-bedding-fleece-blanket-queen-grey-amazon",
+        "dreo-air-purifier-dr-hap008-amazon",
+        "glamburg-8pc-towel-set-pink-amazon",
+        "bissell-little-green-1400b-amazon"
+      ]
+    },
     priority: {
       priorityOnly: true
     },
