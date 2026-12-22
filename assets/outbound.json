@@ -237,13 +237,6 @@
     "merchant": "Amazon",
     "title": "Tide PODS Laundry Detergent Pacs, 42 Count (Original)"
   },
-  "crest-3d-whitestrips-professional-effects-amazon": {
-    "destination": "https://www.amazon.com/Crest-3D-Whitestrips-Professional-Effects/dp/B00AHAWWO0?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/Crest-3D-Whitestrips-Professional-Effects/dp/B00AHAWWO0",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Crest 3D Whitestrips Professional Effects (22 Treatments)"
-  },
   "packit-freezable-lunch-bag-gray-fog-target": {
     "destination": "https://www.target.com/p/packit-freezable-lunch-bag-gray-fog/-/A-92447652",
     "product_url": "https://www.target.com/p/packit-freezable-lunch-bag-gray-fog/-/A-92447652",
@@ -369,6 +362,13 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "European Type C Travel Plug Adapter, 2-Pack"
+  },
+  "breville-barista-express-bes870xl-amazon": {
+    "destination": "https://www.amazon.com/dp/B00CH9QWOU?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00CH9QWOU",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Breville Barista Express Espresso Machine, BES870XL, Brushed Stainless"
   },
   "slimfast-milk-chocolate-shake-12pk-amazon": {
     "destination": "https://www.amazon.com/dp/B0DPNKFJ61?tag=cheaphubus-20",
@@ -720,13 +720,6 @@
     "merchant": "Amazon",
     "title": "Etekcity Food Kitchen Scale, 11 lb"
   },
-  "kitchenaid-artisan-5qt-ksm150ps-almond-cream-amazon": {
-    "destination": "https://www.amazon.com/dp/B00007G309?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00007G309",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Almond Cream, KSM150PS"
-  },
   "ninja-ultracrush-blender-bp201-amazon": {
     "destination": "https://www.amazon.com/dp/B0GH8PVFHS?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0GH8PVFHS",
@@ -768,13 +761,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
-  },
-  "rubbermaid-brilliance-plastic-16cup-3pk-amazon": {
-    "destination": "https://www.amazon.com/dp/B09QHBLG59?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09QHBLG59",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Rubbermaid Brilliance Plastic Food Storage Containers, 16-Cup, 3-Count"
   },
   "keurig-k-iced-gray-amazon": {
     "destination": "https://www.amazon.com/dp/B0BSMGNYN3?tag=cheaphubus-20",
@@ -818,13 +804,6 @@
     "merchant": "Amazon",
     "title": "Cuisinart Precision Master 5.5-Quart Stand Mixer, SM-50"
   },
-  "hamilton-beach-double-flip-waffle-26021-amazon": {
-    "destination": "https://www.amazon.com/dp/B084P5CCZC?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B084P5CCZC",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Hamilton Beach Double Flip Belgian Waffle Maker, 26021"
-  },
   "cuisinart-15pc-triple-rivet-knife-set-amazon": {
     "destination": "https://www.amazon.com/dp/B01ALYD1WI?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B01ALYD1WI",
@@ -845,13 +824,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "KitchenAid Variable Speed Corded Hand Blender, KHBV53, Contour Silver"
-  },
-  "kitchenaid-hand-mixer-khm512-amazon": {
-    "destination": "https://www.amazon.com/dp/B009VUHLHA?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B009VUHLHA",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid 5-Speed Hand Mixer, KHM512, Empire Red"
   },
   "cosori-turboblaze-6qt-air-fryer-amazon": {
     "destination": "https://www.amazon.com/dp/B0C33CHG99?tag=cheaphubus-20",
@@ -1091,13 +1063,6 @@
     "merchant": "Amazon",
     "title": "BODYARMOR LYTE Sports Drink, Peach Mango, 16 oz, 12-Pack"
   },
-  "pull-ups-boys-4t5t-99ct-amazon": {
-    "destination": "https://www.amazon.com/dp/B07XCVX9B1?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07XCVX9B1",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Pull-Ups Boys' Potty Training Pants, Size 4T-5T, 99 Count"
-  },
   "worx-pegasus-folding-workbench-wx051-amazon": {
     "destination": "https://www.amazon.com/dp/B01HREBZ3M?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B01HREBZ3M",
@@ -1118,20 +1083,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "myQ Smart Garage Door Video Keypad, 2K"
-  },
-  "amazon-basics-ceramic-electric-griddle-10x20-amazon": {
-    "destination": "https://www.amazon.com/dp/B0F1F88YM6?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0F1F88YM6",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Amazon Basics 10 x 20 Inch Electric Griddle, Ceramic Nonstick"
-  },
-  "mccook-15pc-knife-block-set-amazon": {
-    "destination": "https://www.amazon.com/dp/B09G6QX21B?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09G6QX21B",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "McCook 15-Piece Knife Block Set with Built-in Sharpener"
   },
   "amazon-basics-foam-cannon-amazon": {
     "destination": "https://www.amazon.com/dp/B07TWFS61H?tag=cheaphubus-20",
@@ -1294,18 +1245,67 @@
     "merchant": "Amazon",
     "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black"
   },
-  "woodwick-coastal-sunset-candle-16oz-amazon": {
-    "destination": "https://www.amazon.com/dp/B01N9Y829Z?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B01N9Y829Z",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "WoodWick Coastal Sunset Candle, 16 oz"
-  },
   "paris-hilton-heart-dutch-oven-2qt-pink-amazon": {
     "destination": "https://www.amazon.com/dp/B000UMG2XM?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000UMG2XM",
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Paris Hilton Heart-Shaped Enameled Dutch Oven, 2 Quart, Pink"
+  },
+  "amazon-echo-spot-2024-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BFC7WQ6R?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BFC7WQ6R",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Echo Spot (2024), Black"
+  },
+  "cuisinart-toa-100-air-fryer-toaster-oven-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GZLF1QBL?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GZLF1QBL",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Cuisinart 10-in-1 Air Fryer Toaster Oven, TOA-100"
+  },
+  "instant-pot-milk-frother-4in1-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B08VJP18XN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08VJP18XN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Instant Pot 4-in-1 Milk Frother and Steamer, 10 oz, Black"
+  },
+  "brewin-8pc-knife-set-block-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CWRCCFTM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CWRCCFTM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Brewin 8-Piece Kitchen Knife Set with Block and Scissors"
+  },
+  "goodcook-nonstick-baking-sheet-3pc-gray-amazon": {
+    "destination": "https://www.amazon.com/dp/B0026RHI3M?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0026RHI3M",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "GoodCook Nonstick Baking Sheet Set, 3-Piece, Gray"
+  },
+  "irobot-roomba-105-combo-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DWG2BB7X?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DWG2BB7X",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "iRobot Roomba 105 Combo Robot Vacuum and Mop"
+  },
+  "bagsmart-crush-toiletry-bag-beige-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CKYYCC79?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CKYYCC79",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BAGSMART Crush Toiletry Bag, Beige"
+  },
+  "bagsmart-wide-open-toiletry-bag-pink-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BMLVCKXG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BMLVCKXG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "BAGSMART Wide-Open Toiletry Bag, Pink, Medium"
   }
 }
