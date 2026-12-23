@@ -378,13 +378,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Amazon Basics HDMI Cable, 6 ft (4K@60Hz / HDMI 2.0)",
-    "summary": "No-frills 6 ft HDMI for TVs, consoles, and monitors\u2014skip expensive \u2018premium\u2019 branding for standard 4K60. Sold at Amazon.",
-    "url": "/deals/#amazon-basics-hdmi-cable-6ft",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Tide PODS Laundry Detergent Pacs, 42 Count (Original)",
     "summary": "Pre-measured pacs for HE washers\u2014compare cost per load against liquid before treating as a \u2018deal\u2019. Sold at Amazon.",
     "url": "/deals/#tide-pods-42ct-amazon",
@@ -430,6 +423,13 @@
     "title": "Cabeau Evolution Classic Memory Foam Travel Neck Pillow",
     "summary": "Adjustable clasp memory-foam neck pillow for upright sleepers on planes and trains. Sold at Target.",
     "url": "/deals/#cabeau-evolution-classic-travel-pillow-target",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Amazon Essentials 4-Piece Packing Cubes, Gray",
+    "summary": "A gray four-piece cube set, small through large plus a slim cube, for splitting clothes inside a carry-on. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-packing-cubes-4pc",
     "type": "Product",
     "topic": "Travel"
   },
@@ -502,6 +502,13 @@
     "url": "/deals/#european-type-c-plug-adapter-2pk-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Amazon Basics 13-Gallon Drawstring Trash Bags, 120 Count",
+    "summary": "Unscented 13-gallon drawstring bags, 120 in the box, for a normal kitchen can. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-13gal-trash-bags-120",
+    "type": "Product",
+    "topic": "Everyday"
   },
   {
     "title": "Breville Barista Express Espresso Machine, BES870XL, Brushed Stainless",
@@ -691,13 +698,6 @@
     "url": "/deals/#finish-quantum-dishwasher-pods-100ct-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Mr. Coffee Espresso and Cappuccino Machine, Stainless Steel, 15-Bar",
-    "summary": "A one-touch espresso, cappuccino and latte maker with a built-in automatic milk frother. Sold at Amazon.",
-    "url": "/deals/#mr-coffee-espresso-cappuccino-machine-15-bar-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Samsonite Freeform 28-Inch Large Hardside Spinner, Navy",
@@ -994,20 +994,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Marshall Acton III Bluetooth Home Speaker, Black",
-    "summary": "Marshall's black Acton III is a Bluetooth home speaker. Sold at Amazon.",
-    "url": "/deals/#marshall-acton-iii-black-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz",
-    "summary": "Contigo's licorice Streeterville 2.0 is a 24-ounce stainless tumbler with a flex straw and an AutoClose lid. Sold at Amazon.",
-    "url": "/deals/#contigo-streeterville-2-24oz-licorice-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Ring Battery Doorbell 2K Plus, Nickel Silver",
     "summary": "Ring's nickel-silver Battery Doorbell 2K Plus is the current model, with 2K video and two-way talk. Sold at Amazon.",
     "url": "/deals/#ring-battery-doorbell-2k-plus-nickel-amazon",
@@ -1211,13 +1197,6 @@
     "topic": "Home"
   },
   {
-    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block",
-    "summary": "Farberware's 15-piece set includes an 8-inch chef knife, a bread knife, a santoku, six steak knives, shears, a sharpening tool, and a black pinewood block. Sold at Amazon.",
-    "url": "/deals/#farberware-15pc-knife-set-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "myQ Smart Garage Door Video Keypad, 2K",
     "summary": "myQ's garage keypad adds a 2K wide-angle camera, shareable PIN codes, and two-way audio. The listing says recorded events are a free trial in the myQ app. Sold at Amazon.",
     "url": "/deals/#myq-smart-garage-video-keypad-2k-amazon",
@@ -1379,13 +1358,6 @@
     "topic": "Home"
   },
   {
-    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black",
-    "summary": "A 5-quart KitchenAid ceramic nonstick saute pan in matte black, sold with a glass lid. The listing says the pan is oven safe to 500 degrees and the lid to 350. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-5qt-ceramic-saute-pan-black-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Paris Hilton Heart-Shaped Enameled Dutch Oven, 2 Quart, Pink",
     "summary": "A pink 2-quart heart-shaped enameled cast iron Dutch oven from Paris Hilton, sold with a lid. The listing says it is oven safe to 500 degrees. Sold at Amazon.",
     "url": "/deals/#paris-hilton-heart-dutch-oven-2qt-pink-amazon",
@@ -1447,5 +1419,40 @@
     "url": "/deals/#bagsmart-wide-open-toiletry-bag-pink-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Navy",
+    "summary": "Samsonite's Freeform carry-on in navy, a 21-inch hardside spinner with a recessed TSA lock. Sold at Amazon.",
+    "url": "/deals/#samsonite-freeform-carry-on-navy-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Amazon Basics Aluminum Foil, 175 Sq Ft, 2 Pack",
+    "summary": "Two 175-square-foot rolls of Amazon Basics foil for lining pans and wrapping leftovers. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-aluminum-foil-175-2pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Heavy Duty Aluminum Foil, 125 Sq Ft",
+    "summary": "One 125-square-foot roll of Amazon Basics heavy duty foil for grilling, roasting, and covering pans. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-heavy-duty-foil-125-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red",
+    "summary": "Lodge's 6-quart enameled Dutch oven in Island Spice Red, with a moisture-sealing lid and two side handles. Sold at Amazon.",
+    "url": "/deals/#lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS",
+    "summary": "KitchenAid's Artisan tilt-head mixer in white, model KSM150PS, with a 5-quart stainless bowl and pouring shield. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-white-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]

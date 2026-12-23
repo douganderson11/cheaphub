@@ -223,13 +223,6 @@
     "merchant": "Target",
     "title": "Room Essentials Storage Crate (Milk-Crate Style)"
   },
-  "amazon-basics-hdmi-cable-6ft": {
-    "destination": "https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-1-Pack/dp/B014I8SSD0?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-1-Pack/dp/B014I8SSD0",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Amazon Basics HDMI Cable, 6 ft (4K@60Hz / HDMI 2.0)"
-  },
   "tide-pods-42ct-amazon": {
     "destination": "https://www.amazon.com/Tide-Pods-Orginal-Tub-Count/dp/B0747ZC625?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/Tide-Pods-Orginal-Tub-Count/dp/B0747ZC625",
@@ -278,6 +271,13 @@
     "affiliate_url": null,
     "merchant": "Target",
     "title": "Cabeau Evolution Classic Memory Foam Travel Neck Pillow"
+  },
+  "amazon-basics-packing-cubes-4pc": {
+    "destination": "https://www.amazon.com/dp/B014VBIEZQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B014VBIEZQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Essentials 4-Piece Packing Cubes, Gray"
   },
   "travelon-self-laminating-luggage-tags-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B000VJRFR6?tag=cheaphubus-20",
@@ -362,6 +362,13 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "European Type C Travel Plug Adapter, 2-Pack"
+  },
+  "amazon-basics-13gal-trash-bags-120": {
+    "destination": "https://www.amazon.com/dp/B093X8QQ12?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093X8QQ12",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics 13-Gallon Drawstring Trash Bags, 120 Count"
   },
   "breville-barista-express-bes870xl-amazon": {
     "destination": "https://www.amazon.com/dp/B00CH9QWOU?tag=cheaphubus-20",
@@ -551,13 +558,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Finish Quantum Dishwasher Pods, Fresh Scent, 100 Count"
-  },
-  "mr-coffee-espresso-cappuccino-machine-15-bar-amazon": {
-    "destination": "https://www.amazon.com/dp/B007K9OIMU?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B007K9OIMU",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Mr. Coffee Espresso and Cappuccino Machine, Stainless Steel, 15-Bar"
   },
   "samsonite-freeform-28in-spinner-navy-amazon": {
     "destination": "https://www.amazon.com/dp/B07BKLWYZS?tag=cheaphubus-20",
@@ -853,20 +853,6 @@
     "merchant": "Amazon",
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack"
   },
-  "marshall-acton-iii-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BC27MM5Z?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BC27MM5Z",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Marshall Acton III Bluetooth Home Speaker, Black"
-  },
-  "contigo-streeterville-2-24oz-licorice-amazon": {
-    "destination": "https://www.amazon.com/dp/B0DCGMPQHK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0DCGMPQHK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz"
-  },
   "ring-battery-doorbell-2k-plus-nickel-amazon": {
     "destination": "https://www.amazon.com/dp/B0F14N7HHH?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0F14N7HHH",
@@ -1070,13 +1056,6 @@
     "merchant": "Amazon",
     "title": "WORX Pegasus Folding Workbench and Sawhorse, WX051"
   },
-  "farberware-15pc-knife-set-amazon": {
-    "destination": "https://www.amazon.com/dp/B007RWD11Y?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B007RWD11Y",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block"
-  },
   "myq-smart-garage-video-keypad-2k-amazon": {
     "destination": "https://www.amazon.com/dp/B0GVFJ4BS8?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0GVFJ4BS8",
@@ -1238,13 +1217,6 @@
     "merchant": "Amazon",
     "title": "Fullstar Pro Vegetable Chopper and Spiralizer"
   },
-  "kitchenaid-5qt-ceramic-saute-pan-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CSQYS145?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CSQYS145",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black"
-  },
   "paris-hilton-heart-dutch-oven-2qt-pink-amazon": {
     "destination": "https://www.amazon.com/dp/B000UMG2XM?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000UMG2XM",
@@ -1307,5 +1279,40 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "BAGSMART Wide-Open Toiletry Bag, Pink, Medium"
+  },
+  "samsonite-freeform-carry-on-navy-amazon": {
+    "destination": "https://www.amazon.com/dp/B07BKLHKD9?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07BKLHKD9",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Navy"
+  },
+  "amazon-basics-aluminum-foil-175-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B09KTXVPMN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09KTXVPMN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Aluminum Foil, 175 Sq Ft, 2 Pack"
+  },
+  "amazon-basics-heavy-duty-foil-125-amazon": {
+    "destination": "https://www.amazon.com/dp/B093X4M4QF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093X4M4QF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Heavy Duty Aluminum Foil, 125 Sq Ft"
+  },
+  "lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon": {
+    "destination": "https://www.amazon.com/dp/B000N501BK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000N501BK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red"
+  },
+  "kitchenaid-artisan-5qt-ksm150ps-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B00005UP2K?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00005UP2K",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS"
   }
 }
