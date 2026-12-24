@@ -150,7 +150,7 @@
         "brita-elite-replacement-filter-2pk-amazon",
         "cosori-electric-kettle-1-7l-black-amazon",
         "crock-pot-7qt-manual-slow-cooker-stainless-amazon",
-        "lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon",
+        "lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon",
         "lasko-755320-digital-ceramic-tower-heater-amazon",
         "utopia-bedding-fleece-blanket-queen-grey-amazon",
         "glamburg-8pc-towel-set-pink-amazon",
