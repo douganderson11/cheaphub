@@ -223,13 +223,6 @@
     "merchant": "Target",
     "title": "Room Essentials Storage Crate (Milk-Crate Style)"
   },
-  "amazon-basics-hdmi-cable-6ft": {
-    "destination": "https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-1-Pack/dp/B014I8SSD0?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/AmazonBasics-High-Speed-HDMI-Cable-1-Pack/dp/B014I8SSD0",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Amazon Basics HDMI Cable, 6 ft (4K@60Hz / HDMI 2.0)"
-  },
   "tide-pods-42ct-amazon": {
     "destination": "https://www.amazon.com/Tide-Pods-Orginal-Tub-Count/dp/B0747ZC625?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/Tide-Pods-Orginal-Tub-Count/dp/B0747ZC625",
@@ -278,6 +271,13 @@
     "affiliate_url": null,
     "merchant": "Target",
     "title": "Cabeau Evolution Classic Memory Foam Travel Neck Pillow"
+  },
+  "amazon-basics-packing-cubes-4pc": {
+    "destination": "https://www.amazon.com/dp/B014VBIEZQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B014VBIEZQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Essentials 4-Piece Packing Cubes, Gray"
   },
   "travelon-self-laminating-luggage-tags-3pk-amazon": {
     "destination": "https://www.amazon.com/dp/B000VJRFR6?tag=cheaphubus-20",
@@ -362,6 +362,13 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "European Type C Travel Plug Adapter, 2-Pack"
+  },
+  "amazon-basics-13gal-trash-bags-120": {
+    "destination": "https://www.amazon.com/dp/B093X8QQ12?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093X8QQ12",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics 13-Gallon Drawstring Trash Bags, 120 Count"
   },
   "breville-barista-express-bes870xl-amazon": {
     "destination": "https://www.amazon.com/dp/B00CH9QWOU?tag=cheaphubus-20",
@@ -461,13 +468,6 @@
     "merchant": "Amazon",
     "title": "Wrangler 22-Inch Hardside Spinner Carry-On, Lilac"
   },
-  "trips-axis-20in-carry-on-amazon": {
-    "destination": "https://www.amazon.com/dp/B0GY5YXDYJ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0GY5YXDYJ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On"
-  },
   "ecoeve-50ft-permanent-outdoor-lights-amazon": {
     "destination": "https://www.amazon.com/dp/B0HBWNCBCG?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0HBWNCBCG",
@@ -551,13 +551,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Finish Quantum Dishwasher Pods, Fresh Scent, 100 Count"
-  },
-  "mr-coffee-espresso-cappuccino-machine-15-bar-amazon": {
-    "destination": "https://www.amazon.com/dp/B007K9OIMU?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B007K9OIMU",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Mr. Coffee Espresso and Cappuccino Machine, Stainless Steel, 15-Bar"
   },
   "samsonite-freeform-28in-spinner-navy-amazon": {
     "destination": "https://www.amazon.com/dp/B07BKLWYZS?tag=cheaphubus-20",
@@ -853,20 +846,6 @@
     "merchant": "Amazon",
     "title": "Sprite Zero Sugar, 16.9 oz Bottles, 6 Pack"
   },
-  "marshall-acton-iii-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BC27MM5Z?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BC27MM5Z",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Marshall Acton III Bluetooth Home Speaker, Black"
-  },
-  "contigo-streeterville-2-24oz-licorice-amazon": {
-    "destination": "https://www.amazon.com/dp/B0DCGMPQHK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0DCGMPQHK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz"
-  },
   "ring-battery-doorbell-2k-plus-nickel-amazon": {
     "destination": "https://www.amazon.com/dp/B0F14N7HHH?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0F14N7HHH",
@@ -1063,20 +1042,6 @@
     "merchant": "Amazon",
     "title": "BODYARMOR LYTE Sports Drink, Peach Mango, 16 oz, 12-Pack"
   },
-  "worx-pegasus-folding-workbench-wx051-amazon": {
-    "destination": "https://www.amazon.com/dp/B01HREBZ3M?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B01HREBZ3M",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "WORX Pegasus Folding Workbench and Sawhorse, WX051"
-  },
-  "farberware-15pc-knife-set-amazon": {
-    "destination": "https://www.amazon.com/dp/B007RWD11Y?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B007RWD11Y",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block"
-  },
   "myq-smart-garage-video-keypad-2k-amazon": {
     "destination": "https://www.amazon.com/dp/B0GVFJ4BS8?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0GVFJ4BS8",
@@ -1090,13 +1055,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Amazon Basics Foam Cannon, 1/4-Inch Quick Connect, 33 oz"
-  },
-  "philips-sonicare-4200-pink-amazon": {
-    "destination": "https://www.amazon.com/dp/B0H4793JRV?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0H4793JRV",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Philips Sonicare 4200 Rechargeable Toothbrush, Pink, 1 Brush Head"
   },
   "amazon-basics-vacuum-storage-bags-12pk-amazon": {
     "destination": "https://www.amazon.com/dp/B07RSCK4XS?tag=cheaphubus-20",
@@ -1119,13 +1077,6 @@
     "merchant": "Amazon",
     "title": "GLAMBURG 8-Piece Cotton Towel Set, Pink"
   },
-  "sylvania-eco-led-a19-8pk-soft-white-amazon": {
-    "destination": "https://www.amazon.com/dp/B08FRSS4BF?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B08FRSS4BF",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack"
-  },
   "waterpik-aquarius-wp660-white-amazon": {
     "destination": "https://www.amazon.com/dp/B00HFQQ0VU?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00HFQQ0VU",
@@ -1139,13 +1090,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart"
-  },
-  "lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon": {
-    "destination": "https://www.amazon.com/dp/B000N4WN08?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B000N4WN08",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Caribbean Blue"
   },
   "bagail-compression-packing-cubes-6-black-amazon": {
     "destination": "https://www.amazon.com/dp/B081JSFHZK?tag=cheaphubus-20",
@@ -1238,13 +1182,6 @@
     "merchant": "Amazon",
     "title": "Fullstar Pro Vegetable Chopper and Spiralizer"
   },
-  "kitchenaid-5qt-ceramic-saute-pan-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CSQYS145?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CSQYS145",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black"
-  },
   "paris-hilton-heart-dutch-oven-2qt-pink-amazon": {
     "destination": "https://www.amazon.com/dp/B000UMG2XM?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B000UMG2XM",
@@ -1307,5 +1244,96 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "BAGSMART Wide-Open Toiletry Bag, Pink, Medium"
+  },
+  "samsonite-freeform-carry-on-navy-amazon": {
+    "destination": "https://www.amazon.com/dp/B07BKLHKD9?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07BKLHKD9",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Navy"
+  },
+  "amazon-basics-aluminum-foil-175-2pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B09KTXVPMN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09KTXVPMN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Aluminum Foil, 175 Sq Ft, 2 Pack"
+  },
+  "lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon": {
+    "destination": "https://www.amazon.com/dp/B000N501BK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000N501BK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red"
+  },
+  "kitchenaid-artisan-5qt-ksm150ps-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B00005UP2K?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00005UP2K",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS"
+  },
+  "shark-steam-pocket-mop-s3501-amazon": {
+    "destination": "https://www.amazon.com/dp/B0028MB3HM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0028MB3HM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark Steam Pocket Mop, Purple, S3501"
+  },
+  "crock-pot-6qt-cook-carry-programmable-amazon": {
+    "destination": "https://www.amazon.com/dp/B004P2NG0K?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B004P2NG0K",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Crock-Pot 6-Quart Cook & Carry Programmable Slow Cooker, Stainless"
+  },
+  "dewalt-20v-drill-driver-dcd777d1-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C3TGRLLM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C3TGRLLM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DEWALT 20V MAX Cordless Drill Driver Kit, DCD777D1"
+  },
+  "amazon-basics-storage-cubes-white-6pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B09TTS4WKJ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09TTS4WKJ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Collapsible Fabric Storage Cubes, White, 6-Pack"
+  },
+  "dyson-v8-cordless-vacuum-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GT2DG9SK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GT2DG9SK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Dyson V8 Cordless Vacuum"
+  },
+  "amazon-basics-13gal-trash-bags-90ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B092VKZB89?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B092VKZB89",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Extra Strong 13-Gallon Drawstring Trash Bags, 90 Count"
+  },
+  "amazon-basics-sandwich-bags-300ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B095PQ6SX7?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B095PQ6SX7",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Sandwich Storage Bags, 300 Count"
+  },
+  "simple-modern-travel-mug-16oz-tortoise-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H3WQRDY6?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H3WQRDY6",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Simple Modern Insulated Travel Coffee Mug, 16 oz, Tortoise"
+  },
+  "stanley-quencher-h2-40oz-cobalt-amazon": {
+    "destination": "https://www.amazon.com/dp/B0G78PQD7L?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0G78PQD7L",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Cobalt"
   }
 }

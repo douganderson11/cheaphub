@@ -378,13 +378,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Amazon Basics HDMI Cable, 6 ft (4K@60Hz / HDMI 2.0)",
-    "summary": "No-frills 6 ft HDMI for TVs, consoles, and monitors\u2014skip expensive \u2018premium\u2019 branding for standard 4K60. Sold at Amazon.",
-    "url": "/deals/#amazon-basics-hdmi-cable-6ft",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Tide PODS Laundry Detergent Pacs, 42 Count (Original)",
     "summary": "Pre-measured pacs for HE washers\u2014compare cost per load against liquid before treating as a \u2018deal\u2019. Sold at Amazon.",
     "url": "/deals/#tide-pods-42ct-amazon",
@@ -430,6 +423,13 @@
     "title": "Cabeau Evolution Classic Memory Foam Travel Neck Pillow",
     "summary": "Adjustable clasp memory-foam neck pillow for upright sleepers on planes and trains. Sold at Target.",
     "url": "/deals/#cabeau-evolution-classic-travel-pillow-target",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Amazon Essentials 4-Piece Packing Cubes, Gray",
+    "summary": "A gray four-piece cube set, small through large plus a slim cube, for splitting clothes inside a carry-on. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-packing-cubes-4pc",
     "type": "Product",
     "topic": "Travel"
   },
@@ -502,6 +502,13 @@
     "url": "/deals/#european-type-c-plug-adapter-2pk-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Amazon Basics 13-Gallon Drawstring Trash Bags, 120 Count",
+    "summary": "Unscented 13-gallon drawstring bags, 120 in the box, for a normal kitchen can. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-13gal-trash-bags-120",
+    "type": "Product",
+    "topic": "Everyday"
   },
   {
     "title": "Breville Barista Express Espresso Machine, BES870XL, Brushed Stainless",
@@ -602,13 +609,6 @@
     "topic": "Travel"
   },
   {
-    "title": "TRIPS AXIS 20-Inch Hardside Spinner Carry-On",
-    "summary": "A 20-inch TRIPS AXIS hardside spinner carry-on with eight wheels, sold as a cabin-size bag. Sold at Amazon.",
-    "url": "/deals/#trips-axis-20in-carry-on-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Permanent Outdoor Lights for House, 50ft RGB+IC",
     "summary": "A 50-foot set of permanent outdoor LED lights, with an app and a remote. The listing says the lights have 16 million colors. Sold at Amazon.",
     "url": "/deals/#ecoeve-50ft-permanent-outdoor-lights-amazon",
@@ -691,13 +691,6 @@
     "url": "/deals/#finish-quantum-dishwasher-pods-100ct-amazon",
     "type": "Product",
     "topic": "Everyday"
-  },
-  {
-    "title": "Mr. Coffee Espresso and Cappuccino Machine, Stainless Steel, 15-Bar",
-    "summary": "A one-touch espresso, cappuccino and latte maker with a built-in automatic milk frother. Sold at Amazon.",
-    "url": "/deals/#mr-coffee-espresso-cappuccino-machine-15-bar-amazon",
-    "type": "Product",
-    "topic": "Home"
   },
   {
     "title": "Samsonite Freeform 28-Inch Large Hardside Spinner, Navy",
@@ -994,20 +987,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Marshall Acton III Bluetooth Home Speaker, Black",
-    "summary": "Marshall's black Acton III is a Bluetooth home speaker. Sold at Amazon.",
-    "url": "/deals/#marshall-acton-iii-black-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Contigo Streeterville 2.0 Travel Tumbler, Licorice, 24 oz",
-    "summary": "Contigo's licorice Streeterville 2.0 is a 24-ounce stainless tumbler with a flex straw and an AutoClose lid. Sold at Amazon.",
-    "url": "/deals/#contigo-streeterville-2-24oz-licorice-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Ring Battery Doorbell 2K Plus, Nickel Silver",
     "summary": "Ring's nickel-silver Battery Doorbell 2K Plus is the current model, with 2K video and two-way talk. Sold at Amazon.",
     "url": "/deals/#ring-battery-doorbell-2k-plus-nickel-amazon",
@@ -1204,20 +1183,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "WORX Pegasus Folding Workbench and Sawhorse, WX051",
-    "summary": "WORX's Pegasus WX051 opens to a 31 by 25 inch table at 32 inches high. The listing rates it for 300 pounds as a bench and 1,000 pounds as a sawhorse, and puts the weight at 30 pounds. Sold at Amazon.",
-    "url": "/deals/#worx-pegasus-folding-workbench-wx051-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Farberware 15-Piece Kitchen Knife Set with Wood Block",
-    "summary": "Farberware's 15-piece set includes an 8-inch chef knife, a bread knife, a santoku, six steak knives, shears, a sharpening tool, and a black pinewood block. Sold at Amazon.",
-    "url": "/deals/#farberware-15pc-knife-set-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "myQ Smart Garage Door Video Keypad, 2K",
     "summary": "myQ's garage keypad adds a 2K wide-angle camera, shareable PIN codes, and two-way audio. The listing says recorded events are a free trial in the myQ app. Sold at Amazon.",
     "url": "/deals/#myq-smart-garage-video-keypad-2k-amazon",
@@ -1230,13 +1195,6 @@
     "url": "/deals/#amazon-basics-foam-cannon-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Philips Sonicare 4200 Rechargeable Toothbrush, Pink, 1 Brush Head",
-    "summary": "Philips Sonicare 4200 in pink, sold with one W DiamondClean brush head. The handle has high, medium, and low settings and a pressure sensor that vibrates if you press too hard. Sold at Amazon.",
-    "url": "/deals/#philips-sonicare-4200-pink-amazon",
-    "type": "Product",
-    "topic": "Everyday"
   },
   {
     "title": "Amazon Basics Vacuum Storage Bags with Hand Pump, 12 Pack",
@@ -1260,13 +1218,6 @@
     "topic": "Home"
   },
   {
-    "title": "Sylvania ECO LED A19 Bulbs, Soft White, 8 Pack",
-    "summary": "An 8-pack of Sylvania ECO A19 LEDs, each listed at 9 watts, 750 lumens, and 2700K soft white, as a 60-watt incandescent replacement. The bulbs are non-dimmable. Sold at Amazon.",
-    "url": "/deals/#sylvania-eco-led-a19-8pk-soft-white-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Waterpik Aquarius Countertop Water Flosser, White",
     "summary": "Waterpik's Aquarius countertop flosser in white, with 10 pressure settings and 7 tips. Sold at Amazon.",
     "url": "/deals/#waterpik-aquarius-wp660-white-amazon",
@@ -1277,13 +1228,6 @@
     "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart",
     "summary": "A stainless 7-quart Crock-Pot with high, low, and warm. The listing sizes it for a 7-pound roast. Sold at Amazon.",
     "url": "/deals/#crock-pot-7qt-manual-slow-cooker-stainless-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Caribbean Blue",
-    "summary": "Lodge's 6-quart enameled Dutch oven in Caribbean blue. This is a different color from the expired oyster-white pot. Sold at Amazon.",
-    "url": "/deals/#lodge-essential-enamel-dutch-oven-6qt-caribbean-blue-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1379,13 +1323,6 @@
     "topic": "Home"
   },
   {
-    "title": "KitchenAid Hard Anodized Ceramic Saute Pan with Lid, 5 Quart, Matte Black",
-    "summary": "A 5-quart KitchenAid ceramic nonstick saute pan in matte black, sold with a glass lid. The listing says the pan is oven safe to 500 degrees and the lid to 350. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-5qt-ceramic-saute-pan-black-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Paris Hilton Heart-Shaped Enameled Dutch Oven, 2 Quart, Pink",
     "summary": "A pink 2-quart heart-shaped enameled cast iron Dutch oven from Paris Hilton, sold with a lid. The listing says it is oven safe to 500 degrees. Sold at Amazon.",
     "url": "/deals/#paris-hilton-heart-dutch-oven-2qt-pink-amazon",
@@ -1447,5 +1384,96 @@
     "url": "/deals/#bagsmart-wide-open-toiletry-bag-pink-amazon",
     "type": "Product",
     "topic": "Travel"
+  },
+  {
+    "title": "Samsonite Freeform Hardside Carry-On Spinner, Navy",
+    "summary": "Samsonite's Freeform carry-on in navy, a 21-inch hardside spinner with a recessed TSA lock. Sold at Amazon.",
+    "url": "/deals/#samsonite-freeform-carry-on-navy-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Amazon Basics Aluminum Foil, 175 Sq Ft, 2 Pack",
+    "summary": "Two 175-square-foot rolls of Amazon Basics foil for lining pans and wrapping leftovers. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-aluminum-foil-175-2pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red",
+    "summary": "Lodge's 6-quart enameled Dutch oven in Island Spice Red, with a moisture-sealing lid and two side handles. Sold at Amazon.",
+    "url": "/deals/#lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS",
+    "summary": "KitchenAid's Artisan tilt-head mixer in white, model KSM150PS, with a 5-quart stainless bowl and pouring shield. Sold at Amazon.",
+    "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-white-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark Steam Pocket Mop, Purple, S3501",
+    "summary": "Shark's S3501 steam mop, a lightweight unit that ships with two washable double-sided pads. Sold at Amazon.",
+    "url": "/deals/#shark-steam-pocket-mop-s3501-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Crock-Pot 6-Quart Cook & Carry Programmable Slow Cooker, Stainless",
+    "summary": "A 6-quart Crock-Pot with a digital timer and a locking lid meant for carrying the cooker. Sold at Amazon.",
+    "url": "/deals/#crock-pot-6qt-cook-carry-programmable-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DEWALT 20V MAX Cordless Drill Driver Kit, DCD777D1",
+    "summary": "DEWALT's DCD777D1 20V drill/driver kit, with a battery and charger in the box. Sold at Amazon.",
+    "url": "/deals/#dewalt-20v-drill-driver-dcd777d1-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Collapsible Fabric Storage Cubes, White, 6-Pack",
+    "summary": "Six white collapsible fabric cubes, each about 10.5 by 10.5 by 11 inches, with a sewn-in handle. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-storage-cubes-white-6pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Dyson V8 Cordless Vacuum",
+    "summary": "Dyson's V8 cordless stick vacuum, with a Motorbar cleaner head and up to 40 minutes of runtime. Sold at Amazon.",
+    "url": "/deals/#dyson-v8-cordless-vacuum-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Extra Strong 13-Gallon Drawstring Trash Bags, 90 Count",
+    "summary": "A 90-count box of unscented 13-gallon Amazon Basics kitchen bags with a red drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-13gal-trash-bags-90ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Sandwich Storage Bags, 300 Count",
+    "summary": "A 300-count box of Amazon Basics sandwich bags with a double-zipper closure. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-sandwich-bags-300ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Simple Modern Insulated Travel Coffee Mug, 16 oz, Tortoise",
+    "summary": "A 16-ounce Simple Modern travel mug in Tortoise, with a ceramic lining and a 360-degree sip lid. Sold at Amazon.",
+    "url": "/deals/#simple-modern-travel-mug-16oz-tortoise-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Cobalt",
+    "summary": "Stanley's 40-ounce Quencher H2.0 in Cobalt, with the FlowState lid and a handle. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-40oz-cobalt-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]
