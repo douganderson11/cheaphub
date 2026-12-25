@@ -511,6 +511,13 @@
     "topic": "Everyday"
   },
   {
+    "title": "Amazon Basics Gallon Food Storage Bags, 120 Count",
+    "summary": "A 120-count box of gallon food bags with a double zipper and a base that stands up. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-gallon-food-bags-120",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
     "title": "Breville Barista Express Espresso Machine, BES870XL, Brushed Stainless",
     "summary": "Breville's BES870XL Barista Express in brushed stainless, with a built-in conical burr grinder and a steam wand for milk drinks. Sold at Amazon.",
     "url": "/deals/#breville-barista-express-bes870xl-amazon",
@@ -896,13 +903,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Keurig K-Iced Single Serve Coffee Maker, Gray",
-    "summary": "Keurig's gray K-Iced brews a hot cup or an iced one. The page says Brew Over Ice starts hotter, then cools so the ice melts less. Sold at Amazon.",
-    "url": "/deals/#keurig-k-iced-gray-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers",
     "summary": "KitchenAid's KSMMGA metal food grinder attaches to a stand mixer hub. The box includes fine, medium, and coarse plates plus two sausage stuffer tubes. Sold at Amazon.",
     "url": "/deals/#kitchenaid-ksmmga-food-grinder-attachment-amazon",
@@ -1083,13 +1083,6 @@
     "url": "/deals/#dreo-air-purifier-dr-hap008-amazon",
     "type": "Product",
     "topic": "Home"
-  },
-  {
-    "title": "Dunkin' Refreshers Singles To Go, Strawberry Dragonfruit Lemonade, 10 Count",
-    "summary": "Ten packets of Dunkin' Strawberry Dragonfruit Lemonade refresher mix. Stir one into 16 ounces of water. Sold at Amazon.",
-    "url": "/deals/#dunkin-refreshers-strawberry-dragonfruit-singles-to-go-amazon",
-    "type": "Product",
-    "topic": "Everyday"
   },
   {
     "title": "Caf\u00e9 La Llave Espresso, Dark Roast, 10 oz, 4 Pack",
@@ -1475,5 +1468,61 @@
     "url": "/deals/#stanley-quencher-h2-40oz-cobalt-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon, 50 Count",
+    "summary": "A 50-count box of 30-gallon Amazon Basics drawstring bags for kitchen overflow and outdoor cans. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-30gal-trash-bags-50ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Aluminum Foil, 250 Sq Ft",
+    "summary": "One 250-square-foot roll of Amazon Basics foil for lining pans and wrapping leftovers. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-aluminum-foil-250sqft-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Ultra-Soft 3-Ply Facial Tissues, 18 Boxes",
+    "summary": "Eighteen cube boxes of Amazon Basics 3-ply tissues, 66 sheets each, for bathrooms and desks. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-facial-tissues-18pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Presto! Ultra-Soft Toilet Paper, 24 Family Mega Rolls",
+    "summary": "A 24-mega-roll pack of Presto ultra-soft toilet paper, sold as four packs of six rolls. Sold at Amazon.",
+    "url": "/deals/#presto-ultrasoft-toilet-paper-24mega-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Energizer MAX D Batteries, 8 Count",
+    "summary": "An 8-pack of Energizer MAX D alkaline batteries for flashlights, radios, and other high-drain devices. Sold at Amazon.",
+    "url": "/deals/#energizer-max-d-batteries-8pk-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "ARM & HAMMER Power Sheets Laundry Detergent, Fresh Linen, 50 Count",
+    "summary": "A 50-sheet box of ARM & HAMMER Fresh Linen laundry sheets. The listing says that covers up to 100 small loads. Sold at Amazon.",
+    "url": "/deals/#arm-hammer-power-sheets-fresh-linen-50ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "UGREEN 45W GaN 6-Port Universal Travel Adapter",
+    "summary": "A compact UGREEN travel adapter with two AC outlets, two USB-C ports, and two USB-A ports for trips that need more than one plug. Sold at Amazon.",
+    "url": "/deals/#ugreen-45w-6port-travel-adapter-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "JOYMOOP Flat Mop and Bucket Set, White, 3 Pads",
+    "summary": "A JOYMOOP flat mop with a two-chamber bucket and three washable pads for hard floors. Sold at Amazon.",
+    "url": "/deals/#joymoop-flat-mop-bucket-3pads-amazon",
+    "type": "Product",
+    "topic": "Home"
   }
 ]

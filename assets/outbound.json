@@ -370,6 +370,13 @@
     "merchant": "Amazon",
     "title": "Amazon Basics 13-Gallon Drawstring Trash Bags, 120 Count"
   },
+  "amazon-basics-gallon-food-bags-120": {
+    "destination": "https://www.amazon.com/dp/B093WMWKBP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093WMWKBP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Gallon Food Storage Bags, 120 Count"
+  },
   "breville-barista-express-bes870xl-amazon": {
     "destination": "https://www.amazon.com/dp/B00CH9QWOU?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00CH9QWOU",
@@ -755,13 +762,6 @@
     "merchant": "Amazon",
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
   },
-  "keurig-k-iced-gray-amazon": {
-    "destination": "https://www.amazon.com/dp/B0BSMGNYN3?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0BSMGNYN3",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Keurig K-Iced Single Serve Coffee Maker, Gray"
-  },
   "kitchenaid-ksmmga-food-grinder-attachment-amazon": {
     "destination": "https://www.amazon.com/dp/B07GK7XKJK?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B07GK7XKJK",
@@ -943,13 +943,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "DREO Air Purifier, DR-HAP008"
-  },
-  "dunkin-refreshers-strawberry-dragonfruit-singles-to-go-amazon": {
-    "destination": "https://www.amazon.com/dp/B0G6DDQTFD?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0G6DDQTFD",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Dunkin' Refreshers Singles To Go, Strawberry Dragonfruit Lemonade, 10 Count"
   },
   "cafe-la-llave-espresso-10oz-4pk-amazon": {
     "destination": "https://www.amazon.com/dp/B0GKJCDQ7R?tag=cheaphubus-20",
@@ -1335,5 +1328,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Cobalt"
+  },
+  "amazon-basics-30gal-trash-bags-50ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B095PL2MPZ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B095PL2MPZ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon, 50 Count"
+  },
+  "amazon-basics-aluminum-foil-250sqft-amazon": {
+    "destination": "https://www.amazon.com/dp/B093WS3YGV?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093WS3YGV",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Aluminum Foil, 250 Sq Ft"
+  },
+  "amazon-basics-facial-tissues-18pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B07Y48YCJX?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07Y48YCJX",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Ultra-Soft 3-Ply Facial Tissues, 18 Boxes"
+  },
+  "presto-ultrasoft-toilet-paper-24mega-amazon": {
+    "destination": "https://www.amazon.com/dp/B074CRK54X?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B074CRK54X",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Presto! Ultra-Soft Toilet Paper, 24 Family Mega Rolls"
+  },
+  "energizer-max-d-batteries-8pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B000JCCT9Y?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B000JCCT9Y",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Energizer MAX D Batteries, 8 Count"
+  },
+  "arm-hammer-power-sheets-fresh-linen-50ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C8RD2XHD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C8RD2XHD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "ARM & HAMMER Power Sheets Laundry Detergent, Fresh Linen, 50 Count"
+  },
+  "ugreen-45w-6port-travel-adapter-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GGGLZYSS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GGGLZYSS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "UGREEN 45W GaN 6-Port Universal Travel Adapter"
+  },
+  "joymoop-flat-mop-bucket-3pads-amazon": {
+    "destination": "https://www.amazon.com/dp/B091F1RPHD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B091F1RPHD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "JOYMOOP Flat Mop and Bucket Set, White, 3 Pads"
   }
 }
