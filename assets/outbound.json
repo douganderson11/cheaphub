@@ -405,6 +405,13 @@
     "merchant": "Amazon",
     "title": "Energizer Alkaline Power AAA Batteries, 32 Count"
   },
+  "kelamayi-broom-dustpan-gray-orange-amazon": {
+    "destination": "https://www.amazon.com/dp/B09SYYRBVP?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09SYYRBVP",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kelamayi Broom and Dustpan Set, Gray and Orange"
+  },
   "dewalt-40pc-flextorq-impact-bit-set-amazon": {
     "destination": "https://www.amazon.com/dp/B00GMXFK3G?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00GMXFK3G",
@@ -1384,5 +1391,47 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "JOYMOOP Flat Mop and Bucket Set, White, 3 Pads"
+  },
+  "amazon-basics-enameled-dutch-oven-6qt-gray-amazon": {
+    "destination": "https://www.amazon.com/dp/B07Y6TLP4F?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07Y6TLP4F",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Enameled Cast Iron Dutch Oven, 6 Quart, Gray"
+  },
+  "stanley-quencher-h2-30oz-blue-dream-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H48RXWRF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H48RXWRF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler, 30 oz, Blue Dream Stone"
+  },
+  "samsonite-freeform-large-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B01LY047AR?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01LY047AR",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Samsonite Freeform Large Checked Spinner, Black"
+  },
+  "amazon-basics-flextra-13gal-50ct-fresh-amazon": {
+    "destination": "https://www.amazon.com/dp/B092VPTFS5?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B092VPTFS5",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Flextra 13-Gallon Drawstring Trash Bags, Fresh Scent, 50 Count"
+  },
+  "amazon-basics-recycling-13gal-60ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B09NJPWN8N?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09NJPWN8N",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Blue Recycling Trash Bags, 13 Gallon, 60 Count"
+  },
+  "amazon-basics-flextra-30gal-50ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B092VKTBMZ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B092VKTBMZ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Flextra 30-Gallon Drawstring Trash Bags, 50 Count"
   }
 }

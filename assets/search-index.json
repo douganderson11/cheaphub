@@ -546,6 +546,13 @@
     "topic": "Everyday"
   },
   {
+    "title": "Kelamayi Broom and Dustpan Set, Gray and Orange",
+    "summary": "A Kelamayi upright broom and dustpan in gray and orange, with an extendable handle and a comb on the dustpan for cleaning the bristles. Sold at Amazon.",
+    "url": "/deals/#kelamayi-broom-dustpan-gray-orange-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
     "title": "DEWALT 40-Piece FlexTorq Impact Screwdriver Bit Set, DWA2T40IR",
     "summary": "A 40-piece DEWALT impact bit set, model DWA2T40IR, in a storage case. The listing says the bits have a magnetic screw lock sleeve. Sold at Amazon.",
     "url": "/deals/#dewalt-40pc-flextorq-impact-bit-set-amazon",
@@ -1524,5 +1531,47 @@
     "url": "/deals/#joymoop-flat-mop-bucket-3pads-amazon",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Enameled Cast Iron Dutch Oven, 6 Quart, Gray",
+    "summary": "A gray 6-quart Amazon Basics enameled Dutch oven with a lid and two side handles. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-enameled-dutch-oven-6qt-gray-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler, 30 oz, Blue Dream Stone",
+    "summary": "A 30-ounce Stanley Quencher in Blue Dream Stone, with a handle, a straw, and a three-position lid. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-30oz-blue-dream-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Samsonite Freeform Large Checked Spinner, Black",
+    "summary": "Samsonite's large Freeform checked spinner in black, with four wheels and a built-in TSA lock. Sold at Amazon.",
+    "url": "/deals/#samsonite-freeform-large-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Amazon Basics Flextra 13-Gallon Drawstring Trash Bags, Fresh Scent, 50 Count",
+    "summary": "A 50-count box of fresh-scent 13-gallon Amazon Basics Flextra kitchen bags with a drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-flextra-13gal-50ct-fresh-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Blue Recycling Trash Bags, 13 Gallon, 60 Count",
+    "summary": "A 60-count box of blue 13-gallon Amazon Basics recycling bags with a drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-recycling-13gal-60ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Flextra 30-Gallon Drawstring Trash Bags, 50 Count",
+    "summary": "A 50-count box of 30-gallon Amazon Basics Flextra bags with a red drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-flextra-30gal-50ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
   }
 ]
