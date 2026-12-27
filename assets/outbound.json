@@ -769,13 +769,6 @@
     "merchant": "Amazon",
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
   },
-  "kitchenaid-ksmmga-food-grinder-attachment-amazon": {
-    "destination": "https://www.amazon.com/dp/B07GK7XKJK?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B07GK7XKJK",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers"
-  },
   "ninja-flip-toaster-oven-sp151-amazon": {
     "destination": "https://www.amazon.com/dp/B0D1CXL52G?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0D1CXL52G",
@@ -971,13 +964,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker, Premium White"
-  },
-  "kitchenaid-kgm-grain-mill-attachment-amazon": {
-    "destination": "https://www.amazon.com/dp/B003DVP1V6?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B003DVP1V6",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid KGM All Metal Grain Mill Attachment"
   },
   "kitchenaid-6speed-hand-mixer-khm6118-ice-blue-amazon": {
     "destination": "https://www.amazon.com/dp/B09JV8DBX5?tag=cheaphubus-20",
@@ -1433,5 +1419,61 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Amazon Basics Flextra 30-Gallon Drawstring Trash Bags, 50 Count"
+  },
+  "blueland-dishwasher-tablets-60ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BDJ9M1TN?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BDJ9M1TN",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Blueland Plastic-Free Dishwasher Detergent Tablets, 60 Count, Free & Clear"
+  },
+  "blueland-laundry-tablets-120ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CGV7HPHM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CGV7HPHM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Blueland Plastic-Free Laundry Detergent Tablets, 120 Count, Free & Clear"
+  },
+  "amazon-basics-flex-13gal-50ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B092VNYHZW?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B092VNYHZW",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Extra Strong & Flex 13-Gallon Drawstring Trash Bags, 50 Count"
+  },
+  "amazon-basics-cutlery-192ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CLH1VCLC?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CLH1VCLC",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Disposable Clear Assorted Cutlery Set, 192 Count"
+  },
+  "amazon-basics-13gal-clean-scent-80ct-amazon": {
+    "destination": "https://www.amazon.com/dp/B093X6VFN5?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093X6VFN5",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Tall Kitchen Drawstring Trash Bags, Clean Scent, 13 Gallon, 80 Count"
+  },
+  "vacplus-moisture-absorber-hanging-10pk-amazon": {
+    "destination": "https://www.amazon.com/dp/B07YD4XCT3?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07YD4XCT3",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Vacplus Moisture Absorber, 9.8 oz Hanging, Unscented, 10 Pack"
+  },
+  "dancemoon-justhang-shower-squeegee-gray-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H5C73D3D?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H5C73D3D",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "dancemoon JustHang Shower Squeegee with Built-in Hook, 12-Inch, Gray"
+  },
+  "milwaukee-fastback-utility-knife-3pc-homedepot": {
+    "destination": "https://www.homedepot.com/p/Milwaukee-FASTBACK-Compact-Folding-Utility-Knife-Set-3-Piece-48-22-1522/337355202",
+    "product_url": "https://www.homedepot.com/p/Milwaukee-FASTBACK-Compact-Folding-Utility-Knife-Set-3-Piece-48-22-1522/337355202",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Piece"
   }
 }

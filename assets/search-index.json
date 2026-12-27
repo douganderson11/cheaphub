@@ -910,13 +910,6 @@
     "topic": "Travel"
   },
   {
-    "title": "KitchenAid KSMMGA Food Grinder Attachment for Stand Mixers",
-    "summary": "KitchenAid's KSMMGA metal food grinder attaches to a stand mixer hub. The box includes fine, medium, and coarse plates plus two sausage stuffer tubes. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-ksmmga-food-grinder-attachment-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Ninja Flip Toaster Oven and Air Fryer, Stainless, SP151",
     "summary": "Ninja's stainless SP151 is a large countertop oven that flips up to air fry. The page lists it as model SP151. Sold at Amazon.",
     "url": "/deals/#ninja-flip-toaster-oven-sp151-amazon",
@@ -1109,13 +1102,6 @@
     "title": "Zojirushi Neuro Fuzzy 10-Cup Rice Cooker, Premium White",
     "summary": "Zojirushi's 10-cup Neuro Fuzzy rice cooker in premium white, model NS-ZCC18, with delay start and an extended keep-warm setting. Sold at Amazon.",
     "url": "/deals/#zojirushi-neuro-fuzzy-10cup-premium-white-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "KitchenAid KGM All Metal Grain Mill Attachment",
-    "summary": "KitchenAid's KGM metal attachment that grinds wheat, corn, and rice on a household stand mixer. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-kgm-grain-mill-attachment-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1573,5 +1559,61 @@
     "url": "/deals/#amazon-basics-flextra-30gal-50ct-amazon",
     "type": "Product",
     "topic": "Everyday"
+  },
+  {
+    "title": "Blueland Plastic-Free Dishwasher Detergent Tablets, 60 Count, Free & Clear",
+    "summary": "A 60-count tin of Blueland Free & Clear dishwasher tablets in plastic-free packaging. Sold at Amazon.",
+    "url": "/deals/#blueland-dishwasher-tablets-60ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Blueland Plastic-Free Laundry Detergent Tablets, 120 Count, Free & Clear",
+    "summary": "A 120-count pack of Blueland Free & Clear laundry tablets for HE and standard washers. Sold at Amazon.",
+    "url": "/deals/#blueland-laundry-tablets-120ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Extra Strong & Flex 13-Gallon Drawstring Trash Bags, 50 Count",
+    "summary": "A 50-count box of unscented 13-gallon Amazon Basics Flextra kitchen bags with a drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-flex-13gal-50ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Disposable Clear Assorted Cutlery Set, 192 Count",
+    "summary": "A 192-piece clear plastic cutlery pack with forks, spoons, and knives for parties and packed lunches. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-cutlery-192ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Amazon Basics Tall Kitchen Drawstring Trash Bags, Clean Scent, 13 Gallon, 80 Count",
+    "summary": "An 80-count box of clean-scent 13-gallon Amazon Basics kitchen bags with a drawstring. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-13gal-clean-scent-80ct-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Vacplus Moisture Absorber, 9.8 oz Hanging, Unscented, 10 Pack",
+    "summary": "Ten hanging 9.8-ounce Vacplus moisture bags for closets, bathrooms, and other closed spaces. Sold at Amazon.",
+    "url": "/deals/#vacplus-moisture-absorber-hanging-10pk-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "dancemoon JustHang Shower Squeegee with Built-in Hook, 12-Inch, Gray",
+    "summary": "A 12-inch gray silicone shower squeegee with a built-in hook for glass, tile, and mirrors. Sold at Amazon.",
+    "url": "/deals/#dancemoon-justhang-shower-squeegee-gray-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Piece",
+    "summary": "A 3-piece Milwaukee FASTBACK folding utility knife set with press-and-flip opening and a wire belt clip. Sold at Home Depot.",
+    "url": "/deals/#milwaukee-fastback-utility-knife-3pc-homedepot",
+    "type": "Product",
+    "topic": "Home"
   }
 ]
