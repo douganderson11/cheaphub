@@ -532,6 +532,13 @@
     "topic": "Everyday"
   },
   {
+    "title": "Amazon Basics Extra Strong & Flex 13-Gallon Trash Bags, Lavender, 80 Count",
+    "summary": "Eighty 13-gallon Amazon Basics Extra Strong and Flex kitchen bags with a lavender scent. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-ultra-force-trash-bags-80-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
     "title": "Breville Compact Smart Oven, BOV650XL, Brushed Stainless",
     "summary": "A compact Breville countertop oven with toast, bagel, bake, broil, pizza, roast, cookies, and reheat. Sold at Amazon.",
     "url": "/deals/#breville-bov650xl-compact-smart-oven-amazon",
@@ -1295,13 +1302,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 30 oz, Peony",
-    "summary": "Stanley's 30 oz Quencher in Peony, with a handle, straw, and three-position lid. This is a different size from the 40 oz Peony tumbler already listed. Sold at Amazon.",
-    "url": "/deals/#stanley-quencher-h2-30oz-peony-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Fullstar Pro Vegetable Chopper and Spiralizer",
     "summary": "Fullstar's original Pro chopper with a 5-cup catch container. The listing says the blades store inside the unit and that the parts are top-rack dishwasher safe. Sold at Amazon.",
     "url": "/deals/#fullstar-pro-vegetable-chopper-amazon",
@@ -1456,13 +1456,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Cobalt",
-    "summary": "Stanley's 40-ounce Quencher H2.0 in Cobalt, with the FlowState lid and a handle. Sold at Amazon.",
-    "url": "/deals/#stanley-quencher-h2-40oz-cobalt-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon, 50 Count",
     "summary": "A 50-count box of 30-gallon Amazon Basics drawstring bags for kitchen overflow and outdoor cans. Sold at Amazon.",
     "url": "/deals/#amazon-basics-30gal-trash-bags-50ct-amazon",
@@ -1613,6 +1606,62 @@
     "title": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Piece",
     "summary": "A 3-piece Milwaukee FASTBACK folding utility knife set with press-and-flip opening and a wire belt clip. Sold at Home Depot.",
     "url": "/deals/#milwaukee-fastback-utility-knife-3pc-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics Small 4-Gallon Trash Bags with Flap Ties, Fresh Scent, 80 Count",
+    "summary": "Eighty 4-gallon Amazon Basics trash bags with flap ties, a fresh scent, and 0.5 mil thickness. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-4gal-trash-bags-80ct-fresh-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "Ninja Air Fryer XL, 5.5 Qt, 5-in-1, Grey, AF150AMZ",
+    "summary": "Ninja's 5.5-quart Air Fryer XL, model AF150AMZ, with air fry, roast, reheat, and dehydrate settings. Sold at Amazon.",
+    "url": "/deals/#ninja-air-fryer-xl-af150amz-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ninja Pods & Grounds Iced Coffee Maker, K-Cup Pod Compatible, Stone, PB041ST",
+    "summary": "A stone-colored Ninja single-serve coffee maker, model PB041ST, that brews K-Cup pods or grounds and has an iced setting. Sold at Amazon.",
+    "url": "/deals/#ninja-pods-grounds-pb041st-stone-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark Navigator Lift-Away Vacuum, HEPA, Blue Jean, LA301",
+    "summary": "Shark's LA301 Navigator Lift-Away in Blue Jean, with a HEPA filter and a pod that comes off for stairs and upholstery. Sold at Amazon.",
+    "url": "/deals/#shark-navigator-lift-away-la301-blue-jean-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "SWISSGEAR The Sprint Duffel, Expandable 36L to 43L",
+    "summary": "An expandable SWISSGEAR Sprint duffel that grows from 36 liters to 43 liters, with a shoe compartment. Sold at Amazon.",
+    "url": "/deals/#swissgear-sprint-duffle-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "RYOBI ONE+ 18V 18-Gauge AirStrike Brad Nailer with Cordless Jig Saw",
+    "summary": "A RYOBI ONE+ combo with an 18-gauge AirStrike brad nailer and a cordless jig saw, model P321-PCL525B. Sold at Home Depot.",
+    "url": "/deals/#ryobi-airstrike-brad-nailer-jigsaw-p321-pcl525b-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "RYOBI 18V ONE+ 7-1/4 in. Compound Miter Saw with 4.0Ah Battery and Charger",
+    "summary": "RYOBI's 18V cordless 7-1/4 inch compound miter saw kit, model P553KN, with a 4.0Ah battery and charger. Sold at Home Depot.",
+    "url": "/deals/#ryobi-miter-saw-p553kn-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "RYOBI MICROTECH Electric Precision Screwdriver Kit with USB Lithium 2Ah Battery",
+    "summary": "A RYOBI MICROTECH precision screwdriver kit bundled with a USB Lithium 2Ah battery and charging cable. Sold at Home Depot.",
+    "url": "/deals/#ryobi-microtech-precision-screwdriver-fvd02k-fvd50k-homedepot",
     "type": "Product",
     "topic": "Home"
   }
