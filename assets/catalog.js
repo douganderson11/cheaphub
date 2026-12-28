@@ -83,18 +83,18 @@
     },
     "everyday-restock-under-25": {
       ids: [
-        "chex-corn-cereal-18oz-amazon",
-        "hellmanns-real-mayo-20oz-3pk-amazon",
-        "starbucks-french-roast-ground-18oz-amazon",
-        "starbucks-medium-roast-variety-3pk-amazon",
-        "goldfish-cheddar-30ct-amazon",
-        "general-mills-classic-mix-20ct-amazon",
-        "welchs-fruit-snacks-mixed-summer-60ct-amazon",
-        "frito-lay-fun-times-mix-40ct-amazon",
-        "black-forest-stretch-island-fruit-strips-48ct-amazon",
+        "amazon-basics-sandwich-bags-300ct-amazon",
+        "amazon-basics-gallon-food-bags-120",
+        "amazon-basics-aluminum-foil-250sqft-amazon",
+        "amazon-basics-13gal-trash-bags-90ct-amazon",
+        "amazon-basics-4gal-trash-bags-80ct-fresh-amazon",
+        "seventh-generation-paper-towels-140ct-amazon",
+        "amazon-basics-facial-tissues-18pk-amazon",
+        "scotch-brite-zero-scratch-sponges-6pk-amazon",
+        "blueland-dishwasher-tablets-60ct-amazon",
         "energizer-alkaline-power-aaa-32-amazon",
-        "tide-pods-42ct-amazon",
-        "seventh-generation-paper-towels-140ct-amazon"
+        "energizer-max-d-batteries-8pk-amazon",
+        "amazon-basics-cutlery-192ct-amazon"
       ]
     },
     "holiday-gifts-under-50": {
