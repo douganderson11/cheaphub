@@ -391,6 +391,13 @@
     "merchant": "Amazon",
     "title": "SlimFast Protein Shake, Milk Chocolate, 11 fl oz, 12-Pack"
   },
+  "amazon-basics-ultra-force-trash-bags-80-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CH91K11H?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CH91K11H",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Extra Strong & Flex 13-Gallon Trash Bags, Lavender, 80 Count"
+  },
   "breville-bov650xl-compact-smart-oven-amazon": {
     "destination": "https://www.amazon.com/dp/B00357YS3A?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B00357YS3A",
@@ -1154,13 +1161,6 @@
     "merchant": "Amazon",
     "title": "Ultrean Digital Luggage Scale, 110 lb, White"
   },
-  "stanley-quencher-h2-30oz-peony-amazon": {
-    "destination": "https://www.amazon.com/dp/B0CRMWHW47?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0CRMWHW47",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 30 oz, Peony"
-  },
   "fullstar-pro-vegetable-chopper-amazon": {
     "destination": "https://www.amazon.com/dp/B0764HS4SL?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0764HS4SL",
@@ -1315,13 +1315,6 @@
     "merchant": "Amazon",
     "title": "Simple Modern Insulated Travel Coffee Mug, 16 oz, Tortoise"
   },
-  "stanley-quencher-h2-40oz-cobalt-amazon": {
-    "destination": "https://www.amazon.com/dp/B0G78PQD7L?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0G78PQD7L",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Stanley Quencher H2.0 FlowState Tumbler, 40 oz, Cobalt"
-  },
   "amazon-basics-30gal-trash-bags-50ct-amazon": {
     "destination": "https://www.amazon.com/dp/B095PL2MPZ?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B095PL2MPZ",
@@ -1475,5 +1468,61 @@
     "affiliate_url": null,
     "merchant": "Home Depot",
     "title": "Milwaukee FASTBACK Compact Folding Utility Knife Set, 3-Piece"
+  },
+  "amazon-basics-4gal-trash-bags-80ct-fresh-amazon": {
+    "destination": "https://www.amazon.com/dp/B09NQGR39K?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B09NQGR39K",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics Small 4-Gallon Trash Bags with Flap Ties, Fresh Scent, 80 Count"
+  },
+  "ninja-air-fryer-xl-af150amz-amazon": {
+    "destination": "https://www.amazon.com/dp/B08QKTXT1N?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08QKTXT1N",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Air Fryer XL, 5.5 Qt, 5-in-1, Grey, AF150AMZ"
+  },
+  "ninja-pods-grounds-pb041st-stone-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C29LZNLD?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C29LZNLD",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja Pods & Grounds Iced Coffee Maker, K-Cup Pod Compatible, Stone, PB041ST"
+  },
+  "shark-navigator-lift-away-la301-blue-jean-amazon": {
+    "destination": "https://www.amazon.com/dp/B0CCWD341X?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0CCWD341X",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark Navigator Lift-Away Vacuum, HEPA, Blue Jean, LA301"
+  },
+  "swissgear-sprint-duffle-amazon": {
+    "destination": "https://www.amazon.com/dp/B0GYPNYGQT?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0GYPNYGQT",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "SWISSGEAR The Sprint Duffel, Expandable 36L to 43L"
+  },
+  "ryobi-airstrike-brad-nailer-jigsaw-p321-pcl525b-homedepot": {
+    "destination": "https://www.homedepot.com/p/RYOBI-ONE-18V-18-Gauge-Cordless-AirStrike-Brad-Nailer-with-Cordless-Jig-Saw-P321-PCL525B/320653627",
+    "product_url": "https://www.homedepot.com/p/RYOBI-ONE-18V-18-Gauge-Cordless-AirStrike-Brad-Nailer-with-Cordless-Jig-Saw-P321-PCL525B/320653627",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "RYOBI ONE+ 18V 18-Gauge AirStrike Brad Nailer with Cordless Jig Saw"
+  },
+  "ryobi-miter-saw-p553kn-homedepot": {
+    "destination": "https://www.homedepot.com/p/RYOBI-18V-ONE-Cordless-7-1-4-in-Compound-Miter-Saw-with-4-0-Ah-Lithium-Ion-Battery-and-18V-Charger-P553KN/310710519",
+    "product_url": "https://www.homedepot.com/p/RYOBI-18V-ONE-Cordless-7-1-4-in-Compound-Miter-Saw-with-4-0-Ah-Lithium-Ion-Battery-and-18V-Charger-P553KN/310710519",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "RYOBI 18V ONE+ 7-1/4 in. Compound Miter Saw with 4.0Ah Battery and Charger"
+  },
+  "ryobi-microtech-precision-screwdriver-fvd02k-fvd50k-homedepot": {
+    "destination": "https://www.homedepot.com/p/RYOBI-MICROTECH-Electric-Precision-Screwdriver-Kit-w-USB-Lithium-Screwdriver-Kit-w-2Ah-Battery-Charging-Cable-FVD02K-FVD50K/345151535",
+    "product_url": "https://www.homedepot.com/p/RYOBI-MICROTECH-Electric-Precision-Screwdriver-Kit-w-USB-Lithium-Screwdriver-Kit-w-2Ah-Battery-Charging-Cable-FVD02K-FVD50K/345151535",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "RYOBI MICROTECH Electric Precision Screwdriver Kit with USB Lithium 2Ah Battery"
   }
 }
