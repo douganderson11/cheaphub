@@ -546,13 +546,6 @@
     "topic": "Home"
   },
   {
-    "title": "Energizer Alkaline Power AAA Batteries, 32 Count",
-    "summary": "A 32-pack of Energizer Alkaline Power AAA batteries. Sold at Amazon.",
-    "url": "/deals/#energizer-alkaline-power-aaa-32-amazon",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "Kelamayi Broom and Dustpan Set, Gray and Orange",
     "summary": "A Kelamayi upright broom and dustpan in gray and orange, with an extendable handle and a comb on the dustpan for cleaning the bristles. Sold at Amazon.",
     "url": "/deals/#kelamayi-broom-dustpan-gray-orange-amazon",
@@ -1662,6 +1655,55 @@
     "title": "RYOBI MICROTECH Electric Precision Screwdriver Kit with USB Lithium 2Ah Battery",
     "summary": "A RYOBI MICROTECH precision screwdriver kit bundled with a USB Lithium 2Ah battery and charging cable. Sold at Home Depot.",
     "url": "/deals/#ryobi-microtech-precision-screwdriver-fvd02k-fvd50k-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Honeywell Home RTH9585WF Wi-Fi Smart Color Thermostat, Gray",
+    "summary": "Honeywell Home's Wi-Fi color thermostat with a touchscreen, a 7-day schedule, and app control. Sold at Amazon.",
+    "url": "/deals/#honeywell-rth9585wf-thermostat-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Greenworks 24V Drill and Impact Driver Combo, CK321",
+    "summary": "A Greenworks 24V kit with a drill driver, an impact driver, two USB-C batteries, and a 65W charger. Sold at Amazon.",
+    "url": "/deals/#greenworks-24v-drill-impact-ck321-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Ninja CREAMi XL Deluxe 11-in-1 Ice Cream Maker, NC501",
+    "summary": "Ninja's CREAMi XL Deluxe, model NC501, with two 24-ounce tubs and 11 frozen-treat programs. Sold at Amazon.",
+    "url": "/deals/#ninja-creami-xl-deluxe-nc501-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "STANLEY Quencher ProTour Flip Straw Tumbler, 40 oz, Blue Dream",
+    "summary": "Stanley's 40-ounce Quencher ProTour in Blue Dream, with a flip straw, a handle, and a cup-holder base. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-protour-40oz-blue-dream-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "Kenneth Cole REACTION Out of Bounds 2-Piece Spinner Set, Naval",
+    "summary": "A Kenneth Cole REACTION Out of Bounds pair in Naval: a 20-inch carry-on and a 28-inch checked spinner. Sold at Amazon.",
+    "url": "/deals/#kenneth-cole-out-of-bounds-2pc-naval-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "TUYU Electric Spin Scrubber, Cordless Bathroom Cleaning Brush",
+    "summary": "A cordless TUYU spin scrubber with an extendable handle and swap-in brush heads for tubs, tile, and grout. Sold at Amazon.",
+    "url": "/deals/#tuyu-electric-spin-scrubber-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "RYOBI USB Lithium Telescoping Power Scrubber Kit, 4-Piece",
+    "summary": "A RYOBI USB Lithium telescoping scrubber kit with a 2Ah battery, charging cable, and four brush heads. Sold at Home Depot.",
+    "url": "/deals/#ryobi-usb-lithium-telescoping-scrubber-fvg51k-homedepot",
     "type": "Product",
     "topic": "Home"
   }
