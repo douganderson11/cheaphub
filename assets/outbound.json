@@ -405,13 +405,6 @@
     "merchant": "Amazon",
     "title": "Breville Compact Smart Oven, BOV650XL, Brushed Stainless"
   },
-  "energizer-alkaline-power-aaa-32-amazon": {
-    "destination": "https://www.amazon.com/dp/B09RTVN5GN?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B09RTVN5GN",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Energizer Alkaline Power AAA Batteries, 32 Count"
-  },
   "kelamayi-broom-dustpan-gray-orange-amazon": {
     "destination": "https://www.amazon.com/dp/B09SYYRBVP?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B09SYYRBVP",
@@ -1524,5 +1517,54 @@
     "affiliate_url": null,
     "merchant": "Home Depot",
     "title": "RYOBI MICROTECH Electric Precision Screwdriver Kit with USB Lithium 2Ah Battery"
+  },
+  "honeywell-rth9585wf-thermostat-amazon": {
+    "destination": "https://www.amazon.com/dp/B075BF6V58?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B075BF6V58",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Honeywell Home RTH9585WF Wi-Fi Smart Color Thermostat, Gray"
+  },
+  "greenworks-24v-drill-impact-ck321-amazon": {
+    "destination": "https://www.amazon.com/dp/B0F91652KM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0F91652KM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Greenworks 24V Drill and Impact Driver Combo, CK321"
+  },
+  "ninja-creami-xl-deluxe-nc501-amazon": {
+    "destination": "https://www.amazon.com/dp/B0B9CZ6XBQ?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0B9CZ6XBQ",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Ninja CREAMi XL Deluxe 11-in-1 Ice Cream Maker, NC501"
+  },
+  "stanley-quencher-protour-40oz-blue-dream-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H47VTYN4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H47VTYN4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "STANLEY Quencher ProTour Flip Straw Tumbler, 40 oz, Blue Dream"
+  },
+  "kenneth-cole-out-of-bounds-2pc-naval-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BHZ5PVFC?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BHZ5PVFC",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Kenneth Cole REACTION Out of Bounds 2-Piece Spinner Set, Naval"
+  },
+  "tuyu-electric-spin-scrubber-amazon": {
+    "destination": "https://www.amazon.com/dp/B0C1NJDTTX?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0C1NJDTTX",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "TUYU Electric Spin Scrubber, Cordless Bathroom Cleaning Brush"
+  },
+  "ryobi-usb-lithium-telescoping-scrubber-fvg51k-homedepot": {
+    "destination": "https://www.homedepot.com/p/RYOBI-USB-Lithium-Telescoping-Power-Scrubber-Kit-with-2-0Ah-Battery-Charging-Cable-and-Multi-Purpose-Accessories-4-Piece-FVG51K/333103924",
+    "product_url": "https://www.homedepot.com/p/RYOBI-USB-Lithium-Telescoping-Power-Scrubber-Kit-with-2-0Ah-Battery-Charging-Cable-and-Multi-Purpose-Accessories-4-Piece-FVG51K/333103924",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "RYOBI USB Lithium Telescoping Power Scrubber Kit, 4-Piece"
   }
 }
