@@ -910,13 +910,6 @@
     "topic": "Travel"
   },
   {
-    "title": "Ninja Flip Toaster Oven and Air Fryer, Stainless, SP151",
-    "summary": "Ninja's stainless SP151 is a large countertop oven that flips up to air fry. The page lists it as model SP151. Sold at Amazon.",
-    "url": "/deals/#ninja-flip-toaster-oven-sp151-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Instant Pot Vortex Plus Mini 4-Quart Air Fryer, Stainless",
     "summary": "Instant Pot's stainless Vortex Plus Mini is a 4-quart air fryer with six cooking functions. Sold at Amazon.",
     "url": "/deals/#instant-pot-vortex-plus-mini-4qt-amazon",
@@ -1673,13 +1666,6 @@
     "topic": "Home"
   },
   {
-    "title": "Ninja CREAMi XL Deluxe 11-in-1 Ice Cream Maker, NC501",
-    "summary": "Ninja's CREAMi XL Deluxe, model NC501, with two 24-ounce tubs and 11 frozen-treat programs. Sold at Amazon.",
-    "url": "/deals/#ninja-creami-xl-deluxe-nc501-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "STANLEY Quencher ProTour Flip Straw Tumbler, 40 oz, Blue Dream",
     "summary": "Stanley's 40-ounce Quencher ProTour in Blue Dream, with a flip straw, a handle, and a cup-holder base. Sold at Amazon.",
     "url": "/deals/#stanley-quencher-protour-40oz-blue-dream-amazon",
@@ -1704,6 +1690,62 @@
     "title": "RYOBI USB Lithium Telescoping Power Scrubber Kit, 4-Piece",
     "summary": "A RYOBI USB Lithium telescoping scrubber kit with a 2Ah battery, charging cable, and four brush heads. Sold at Home Depot.",
     "url": "/deals/#ryobi-usb-lithium-telescoping-scrubber-fvg51k-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Nespresso Vertuo Pop+ Deluxe by Breville, White",
+    "summary": "Breville's white Nespresso Vertuo Pop+ Deluxe brews five cup sizes from Vertuo capsules and includes a tasting box. Sold at Amazon.",
+    "url": "/deals/#nespresso-vertuo-pop-plus-deluxe-white-breville-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Klein Tools J215-8CR Multitool Pliers Stripper, 8 in.",
+    "summary": "Klein's 8-inch hybrid pliers strip, cut, twist, shear 6-32 and 8-32 bolts, and crimp non-insulated terminals. Sold at Amazon.",
+    "url": "/deals/#klein-j215-8cr-multitool-pliers-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Keurig K-Mini Coffee Maker, Black",
+    "summary": "Keurig's slim K-Mini is under 5 inches wide and brews a 6 to 12 ounce cup from a K-Cup pod. Sold at Amazon.",
+    "url": "/deals/#keurig-k-mini-black-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "MUELLER HOME 4.5 Qt Enameled Cast Iron Dutch Oven, Grey",
+    "summary": "A 4.5-quart grey enamel Dutch oven with a self-basting lid, sized for bread, soup, and oven braises. Sold at Amazon.",
+    "url": "/deals/#mueller-4-5qt-enamel-dutch-oven-grey-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "WORX 40V 13 in. Cordless String Trimmer, WG183",
+    "summary": "WORX's 13-inch 40V trimmer kit includes two 20V 2.0Ah batteries, a dual charger, and an auto-feed dual-exit head. Sold at Amazon.",
+    "url": "/deals/#worx-wg183-40v-string-trimmer-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Under Armour Undeniable 5.0 Duffle, Medium, Black",
+    "summary": "Under Armour's medium Undeniable 5.0 duffle is a 58-liter gym and weekend bag with a shoe pocket and a water-resistant base. Sold at Amazon.",
+    "url": "/deals/#under-armour-undeniable-5-duffle-md-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "RYOBI USB Lithium Power Cutter Kit, FVC51K",
+    "summary": "A RYOBI USB Lithium power cutter kit with a 2.0Ah battery and charging cable, built for cardboard, plastic, and carpet. Sold at Home Depot.",
+    "url": "/deals/#ryobi-usb-lithium-power-cutter-fvc51k-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Milwaukee Electrician's Hand Tool Kit, 4-Piece",
+    "summary": "Milwaukee's 4-piece electrician kit puts a wire stripper, diagonal pliers, and an 11-in-1 screwdriver in one pouch. Sold at Home Depot.",
+    "url": "/deals/#milwaukee-electrician-hand-tool-kit-4pc-homedepot",
     "type": "Product",
     "topic": "Home"
   }

@@ -769,13 +769,6 @@
     "merchant": "Amazon",
     "title": "American Tourister Stratum 3.0 Large 28-Inch Spinner, Pink Blush"
   },
-  "ninja-flip-toaster-oven-sp151-amazon": {
-    "destination": "https://www.amazon.com/dp/B0D1CXL52G?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0D1CXL52G",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ninja Flip Toaster Oven and Air Fryer, Stainless, SP151"
-  },
   "instant-pot-vortex-plus-mini-4qt-amazon": {
     "destination": "https://www.amazon.com/dp/B08R6KMBQT?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B08R6KMBQT",
@@ -1532,13 +1525,6 @@
     "merchant": "Amazon",
     "title": "Greenworks 24V Drill and Impact Driver Combo, CK321"
   },
-  "ninja-creami-xl-deluxe-nc501-amazon": {
-    "destination": "https://www.amazon.com/dp/B0B9CZ6XBQ?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0B9CZ6XBQ",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ninja CREAMi XL Deluxe 11-in-1 Ice Cream Maker, NC501"
-  },
   "stanley-quencher-protour-40oz-blue-dream-amazon": {
     "destination": "https://www.amazon.com/dp/B0H47VTYN4?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0H47VTYN4",
@@ -1566,5 +1552,61 @@
     "affiliate_url": null,
     "merchant": "Home Depot",
     "title": "RYOBI USB Lithium Telescoping Power Scrubber Kit, 4-Piece"
+  },
+  "nespresso-vertuo-pop-plus-deluxe-white-breville-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HB7BTPPF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HB7BTPPF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Nespresso Vertuo Pop+ Deluxe by Breville, White"
+  },
+  "klein-j215-8cr-multitool-pliers-amazon": {
+    "destination": "https://www.amazon.com/dp/B07BX7QJYH?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07BX7QJYH",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Klein Tools J215-8CR Multitool Pliers Stripper, 8 in."
+  },
+  "keurig-k-mini-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B07GV2S1GS?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07GV2S1GS",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Keurig K-Mini Coffee Maker, Black"
+  },
+  "mueller-4-5qt-enamel-dutch-oven-grey-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DHLTRYF7?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DHLTRYF7",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "MUELLER HOME 4.5 Qt Enameled Cast Iron Dutch Oven, Grey"
+  },
+  "worx-wg183-40v-string-trimmer-amazon": {
+    "destination": "https://www.amazon.com/dp/B08RW9X1QM?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08RW9X1QM",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "WORX 40V 13 in. Cordless String Trimmer, WG183"
+  },
+  "under-armour-undeniable-5-duffle-md-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B093LSTLVK?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B093LSTLVK",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Under Armour Undeniable 5.0 Duffle, Medium, Black"
+  },
+  "ryobi-usb-lithium-power-cutter-fvc51k-homedepot": {
+    "destination": "https://www.homedepot.com/p/RYOBI-USB-Lithium-Power-Cutter-Kit-with-2-0-Ah-USB-Lithium-Battery-and-Charging-Cable-FVC51K/318584392",
+    "product_url": "https://www.homedepot.com/p/RYOBI-USB-Lithium-Power-Cutter-Kit-with-2-0-Ah-USB-Lithium-Battery-and-Charging-Cable-FVC51K/318584392",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "RYOBI USB Lithium Power Cutter Kit, FVC51K"
+  },
+  "milwaukee-electrician-hand-tool-kit-4pc-homedepot": {
+    "destination": "https://www.homedepot.com/p/Milwaukee-Electrician-s-Hand-Tool-Kit-4-Piece-48-22-6120/342280711",
+    "product_url": "https://www.homedepot.com/p/Milwaukee-Electrician-s-Hand-Tool-Kit-4-Piece-48-22-6120/342280711",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "Milwaukee Electrician's Hand Tool Kit, 4-Piece"
   }
 }
