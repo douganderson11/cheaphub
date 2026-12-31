@@ -1050,13 +1050,6 @@
     "topic": "Home"
   },
   {
-    "title": "Ember Tumbler 2 Heated Travel Mug, Black",
-    "summary": "A 16-ounce heated mug from Ember that the listing says will sit in a standard car cup holder. Sold at Amazon.",
-    "url": "/deals/#ember-tumbler-2-heated-travel-mug-black-amazon",
-    "type": "Product",
-    "topic": "Travel"
-  },
-  {
     "title": "Ninja Creami Scoop & Swirl Ice Cream Maker, NC701BR",
     "summary": "Ninja's Scoop & Swirl model, NC701BR, turns a frozen pint into a scoop or a soft-serve swirl. Sold at Amazon.",
     "url": "/deals/#ninja-creami-scoop-swirl-nc701br-amazon",
@@ -1746,6 +1739,62 @@
     "title": "Milwaukee Electrician's Hand Tool Kit, 4-Piece",
     "summary": "Milwaukee's 4-piece electrician kit puts a wire stripper, diagonal pliers, and an 11-in-1 screwdriver in one pouch. Sold at Home Depot.",
     "url": "/deals/#milwaukee-electrician-hand-tool-kit-4pc-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "KRUPS Simply Brew Compact 5-Cup Coffee Maker",
+    "summary": "KRUPS' compact 5-cup drip coffee maker has a stainless finish, pause-and-brew, and a reusable filter. Sold at Amazon.",
+    "url": "/deals/#krups-simply-brew-compact-5cup-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Hamilton Beach Dual Breakfast Sandwich Maker with Egg Cooker Rings",
+    "summary": "Hamilton Beach's dual breakfast sandwich maker cooks two sandwiches at once and includes egg rings plus a timer. Sold at Amazon.",
+    "url": "/deals/#hamilton-beach-dual-breakfast-sandwich-maker-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "De'Longhi All-in-One Espresso and Coffee Maker, COM532M",
+    "summary": "De'Longhi's COM532M brews a 10-cup pot of coffee or espresso and includes a steam wand for milk drinks. Sold at Amazon.",
+    "url": "/deals/#delonghi-all-in-one-espresso-coffee-com532m-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DEWALT 192-Piece Mechanics Tool Set, DWMT75049",
+    "summary": "DEWALT's 192-piece mechanics set covers 1/4, 3/8, and 1/2 inch drive sockets, ratchets, and combination wrenches in a hard case. Sold at Amazon.",
+    "url": "/deals/#dewalt-192pc-mechanics-tool-set-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "HOTO 25-Piece Electric Screwdriver Kit",
+    "summary": "HOTO's cordless screwdriver kit includes 25 S2 bits, three torque settings, and a magnetic bit holder. Sold at Amazon.",
+    "url": "/deals/#hoto-25pc-electric-screwdriver-kit-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Amazon Basics 131-Piece Household Hand Tool Set",
+    "summary": "A 131-piece Amazon Basics household tool set with a storage case for everyday home repairs. Sold at Amazon.",
+    "url": "/deals/#amazon-basics-131pc-household-tool-set-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "DEWALT TOUGHSYSTEM 2.0 Compact Deep Tool Box, 2-Pack",
+    "summary": "Two DEWALT TOUGHSYSTEM 2.0 compact deep tool boxes that latch onto the rest of the TOUGHSYSTEM stack. Sold at Home Depot.",
+    "url": "/deals/#dewalt-toughsystem-compact-deep-toolbox-2pk-homedepot",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Milwaukee 14 in. Low Profile Tool Backpack",
+    "summary": "Milwaukee's 14-inch low profile tool backpack uses 1680D ballistic fabric, a reinforced base, and 22 pockets. Sold at Home Depot.",
+    "url": "/deals/#milwaukee-14in-low-profile-tool-backpack-homedepot",
     "type": "Product",
     "topic": "Home"
   }
