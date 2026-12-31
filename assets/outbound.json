@@ -909,13 +909,6 @@
     "merchant": "Amazon",
     "title": "Dyson V9 Motorbar Cordless Vacuum"
   },
-  "ember-tumbler-2-heated-travel-mug-black-amazon": {
-    "destination": "https://www.amazon.com/dp/B0HKT43RX9?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0HKT43RX9",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Ember Tumbler 2 Heated Travel Mug, Black"
-  },
   "ninja-creami-scoop-swirl-nc701br-amazon": {
     "destination": "https://www.amazon.com/dp/B0HCQYBWNR?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0HCQYBWNR",
@@ -1608,5 +1601,61 @@
     "affiliate_url": null,
     "merchant": "Home Depot",
     "title": "Milwaukee Electrician's Hand Tool Kit, 4-Piece"
+  },
+  "krups-simply-brew-compact-5cup-amazon": {
+    "destination": "https://www.amazon.com/dp/B07X43VXZV?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07X43VXZV",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "KRUPS Simply Brew Compact 5-Cup Coffee Maker"
+  },
+  "hamilton-beach-dual-breakfast-sandwich-maker-amazon": {
+    "destination": "https://www.amazon.com/dp/B00N3L2DMG?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B00N3L2DMG",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Hamilton Beach Dual Breakfast Sandwich Maker with Egg Cooker Rings"
+  },
+  "delonghi-all-in-one-espresso-coffee-com532m-amazon": {
+    "destination": "https://www.amazon.com/dp/B08HRM697D?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B08HRM697D",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "De'Longhi All-in-One Espresso and Coffee Maker, COM532M"
+  },
+  "dewalt-192pc-mechanics-tool-set-amazon": {
+    "destination": "https://www.amazon.com/dp/B01BHJE0J4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B01BHJE0J4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DEWALT 192-Piece Mechanics Tool Set, DWMT75049"
+  },
+  "hoto-25pc-electric-screwdriver-kit-amazon": {
+    "destination": "https://www.amazon.com/dp/B0BLMQ8BXB?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0BLMQ8BXB",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "HOTO 25-Piece Electric Screwdriver Kit"
+  },
+  "amazon-basics-131pc-household-tool-set-amazon": {
+    "destination": "https://www.amazon.com/dp/B07V4TFJC9?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07V4TFJC9",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Amazon Basics 131-Piece Household Hand Tool Set"
+  },
+  "dewalt-toughsystem-compact-deep-toolbox-2pk-homedepot": {
+    "destination": "https://www.homedepot.com/p/DEWALT-15-25-in-TOUGHSYTEM-2-0-Compact-Deep-Tool-Box-2-Pack-DWST08035X2/339015504",
+    "product_url": "https://www.homedepot.com/p/DEWALT-15-25-in-TOUGHSYTEM-2-0-Compact-Deep-Tool-Box-2-Pack-DWST08035X2/339015504",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "DEWALT TOUGHSYSTEM 2.0 Compact Deep Tool Box, 2-Pack"
+  },
+  "milwaukee-14in-low-profile-tool-backpack-homedepot": {
+    "destination": "https://www.homedepot.com/p/Milwaukee-14-in-Low-Profile-Tool-Backpack-48-22-8202/302906321",
+    "product_url": "https://www.homedepot.com/p/Milwaukee-14-in-Low-Profile-Tool-Backpack-48-22-8202/302906321",
+    "affiliate_url": null,
+    "merchant": "Home Depot",
+    "title": "Milwaukee 14 in. Low Profile Tool Backpack"
   }
 }
