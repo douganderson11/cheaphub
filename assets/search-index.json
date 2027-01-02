@@ -483,13 +483,6 @@
     "topic": "Home"
   },
   {
-    "title": "Room Essentials 6pc Everyday Striped Dorm Towel Set",
-    "summary": "Budget towel set for dorms/guests\u2014expect thinner fabric than premium Threshold. Sold at Target.",
-    "url": "/deals/#room-essentials-6pc-dorm-towel-set-target",
-    "type": "Product",
-    "topic": "Everyday"
-  },
-  {
     "title": "European Type C Travel Plug Adapter, 2-Pack",
     "summary": "A two-pack of Type C plug adapters for outlets used across much of Europe. Sold at Amazon.",
     "url": "/deals/#european-type-c-plug-adapter-2pk-amazon",
@@ -994,13 +987,6 @@
     "topic": "Everyday"
   },
   {
-    "title": "Dyson V9 Motorbar Cordless Vacuum",
-    "summary": "The V9 Motorbar is Dyson's stick vacuum with a cleaner head that pulls hair off the brush, and the listing puts runtime at up to 40 minutes. Sold at Amazon.",
-    "url": "/deals/#dyson-v9-motorbar-cordless-vacuum-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "Ninja Creami Scoop & Swirl Ice Cream Maker, NC701BR",
     "summary": "Ninja's Scoop & Swirl model, NC701BR, turns a frozen pint into a scoop or a soft-serve swirl. Sold at Amazon.",
     "url": "/deals/#ninja-creami-scoop-swirl-nc701br-amazon",
@@ -1298,13 +1284,6 @@
     "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red",
     "summary": "Lodge's 6-quart enameled Dutch oven in Island Spice Red, with a moisture-sealing lid and two side handles. Sold at Amazon.",
     "url": "/deals/#lodge-essential-enamel-dutch-oven-6qt-island-spice-red-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
-    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS",
-    "summary": "KitchenAid's Artisan tilt-head mixer in white, model KSM150PS, with a 5-quart stainless bowl and pouring shield. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-white-amazon",
     "type": "Product",
     "topic": "Home"
   },
@@ -1701,13 +1680,6 @@
     "topic": "Home"
   },
   {
-    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Contour Silver",
-    "summary": "The Contour Silver Artisan is KitchenAid's 5-quart tilt-head mixer, with a pouring shield and 10 speeds. Sold at Amazon.",
-    "url": "/deals/#kitchenaid-artisan-5qt-ksm150ps-contour-silver-amazon",
-    "type": "Product",
-    "topic": "Home"
-  },
-  {
     "title": "De'Longhi Magnifica Start Automatic Espresso Machine, Silver",
     "summary": "De'Longhi's Magnifica Start grinds beans on the counter and makes espresso, coffee, and milk drinks from five one-touch recipes. Sold at Amazon.",
     "url": "/deals/#delonghi-magnifica-start-espresso-silver-amazon",
@@ -1755,5 +1727,61 @@
     "url": "/deals/#homedant-5tier-shelving-48in-white-homedepot",
     "type": "Product",
     "topic": "Home"
+  },
+  {
+    "title": "CamelBak Chute Mag 40 oz Vacuum Insulated Bottle, Black",
+    "summary": "The 40-ounce Chute Mag bottle is vacuum-insulated stainless steel with a magnetic cap that stays out of the way while you drink. Sold at Amazon.",
+    "url": "/deals/#camelbak-chute-mag-40oz-black-amazon",
+    "type": "Product",
+    "topic": "Travel"
+  },
+  {
+    "title": "DREO 3L Humidifier, White, New Edition",
+    "summary": "DREO's 3-liter humidifier fills from the top, runs up to 30 hours, and is sized for a bedroom or nursery. Sold at Amazon.",
+    "url": "/deals/#dreo-3l-humidifier-white-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark SteamSpot Steam Mop with Steam Blaster, White, S2001",
+    "summary": "Shark's SteamSpot mop uses a steam blast on stuck spots and ships with two washable pads for sealed hard floors. Sold at Amazon.",
+    "url": "/deals/#shark-steamspot-s2001-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark Clean Sense Air Purifier HP135",
+    "summary": "The Shark HP135 Clean Sense purifier is built for a small room, with a particle display and an odor-neutralizing cartridge. Sold at Amazon.",
+    "url": "/deals/#shark-clean-sense-hp135-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Shark Matrix Plus 2-in-1 Robot Vacuum and Mop, RV2610WA",
+    "summary": "Shark Matrix Plus RV2610WA is a robot that vacuums and mops, with a black and silver finish. Sold at Amazon.",
+    "url": "/deals/#shark-matrix-plus-rv2610wa-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz, Twilight",
+    "summary": "The Twilight 40-ounce Quencher H2.0 is Stanley's handled tumbler with a FlowState lid for cold drinks. Sold at Amazon.",
+    "url": "/deals/#stanley-quencher-h2-40oz-twilight-amazon",
+    "type": "Product",
+    "topic": "Everyday"
+  },
+  {
+    "title": "ECOVACS DEEBOT T90 PRO Omni Care Robot Vacuum and Mop",
+    "summary": "ECOVACS T90 PRO Omni Care is a robot vacuum and mop with the OZMO Roller 3.0 mop system. Sold at Amazon.",
+    "url": "/deals/#ecovacs-deebot-t90-pro-omni-amazon",
+    "type": "Product",
+    "topic": "Home"
+  },
+  {
+    "title": "Coolife 20-Inch Hardshell Carry-On Spinner, Silver",
+    "summary": "Coolife's 20-inch hardshell carry-on has spinner wheels, a TSA lock, and an expandable shell for a short trip. Sold at Amazon.",
+    "url": "/deals/#coolife-20in-carry-on-silver-amazon",
+    "type": "Product",
+    "topic": "Travel"
   }
 ]

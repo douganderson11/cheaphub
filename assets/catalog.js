@@ -140,7 +140,7 @@
         "oxo-good-grips-salad-spinner-amazon",
         "rubbermaid-brilliance-9-6cup-2pk-amazon",
         "bedsure-queen-sheet-set-amazon",
-        "room-essentials-6pc-dorm-towel-set-target"
+        "glamburg-8pc-towel-set-pink-amazon"
       ]
     },
     "january-kitchen-home-reset": {

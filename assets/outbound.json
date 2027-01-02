@@ -342,13 +342,6 @@
     "merchant": "Target",
     "title": "Threshold Bath Towel (value pick \u2014 lock SKU)"
   },
-  "room-essentials-6pc-dorm-towel-set-target": {
-    "destination": "https://www.target.com/p/6pc-everyday-striped-dorm-towel-set-blue-white-room-essentials-8482/-/A-94908264",
-    "product_url": "https://www.target.com/p/6pc-everyday-striped-dorm-towel-set-blue-white-room-essentials-8482/-/A-94908264",
-    "affiliate_url": null,
-    "merchant": "Target",
-    "title": "Room Essentials 6pc Everyday Striped Dorm Towel Set"
-  },
   "european-type-c-plug-adapter-2pk-amazon": {
     "destination": "https://www.amazon.com/dp/B0B3LZ5896?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0B3LZ5896",
@@ -853,13 +846,6 @@
     "merchant": "Amazon",
     "title": "Coca-Cola Zero Sugar, 16.9 oz Bottles, 6 Pack"
   },
-  "dyson-v9-motorbar-cordless-vacuum-amazon": {
-    "destination": "https://www.amazon.com/dp/B0HGNPTSMT?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B0HGNPTSMT",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "Dyson V9 Motorbar Cordless Vacuum"
-  },
   "ninja-creami-scoop-swirl-nc701br-amazon": {
     "destination": "https://www.amazon.com/dp/B0HCQYBWNR?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0HCQYBWNR",
@@ -1160,13 +1146,6 @@
     "affiliate_url": null,
     "merchant": "Amazon",
     "title": "Lodge Essential Enamel Cast Iron Dutch Oven, 6 Quart, Island Spice Red"
-  },
-  "kitchenaid-artisan-5qt-ksm150ps-white-amazon": {
-    "destination": "https://www.amazon.com/dp/B00005UP2K?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B00005UP2K",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, White, KSM150PS"
   },
   "shark-steam-pocket-mop-s3501-amazon": {
     "destination": "https://www.amazon.com/dp/B0028MB3HM?tag=cheaphubus-20",
@@ -1560,13 +1539,6 @@
     "merchant": "Amazon",
     "title": "Amazon Basics 131-Piece Household Hand Tool Set"
   },
-  "kitchenaid-artisan-5qt-ksm150ps-contour-silver-amazon": {
-    "destination": "https://www.amazon.com/dp/B004GUVD6K?tag=cheaphubus-20",
-    "product_url": "https://www.amazon.com/dp/B004GUVD6K",
-    "affiliate_url": null,
-    "merchant": "Amazon",
-    "title": "KitchenAid Artisan 5-Quart Tilt-Head Stand Mixer, Contour Silver"
-  },
   "delonghi-magnifica-start-espresso-silver-amazon": {
     "destination": "https://www.amazon.com/dp/B0CWCMH762?tag=cheaphubus-20",
     "product_url": "https://www.amazon.com/dp/B0CWCMH762",
@@ -1615,5 +1587,61 @@
     "affiliate_url": null,
     "merchant": "Home Depot",
     "title": "HOMEDANT Boltless 5-Tier Shelving Unit, White, 48.1 in."
+  },
+  "camelbak-chute-mag-40oz-black-amazon": {
+    "destination": "https://www.amazon.com/dp/B07XRYFZ3R?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07XRYFZ3R",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "CamelBak Chute Mag 40 oz Vacuum Insulated Bottle, Black"
+  },
+  "dreo-3l-humidifier-white-amazon": {
+    "destination": "https://www.amazon.com/dp/B0FXGK76DF?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0FXGK76DF",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "DREO 3L Humidifier, White, New Edition"
+  },
+  "shark-steamspot-s2001-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DW5JXTT7?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DW5JXTT7",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark SteamSpot Steam Mop with Steam Blaster, White, S2001"
+  },
+  "shark-clean-sense-hp135-amazon": {
+    "destination": "https://www.amazon.com/dp/B0HPJ5NG6V?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0HPJ5NG6V",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark Clean Sense Air Purifier HP135"
+  },
+  "shark-matrix-plus-rv2610wa-amazon": {
+    "destination": "https://www.amazon.com/dp/B0B8B6N2G4?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0B8B6N2G4",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Shark Matrix Plus 2-in-1 Robot Vacuum and Mop, RV2610WA"
+  },
+  "stanley-quencher-h2-40oz-twilight-amazon": {
+    "destination": "https://www.amazon.com/dp/B0DQY7G73F?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0DQY7G73F",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler, 40 oz, Twilight"
+  },
+  "ecovacs-deebot-t90-pro-omni-amazon": {
+    "destination": "https://www.amazon.com/dp/B0H3MYKCWL?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B0H3MYKCWL",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "ECOVACS DEEBOT T90 PRO Omni Care Robot Vacuum and Mop"
+  },
+  "coolife-20in-carry-on-silver-amazon": {
+    "destination": "https://www.amazon.com/dp/B07M7GR43P?tag=cheaphubus-20",
+    "product_url": "https://www.amazon.com/dp/B07M7GR43P",
+    "affiliate_url": null,
+    "merchant": "Amazon",
+    "title": "Coolife 20-Inch Hardshell Carry-On Spinner, Silver"
   }
 }
